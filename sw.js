@@ -4,6 +4,7 @@ const revision = '';
 const cacheName = prefix + (revision || '1.0.0-pages');
 const assetQuery = revision ? '?v=' + revision : '';
 const absolute = path => new URL(path, scope).href;
+const photosPath = absolute('./assets/plants/');
 const pagePaths = ['./', './learn/', './read/', './make/', './trees/', './guide/', './docs/1.0.0/'];
 const pages = new Map(pagePaths.flatMap(path => {
   const html = absolute(path + 'index.html');
@@ -38,8 +39,15 @@ const files = new Set([
 ]);
 
 self.addEventListener('install', event => {
-  const requests = [...files].map(url => new Request(url, { cache: 'reload' }));
-  event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(requests)));
+  const request = url => new Request(url, { cache: 'reload' });
+  event.waitUntil((async () => {
+    const cache = await caches.open(cacheName);
+    await cache.addAll([...files].map(request));
+    const directory = await cache.match(absolute('./data/species.json' + assetQuery));
+    const species = await directory.json();
+    const photos = new Set(species.flatMap(plant => plant.photo ? [absolute(plant.photo.file)] : []));
+    await cache.addAll([...photos].filter(url => !files.has(url)).map(request));
+  })());
 });
 
 self.addEventListener('activate', event => {
@@ -55,7 +63,8 @@ self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   const page = event.request.mode === 'navigate' && pages.get(url.origin + url.pathname);
-  if (!page && !files.has(url.href)) return;
+  const photo = event.request.destination === 'image' && url.href.startsWith(photosPath);
+  if (!page && !photo && !files.has(url.href)) return;
 
   event.respondWith((async () => {
     const cache = await caches.open(cacheName);

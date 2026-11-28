@@ -13,7 +13,8 @@
         "fr": "Une fois établi, l’olivier supporte la sécheresse. Surveillez encore un jeune arbre pendant ses premiers étés secs."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/olea-europaea/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/olea-europaea/"},
+    "photo": {"file": "assets/olive.webp", "title": "Olives on tree.jpg", "author": "Bj.schoenmakers", "source": "https://commons.wikimedia.org/wiki/File:Olives_on_tree.jpg", "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"}
   },
   {
     "scientificName": "Ficus carica",
@@ -29,7 +30,8 @@
         "fr": "Les figues peuvent mûrir à la fin de l’été ou en automne. Les petites fleurs se forment à l’intérieur de la figue."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ficus-carica/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ficus-carica/"},
+    "photo": {"file": "assets/fig.webp", "title": "Figuier commun FR 2012.jpg", "author": "JLPC", "source": "https://commons.wikimedia.org/wiki/File:Figuier_commun_FR_2012.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Punica granatum",
@@ -45,7 +47,8 @@
         "fr": "Le grenadier perd ses feuilles en saison froide. La date de récolte dépend de la variété et du climat."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/punica-granatum/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/punica-granatum/"},
+    "photo": {"file": "assets/pomegranate.webp", "title": "Punica granatum fruit Grenade.jpg", "author": "Jebulon", "source": "https://commons.wikimedia.org/wiki/File:Punica_granatum_fruit_Grenade.jpg", "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"}
   },
   {
     "scientificName": "Prunus dulcis",
@@ -61,7 +64,8 @@
         "fr": "Les fleurs s’ouvrent tôt, souvent avant les feuilles. Évitez les endroits où l’air froid s’accumule."
       }
     },
-    "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/13964/prunus-dulcis/details"}
+    "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/13964/prunus-dulcis/details"},
+    "photo": {"file": "assets/plants/prunus-dulcis.webp", "title": "Almendro en Cabo de Gata.jpg", "author": "Ignacio Iglesias", "source": "https://commons.wikimedia.org/wiki/File:Almendro_en_Cabo_de_Gata.jpg", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}
   },
   {
     "scientificName": "Prunus persica",
@@ -77,7 +81,8 @@
         "fr": "Choisissez une variété dont les besoins en froid hivernal correspondent à votre région. Pêchers et nectariniers appartiennent à la même espèce."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-persica/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-persica/"},
+    "photo": {"file": "assets/plants/prunus-persica.webp", "title": "Prunus persica, Santa Coloma de Farners.jpg", "author": "Josep Gesti", "source": "https://commons.wikimedia.org/wiki/File:Prunus_persica,_Santa_Coloma_de_Farners.jpg", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}
   },
   {
     "scientificName": "Prunus armeniaca",
@@ -93,7 +98,8 @@
         "fr": "Les fleurs de l’abricotier s’ouvrent avant les feuilles et craignent le gel tardif. Prévoyez de la place pour sa couronne étalée."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-armeniaca/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-armeniaca/"},
+    "photo": {"file": "assets/plants/prunus-armeniaca.webp", "title": "Prunus armeniaca in Hatay, Altınözü.jpg", "author": "Nur Çağlar", "source": "https://commons.wikimedia.org/wiki/File:Prunus_armeniaca_in_Hatay,_Alt%C4%B1n%C3%B6z%C3%BC.jpg", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}
   },
   {
     "scientificName": "Prunus domestica",
@@ -109,7 +115,8 @@
         "fr": "Le prunier européen fleurit au printemps. Vérifiez si votre variété a besoin d’un autre prunier compatible pour fructifier."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-domestica/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-domestica/"},
+    "photo": {"file": "assets/plants/prunus-domestica.webp", "title": "Fruits Prunus domestica.jpg", "author": "YAMAMAYA", "source": "https://commons.wikimedia.org/wiki/File:Fruits_Prunus_domestica.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Malus domestica",
@@ -125,7 +132,8 @@
         "fr": "À l’achat, renseignez-vous sur les besoins en froid et sur les variétés pollinisatrices, surtout si vos hivers sont doux."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/malus-domestica/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/malus-domestica/"},
+    "photo": {"file": "assets/plants/malus-domestica.webp", "title": "Tree with red apples in Barkedal 4.jpg", "author": "W.carter", "source": "https://commons.wikimedia.org/wiki/File:Tree_with_red_apples_in_Barkedal_4.jpg", "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"}
   },
   {
     "scientificName": "Pyrus communis",
@@ -141,7 +149,8 @@
         "fr": "Un porte-greffe nanifiant limite la taille du poirier. Renseignez-vous sur les variétés qui fleurissent en même temps pour la pollinisation."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pyrus-communis/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pyrus-communis/"},
+    "photo": {"file": "assets/plants/pyrus-communis.webp", "title": "2015 Kwiatostan gruszy pospolitej.jpg", "author": "Jacek Halicki", "source": "https://commons.wikimedia.org/wiki/File:2015_Kwiatostan_gruszy_pospolitej.jpg", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}
   },
   {
     "scientificName": "Cydonia oblonga",
@@ -157,7 +166,8 @@
         "fr": "Le cognassier fleurit au printemps. Cueillez ses fruits parfumés lorsqu’ils deviennent dorés en automne."
       }
     },
-    "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/fruit/quince/grow-your-own"}
+    "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/fruit/quince/grow-your-own"},
+    "photo": {"file": "assets/plants/cydonia-oblonga.webp", "title": "Quince 3.jpg", "author": "Suhayl091", "source": "https://commons.wikimedia.org/wiki/File:Quince_3.jpg", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}
   },
   {
     "scientificName": "Prunus avium",
@@ -173,7 +183,8 @@
         "fr": "Certains cerisiers doux ont besoin d’une seconde variété compatible. Vérifiez avant de planter un arbre seul."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-avium/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-avium/"},
+    "photo": {"file": "assets/plants/prunus-avium.webp", "title": "Prunus avium fruit.jpg", "author": "MPF", "source": "https://commons.wikimedia.org/wiki/File:Prunus_avium_fruit.jpg", "license": "CC BY 2.5", "licenseUrl": "https://creativecommons.org/licenses/by/2.5/"}
   },
   {
     "scientificName": "Prunus cerasus",
@@ -189,7 +200,8 @@
         "fr": "Attendez-vous à des fleurs blanches en fin de printemps et à des cerises acidulées en été. Des rejets peuvent pousser depuis les racines."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-cerasus/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-cerasus/"},
+    "photo": {"file": "assets/plants/prunus-cerasus.webp", "title": "Blooming sour cherry tree.jpg", "author": "Boksi", "source": "https://commons.wikimedia.org/wiki/File:Blooming_sour_cherry_tree.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Eriobotrya japonica",
@@ -205,7 +217,8 @@
         "fr": "Le néflier du Japon fleurit pendant la saison fraîche. Le gel peut compromettre la récolte même si l’arbre persistant survit."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/eriobotrya-japonica/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/eriobotrya-japonica/"},
+    "photo": {"file": "assets/plants/eriobotrya-japonica.webp", "title": "Loquat-0.jpg", "author": "Aftabbanoori", "source": "https://commons.wikimedia.org/wiki/File:Loquat-0.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Diospyros kaki",
@@ -221,7 +234,8 @@
         "fr": "Vérifiez la variété avant la cueillette. Les kakis astringents se mangent très mûrs, tandis que d’autres se mangent fermes."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/diospyros-kaki/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/diospyros-kaki/"},
+    "photo": {"file": "assets/plants/diospyros-kaki.webp", "title": "Kaki 20041002.jpg", "author": "Sphl", "source": "https://commons.wikimedia.org/wiki/File:Kaki_20041002.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Ziziphus jujuba",
@@ -237,7 +251,8 @@
         "fr": "Le jujubier apprécie la chaleur et supporte les sols alcalins. Faites attention aux épines lors de la récolte."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/"},
+    "photo": {"file": "assets/plants/ziziphus-jujuba.webp", "title": "Ziziphus jujuba, Santa Coloma de Farners.jpg", "author": "Josep Gesti", "source": "https://commons.wikimedia.org/wiki/File:Ziziphus_jujuba,_Santa_Coloma_de_Farners.jpg", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}
   },
   {
     "scientificName": "Ceratonia siliqua",
@@ -253,7 +268,8 @@
         "fr": "Récoltez les gousses de caroube lorsqu’elles deviennent brunes et brillantes. Laissez de la place à cet arbre persistant."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ceratonia-siliqua/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ceratonia-siliqua/"},
+    "photo": {"file": "assets/plants/ceratonia-siliqua.webp", "title": "Ceratonia siliqua Keciboynuzu 1370984 Nevit.jpg", "author": "© Nevit Dilmen", "source": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_Keciboynuzu_1370984_Nevit.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Morus alba",
@@ -269,7 +285,8 @@
         "fr": "Sa couronne étalée demande de la place. Éloignez-le des allées très fréquentées où les fruits tomberaient."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/morus-alba/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/morus-alba/"},
+    "photo": {"file": "assets/plants/morus-alba.webp", "title": "Morus alba fruits.jpg", "author": "B.navez", "source": "https://commons.wikimedia.org/wiki/File:Morus_alba_fruits.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Morus nigra",
@@ -285,7 +302,8 @@
         "fr": "Cueillez les fruits foncés et souples au fur et à mesure qu’ils mûrissent. Manipulez-les avec soin."
       }
     },
-    "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/fruit/mulberries/grow-your-own"}
+    "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/fruit/mulberries/grow-your-own"},
+    "photo": {"file": "assets/plants/morus-nigra.webp", "title": "Morus-nigra.JPG", "author": "Sten", "source": "https://commons.wikimedia.org/wiki/File:Morus-nigra.JPG", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Pistacia vera",
@@ -301,7 +319,8 @@
         "fr": "Le pistachier demande de la chaleur en été et du froid en hiver. Les arbres femelles ont besoin d’un mâle dont le pollen arrive au bon moment."
       }
     },
-    "reference": {"publisher": "New Mexico State Extension", "url": "https://pubs.nmsu.edu/_circulars/CR532/index.html"}
+    "reference": {"publisher": "New Mexico State Extension", "url": "https://pubs.nmsu.edu/_circulars/CR532/index.html"},
+    "photo": {"file": "assets/plants/pistacia-vera.webp", "title": "Pistacchio di Bronte.jpg", "author": "Paolo Galli", "source": "https://commons.wikimedia.org/wiki/File:Pistacchio_di_Bronte.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Juglans regia",
@@ -317,7 +336,8 @@
         "fr": "Les noix mûrissent en automne. Prévoyez la place pour la large couronne d’un noyer adulte."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/juglans-regia/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/juglans-regia/"},
+    "photo": {"file": "assets/plants/juglans-regia.webp", "title": "Juglans regia 2009 G2.jpg", "author": "George Chernilevsky", "source": "https://commons.wikimedia.org/wiki/File:Juglans_regia_2009_G2.jpg", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"}
   },
   {
     "scientificName": "Castanea sativa",
@@ -333,7 +353,8 @@
         "fr": "Le châtaignier apprécie un sol acide à neutre. Portez des gants pour manipuler les bogues épineuses."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/castanea-sativa/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/castanea-sativa/"},
+    "photo": {"file": "assets/plants/castanea-sativa.webp", "title": "Frucht der Edelkastanie.jpg", "author": "Benjamin Gimmel, BenHur", "source": "https://commons.wikimedia.org/wiki/File:Frucht_der_Edelkastanie.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Citrus × limon",
@@ -349,7 +370,8 @@
         "fr": "Choisissez un emplacement chaud à l’abri du vent. Protégez les jeunes pousses du gel, surtout en situation exposée."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-limon/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-limon/"},
+    "photo": {"file": "assets/plants/citrus-limon.webp", "title": "P1030323.JPG", "author": "Elena Chochkova", "source": "https://commons.wikimedia.org/wiki/File:P1030323.JPG", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}
   },
   {
     "scientificName": "Citrus × sinensis",
@@ -365,7 +387,8 @@
         "fr": "Le soleil matinal aide à sécher les feuilles. La période de récolte dépend de la variété et du climat local."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-sinensis/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-sinensis/"},
+    "photo": {"file": "assets/plants/citrus-sinensis.webp", "title": "Sapindales - Citrus sinensis - 10.jpg", "author": "Emőke Dénes", "source": "https://commons.wikimedia.org/wiki/File:Sapindales_-_Citrus_sinensis_-_10.jpg", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}
   },
   {
     "scientificName": "Citrus reticulata",
@@ -381,7 +404,8 @@
         "fr": "Il existe des mandariniers précoces, de mi-saison et tardifs. Demandez à la pépinière quand votre variété mûrit dans la région."
       }
     },
-    "reference": {"publisher": "UF/IFAS Extension", "url": "https://edis.ifas.ufl.edu/publication/HS132/pdf"}
+    "reference": {"publisher": "UF/IFAS Extension", "url": "https://edis.ifas.ufl.edu/publication/HS132/pdf"},
+    "photo": {"file": "assets/plants/citrus-reticulata.webp", "title": "Citrus reticulata April 2013 Nordbaden.JPG", "author": "4028mdk09", "source": "https://commons.wikimedia.org/wiki/File:Citrus_reticulata_April_2013_Nordbaden.JPG", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Citrus × paradisi",
@@ -397,7 +421,8 @@
         "fr": "Le pomélo a besoin de chaleur pour fructifier. Donnez-lui du soleil et évitez les terrains qui restent gorgés d’eau."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-paradisi/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-paradisi/"},
+    "photo": {"file": "assets/plants/citrus-paradisi.webp", "title": "Trauttmansdorff gardens - Citrus x paradisi 01.JPG", "author": "Syrio", "source": "https://commons.wikimedia.org/wiki/File:Trauttmansdorff_gardens_-_Citrus_x_paradisi_01.JPG", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}
   },
   {
     "scientificName": "Phoenix dactylifera",
@@ -413,7 +438,8 @@
         "fr": "Les palmiers dattiers femelles portent les fruits. Dans une petite plantation, on peut polliniser à la main si du pollen est disponible."
       }
     },
-    "reference": {"publisher": "UF/IFAS Extension", "url": "https://edis.ifas.ufl.edu/publication/FR314/pdf"}
+    "reference": {"publisher": "UF/IFAS Extension", "url": "https://edis.ifas.ufl.edu/publication/FR314/pdf"},
+    "photo": {"file": "assets/plants/phoenix-dactylifera.webp", "title": "Dates005.jpg", "author": "Nepenthes", "source": "https://commons.wikimedia.org/wiki/File:Dates005.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Quercus suber",
@@ -429,7 +455,8 @@
         "fr": "Choisissez un terrain acide pour le chêne-liège. Son écorce de liège se développe avec l’âge."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/quercus-suber/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/quercus-suber/"},
+    "photo": {"file": "assets/plants/quercus-suber.webp", "title": "Cork oak (28864190188).jpg", "author": "Kent Wang from London, United Kingdom", "source": "https://commons.wikimedia.org/wiki/File:Cork_oak_(28864190188).jpg", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"}
   },
   {
     "scientificName": "Quercus ilex",
@@ -445,7 +472,8 @@
         "fr": "Le chêne vert garde ses feuilles coriaces en hiver. Les jeunes plants peuvent s’établir à mi-ombre."
       }
     },
-    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_ilex.pdf"}
+    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_ilex.pdf"},
+    "photo": {"file": "assets/plants/quercus-ilex.webp", "title": "Quercus ilex JPG1.jpg", "author": "Jean-Pol GRANDMONT", "source": "https://commons.wikimedia.org/wiki/File:Quercus_ilex_JPG1.jpg", "license": "CC BY 3.0", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"}
   },
   {
     "scientificName": "Quercus pubescens",
@@ -461,7 +489,8 @@
         "fr": "Le chêne pubescent pousse souvent sur les pentes chaudes et sèches. Le duvet sous ses jeunes feuilles aide à le reconnaître."
       }
     },
-    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_pubescens.pdf"}
+    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_pubescens.pdf"},
+    "photo": {"file": "assets/plants/quercus-pubescens.webp", "title": "Quercus pubescens Tuscany.jpg", "author": "Etrusko25", "source": "https://commons.wikimedia.org/wiki/File:Quercus_pubescens_Tuscany.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Quercus cerris",
@@ -477,7 +506,8 @@
         "fr": "Ce grand chêne caduc a besoin d’espace. Ses glands se reconnaissent à leurs cupules couvertes de longues écailles."
       }
     },
-    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_cerris.pdf"}
+    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_cerris.pdf"},
+    "photo": {"file": "assets/plants/quercus-cerris.webp", "title": "Quercus cerris 4.jpg", "author": "Franz Xaver", "source": "https://commons.wikimedia.org/wiki/File:Quercus_cerris_4.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Pinus halepensis",
@@ -493,7 +523,8 @@
         "fr": "Le pin d’Alep convient aux pentes méditerranéennes ensoleillées aux étés secs. Laissez aux jeunes arbres la place de s’enraciner profondément."
       }
     },
-    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Pinus_halepensis_brutia.pdf"}
+    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Pinus_halepensis_brutia.pdf"},
+    "photo": {"file": "assets/plants/pinus-halepensis.webp", "title": "Calanques -- Calanque de Port Pin - Pinus halepensis.jpg", "author": "spacebirdy (also known as geimfyglið (:> )=| made with Sternenlaus-spirit)", "source": "https://commons.wikimedia.org/wiki/File:Calanques_--_Calanque_de_Port_Pin_-_Pinus_halepensis.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Pinus pinea",
@@ -509,7 +540,8 @@
         "fr": "Laissez la place à sa large couronne en parasol. Les cônes mûrs contiennent des pignons comestibles."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pinus-pinea/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pinus-pinea/"},
+    "photo": {"file": "assets/plants/pinus-pinea.webp", "title": "Pinus pinea Wellington Botanic Gardens.jpg", "author": "Karora", "source": "https://commons.wikimedia.org/wiki/File:Pinus_pinea_Wellington_Botanic_Gardens.jpg", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"}
   },
   {
     "scientificName": "Pinus pinaster",
@@ -525,7 +557,8 @@
         "fr": "Le pin maritime apprécie les hivers doux et humides et les étés secs. Éloignez-le des bâtiments là où les vents forts sont fréquents."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pinus-pinaster/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pinus-pinaster/"},
+    "photo": {"file": "assets/plants/pinus-pinaster.webp", "title": "Pino resinero (6344573367).jpg", "author": "jacilluch", "source": "https://commons.wikimedia.org/wiki/File:Pino_resinero_(6344573367).jpg", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"}
   },
   {
     "scientificName": "Pinus nigra",
@@ -541,7 +574,8 @@
         "fr": "Le pin noir tolère diverses situations exposées. Surveillez les jeunes arbres pendant leurs premiers étés secs."
       }
     },
-    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Pinus_nigra.pdf"}
+    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Pinus_nigra.pdf"},
+    "photo": {"file": "assets/plants/pinus-nigra.webp", "title": "Pinus nigra (subsp. nigra) sl2.jpg", "author": "Stefan.lefnaer", "source": "https://commons.wikimedia.org/wiki/File:Pinus_nigra_(subsp._nigra)_sl2.jpg", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}
   },
   {
     "scientificName": "Cupressus sempervirens",
@@ -557,7 +591,8 @@
         "fr": "Arrosez les jeunes cyprès pendant leur enracinement. Les arbres établis supportent des conditions bien plus sèches."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cupressus-sempervirens/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cupressus-sempervirens/"},
+    "photo": {"file": "assets/plants/cupressus-sempervirens.webp", "title": "Cyprès.jpg", "author": "Taoujouti Abdelmouhaïmen", "source": "https://commons.wikimedia.org/wiki/File:Cypr%C3%A8s.jpg", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}
   },
   {
     "scientificName": "Cedrus atlantica",
@@ -573,7 +608,8 @@
         "fr": "Donnez au cèdre de l’Atlas la place de déployer ses branches. Ce conifère persistant s’élargit avec l’âge."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cedrus-atlantica/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cedrus-atlantica/"},
+    "photo": {"file": "assets/plants/cedrus-atlantica.webp", "title": "Moroccan Atlantic cedar.jpg", "author": "Nikos D. Karabelas", "source": "https://commons.wikimedia.org/wiki/File:Moroccan_Atlantic_cedar.jpg", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"}
   },
   {
     "scientificName": "Cedrus libani",
@@ -589,7 +625,8 @@
         "fr": "Prévoyez une large couronne adulte même si ce conifère persistant pousse souvent lentement dans sa jeunesse."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cedrus-libani/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cedrus-libani/"},
+    "photo": {"file": "assets/plants/cedrus-libani.webp", "title": "Cèdre du Liban Barouk 2005.jpg", "author": "Olivier BEZES", "source": "https://commons.wikimedia.org/wiki/File:C%C3%A8dre_du_Liban_Barouk_2005.jpg", "license": "CC BY 2.5", "licenseUrl": "https://creativecommons.org/licenses/by/2.5/"}
   },
   {
     "scientificName": "Celtis australis",
@@ -605,7 +642,8 @@
         "fr": "Le micocoulier pousse bien en terrain chaud, ensoleillé et rocailleux. Laissez de la place à ses racines et à sa couronne adulte."
       }
     },
-    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Celtis_australis.pdf"}
+    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Celtis_australis.pdf"},
+    "photo": {"file": "assets/plants/celtis-australis.webp", "title": "Almez-2.JPG", "author": "Philmarin", "source": "https://commons.wikimedia.org/wiki/File:Almez-2.JPG", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Platanus orientalis",
@@ -621,7 +659,8 @@
         "fr": "Éloignez le platane d’Orient des bâtiments. Ses racines vigoureuses et sa large couronne demandent un grand espace."
       }
     },
-    "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/details?plantid=1487"}
+    "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/details?plantid=1487"},
+    "photo": {"file": "assets/plants/platanus-orientalis.webp", "title": "Fruits of Platanus orientalis.jpg", "author": "Samuli Lintula", "source": "https://commons.wikimedia.org/wiki/File:Fruits_of_Platanus_orientalis.jpg", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"}
   },
   {
     "scientificName": "Fraxinus angustifolia",
@@ -637,7 +676,8 @@
         "fr": "Souvent présent près des rivières, le frêne à feuilles étroites tolère des inondations temporaires sur les sites adaptés."
       }
     },
-    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Fraxinus_angustifolia.pdf"}
+    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Fraxinus_angustifolia.pdf"},
+    "photo": {"file": "assets/plants/fraxinus-angustifolia.webp", "title": "Fraxinus angustifolia LeavesCloseup 2009September25 SierraMadrona.jpg", "author": "Javier martin", "source": "https://commons.wikimedia.org/wiki/File:Fraxinus_angustifolia_LeavesCloseup_2009September25_SierraMadrona.jpg", "license": "Public domain", "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"}
   },
   {
     "scientificName": "Populus alba",
@@ -653,7 +693,8 @@
         "fr": "Le peuplier blanc s’étend par drageons. Réservez-lui de la place ou choisissez un arbre plus adapté à un petit jardin."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/populus-alba/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/populus-alba/"},
+    "photo": {"file": "assets/plants/populus-alba.webp", "title": "Populus alba 001.JPG", "author": "H. Zell", "source": "https://commons.wikimedia.org/wiki/File:Populus_alba_001.JPG", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Populus nigra",
@@ -669,7 +710,8 @@
         "fr": "Ce peuplier pousse vite. Plantez-le loin des allées et des drains, car les rejets peuvent dépasser la couronne."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/populus-nigra/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/populus-nigra/"},
+    "photo": {"file": "assets/plants/populus-nigra.webp", "title": "PopulusNigra3.jpg", "author": "Christian Fischer", "source": "https://commons.wikimedia.org/wiki/File:PopulusNigra3.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Ulmus minor",
@@ -685,7 +727,8 @@
         "fr": "L’orme champêtre supporte de brefs épisodes humides sur un sol habituellement drainant. Prévoyez de la place pour sa couronne adulte."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ulmus-minor/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ulmus-minor/"},
+    "photo": {"file": "assets/plants/ulmus-minor.webp", "title": "East Coker elm, 2.jpg", "author": "Ptelea", "source": "https://commons.wikimedia.org/wiki/File:East_Coker_elm,_2.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
     "scientificName": "Arbutus unedo",
@@ -701,7 +744,8 @@
         "fr": "En automne, les fleurs peuvent côtoyer les fruits rouges d’une floraison précédente. L’arbousier garde ses feuilles en hiver."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/arbutus-unedo/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/arbutus-unedo/"},
+    "photo": {"file": "assets/plants/arbutus-unedo.webp", "title": "Carcassonne - Arbutus unedo 02.jpg", "author": "Tylwyth Eldar", "source": "https://commons.wikimedia.org/wiki/File:Carcassonne_-_Arbutus_unedo_02.jpg", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}
   },
   {
     "scientificName": "Laurus nobilis",
@@ -717,7 +761,8 @@
         "fr": "Le laurier garde ses feuilles aromatiques en hiver. Protégez les jeunes plants des fortes gelées."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/laurus-nobilis/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/laurus-nobilis/"},
+    "photo": {"file": "assets/plants/laurus-nobilis.webp", "title": "Laurus nobilis Wawrzyn szlachetny 2019-05-26 01.jpg", "author": "Agnieszka Kwiecień, Nova", "source": "https://commons.wikimedia.org/wiki/File:Laurus_nobilis_Wawrzyn_szlachetny_2019-05-26_01.jpg", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"}
   },
   {
     "scientificName": "Cercis siliquastrum",
@@ -733,7 +778,8 @@
         "fr": "Des fleurs roses apparaissent souvent sur le bois nu au printemps. Choisissez un emplacement définitif, car l’arbre se transplante mal."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cercis-siliquastrum/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cercis-siliquastrum/"},
+    "photo": {"file": "assets/plants/cercis-siliquastrum.webp", "title": "Yahudo daraxti.jpg", "author": "SabirovaNigora", "source": "https://commons.wikimedia.org/wiki/File:Yahudo_daraxti.jpg", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"}
   },
   {
     "scientificName": "Lagerstroemia indica",
@@ -749,7 +795,8 @@
         "fr": "La floraison estivale est plus abondante en plein soleil. En jardin exposé, protégez l’arbre des vents hivernaux."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/lagerstroemia-indica/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/lagerstroemia-indica/"},
+    "photo": {"file": "assets/plants/lagerstroemia-indica.webp", "title": "Extremosa (Lagerstroemia indica) em um fim de tarde em Bagé-RS - 55013179934.jpg", "author": "Gabriel Collares", "source": "https://commons.wikimedia.org/wiki/File:Extremosa_(Lagerstroemia_indica)_em_um_fim_de_tarde_em_Bag%C3%A9-RS_-_55013179934.jpg", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"}
   },
   {
     "scientificName": "Styphnolobium japonicum",
@@ -765,7 +812,8 @@
         "fr": "Cet arbre fleurit pendant les mois chauds. Un jeune sujet peut mettre plusieurs années à fleurir."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/styphnolobium-japonicum/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/styphnolobium-japonicum/"},
+    "photo": {"file": "assets/plants/styphnolobium-japonicum.webp", "title": "Sophora japonica JPG2Aa.jpg", "author": "Jean-Pol GRANDMONT", "source": "https://commons.wikimedia.org/wiki/File:Sophora_japonica_JPG2Aa.jpg", "license": "CC BY 3.0", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"}
   },
   {
     "scientificName": "Vitex agnus-castus",
@@ -781,7 +829,8 @@
         "fr": "Les fleurs attirent les pollinisateurs en été. La plante établie tolère la sécheresse, mais un mauvais drainage peut endommager les racines."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/vitex-agnus-castus/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/vitex-agnus-castus/"},
+    "photo": {"file": "assets/plants/vitex-agnus-castus.webp", "title": "Vitex agnus-castus (15390963576).jpg", "author": "peganum from Henfield, England", "source": "https://commons.wikimedia.org/wiki/File:Vitex_agnus-castus_(15390963576).jpg", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"}
   },
   {
     "scientificName": "Selenicereus undatus",
@@ -797,6 +846,7 @@
         "fr": "Installez un support solide pour ce cactus grimpant. Ses grandes fleurs s’ouvrent la nuit."
       }
     },
-    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/"}
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/"},
+    "photo": {"file": "assets/dragon-fruit.webp", "title": "Dragonfruit.jpg", "author": "Wilhelms", "source": "https://commons.wikimedia.org/wiki/File:Dragonfruit.jpg", "license": "CC BY 3.0", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"}
   }
 ]

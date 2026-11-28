@@ -182,3 +182,24 @@ test('each catalogue entry has a unique guide link and complete localized growin
     }
   }
 });
+
+test('every catalogue entry has a distinct local photograph and reuse credit', () => {
+  const species = JSON.parse(readFileSync(new URL('../data/species.json', import.meta.url)));
+  const files = new Set();
+  const sources = new Set();
+  for (const { scientificName, photo } of species) {
+    assert.ok(photo, scientificName + ' photo');
+    assert.match(photo.file, /^assets\/(?:plants\/)?[a-z0-9-]+\.webp$/);
+    assert.ok(!files.has(photo.file), 'Duplicate photo file ' + photo.file);
+    assert.ok(!sources.has(photo.source), 'Duplicate original photo ' + photo.source);
+    files.add(photo.file);
+    sources.add(photo.source);
+    const image = readFileSync(new URL('../' + photo.file, import.meta.url));
+    assert.equal(image.toString('ascii', 8, 12), 'WEBP');
+    assert.ok(photo.title.trim());
+    assert.ok(photo.author.trim());
+    assert.match(photo.license, /^(CC0|CC BY(?:-SA)? [1-4]\.\d|Public domain)$/);
+    assert.equal(new URL(photo.source).protocol, 'https:');
+    assert.equal(new URL(photo.licenseUrl).origin, 'https://creativecommons.org');
+  }
+});

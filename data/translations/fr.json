@@ -167,5 +167,9 @@
   "youngOrchard": "L’estimation d’arrosage en été part des conseils pour les jeunes arbres fruitiers. Les besoins réels varient selon les pluies, le sol et la taille de la plante.",
   "hotOrchard": "Ce profil retient la tranche d’arrosage supérieure pour un jeune arbre dans un verger chaud et sec. Vérifiez le sol et adaptez l’apport aux conditions locales.",
   "landscape": "L’arrosage est estimé pour une couronne d’environ {size} m de diamètre pendant une semaine d’été sèche. La couronne et les besoins de votre arbre peuvent différer.",
-  "datePalm": "L’exemple du jeune palmier utilise la tranche d’arrosage la plus élevée. Les besoins réels peuvent dépasser 40 litres par semaine, surtout par forte chaleur."
+  "datePalm": "L’exemple du jeune palmier utilise la tranche d’arrosage la plus élevée. Les besoins réels peuvent dépasser 40 litres par semaine, surtout par forte chaleur.",
+  "photoBy": "Photo de",
+  "photoAdjusted": "recadrée et redimensionnée",
+  "plantPhotoAlt": "Photographie de {name}",
+  "cataloguePhotoCredits": "Chaque fiche du catalogue indique le crédit de sa photo."
 }

@@ -33,7 +33,7 @@ getCurrentSeason(new Date(2026, 2, 1), 'north'); // 'spring'
 
 The site uses separate static pages at `learn/`, `read/`, `make/`, `trees/` and `guide/`. A decoder URL uses `read/?code=44247174`. Existing homepage links with a `code` query are redirected to the reader. Relative URLs keep the site functional under a repository subpath.
 
-The directory in `data/species.json` stores localized names, a stable guide URL slug, a catalogue group, growing notes and a source for each species. The catalogue matches those records to `data/plants.json` by scientific name. Every guide currently has a provisional eight-digit profile. The original four illustrate the standard. The additional profiles include the growing scenario, the basis for the watering estimate and supporting references.
+The directory in `data/species.json` stores localized names, a stable guide URL slug, a catalogue group, growing notes, a horticultural source and photo credits for each species. The catalogue stores the photos locally for offline use. Each photo retains its listed license. The catalogue matches those records to `data/plants.json` by scientific name. Every guide currently has a provisional eight-digit profile. The original four illustrate the standard. The additional profiles include the growing scenario, the basis for the watering estimate and supporting references.
 
 ## GitHub Pages
 

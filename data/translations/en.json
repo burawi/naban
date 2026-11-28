@@ -167,5 +167,9 @@
   "youngOrchard": "The summer water estimate uses guidance for young fruit and nut trees. Actual demand varies with rainfall, soil and plant size.",
   "hotOrchard": "This profile uses the upper NABAN watering band for a young tree in a hot, dry orchard. Check the soil and adjust for local demand.",
   "landscape": "Water is estimated for a crown about {size} m across during a dry summer week. Your tree may have a different crown size and water demand.",
-  "datePalm": "The young-palm example uses the highest NABAN water band. The actual need can exceed 40 litres per week, especially in very hot conditions."
+  "datePalm": "The young-palm example uses the highest NABAN water band. The actual need can exceed 40 litres per week, especially in very hot conditions.",
+  "photoBy": "Photo by",
+  "photoAdjusted": "cropped and resized",
+  "plantPhotoAlt": "Photograph of {name}",
+  "cataloguePhotoCredits": "Each catalogue guide lists its photo credit."
 }

@@ -9,7 +9,6 @@ const SITE_ROOT = new URL('../', import.meta.url);
 const PAGE = document.body.dataset.page;
 const PLANT_KEY = new URLSearchParams(location.search).get('plant');
 const LANGUAGES = ['en', 'ar', 'fr'];
-const PROFILE_PHOTOS = new Set(['olive', 'fig', 'pomegranate', 'dragon-fruit']);
 const SYMBOLS = 'WSLUPFHD';
 const ICONS = ['', '☀', '❄', '♨', '', '✿', '', '☾'];
 const $ = id => document.getElementById(id);
@@ -334,8 +333,7 @@ function renderCatalogue() {
     total: formatNumber(results.length),
   }) : t('empty');
   $('catalogue-count').hidden = results.length === catalogueEntries.length && !query && !filter && !codedOnly;
-  $('plant-list').classList.toggle('coded-view', codedOnly);
-  $('plant-list').replaceChildren(...results.map(plant => renderPlantCard(plant, codedOnly)));
+  $('plant-list').replaceChildren(...results.map(renderPlantCard));
 }
 
 function treeUrl(page, plant) {
@@ -345,26 +343,43 @@ function treeUrl(page, plant) {
   return url.href;
 }
 
-function plantPhoto(plant, className) {
-  const photo = el('img', className);
-  photo.src = new URL('assets/' + plant.id + '.webp', SITE_ROOT);
-  photo.alt = '';
-  photo.width = 600;
-  photo.height = 360;
-  photo.loading = 'lazy';
-  return photo;
+function plantPhoto(plant, className, alt = '') {
+  const image = el('img', className);
+  image.src = new URL(plant.photo.file, SITE_ROOT);
+  image.alt = alt;
+  image.width = 640;
+  image.height = 384;
+  image.loading = 'lazy';
+  image.decoding = 'async';
+  return image;
 }
 
-function renderPlantCard(plant, codedOnly) {
+function plantPhotoFigure(plant) {
+  const { title, author, source, license, licenseUrl } = plant.photo;
+  const original = el('a', '', title);
+  original.href = source;
+  original.dir = 'auto';
+  const terms = el('a', '', license);
+  terms.href = licenseUrl;
+  const caption = el('figcaption', 'tree-photo-credit',
+    original, el('br', ''), t('photoBy') + ' ', el('bdi', '', author),
+    ' · ', terms, ' · ', t('photoAdjusted'));
+  return el('figure', 'tree-photo-figure',
+    plantPhoto(plant, 'tree-guide-photo', t('plantPhotoAlt', { name: plant.names[language] })),
+    caption);
+}
+
+function renderPlantCard(plant) {
   const name = plant.names[language];
   const title = el('h2', '', name);
-  const link = el('a', 'tree-title-link', title, scientificLabel(plant),
+  const copy = el('div', 'tree-title-copy', title, scientificLabel(plant),
     el('p', 'tree-card-summary', plant.guide.note[language]));
+  const link = el('a', 'tree-title-link');
   link.href = treeUrl('trees', plant);
   link.setAttribute('aria-label', t('viewNamedTreeGuide', { name }));
-  const card = el('article', 'plant-card');
-  if (codedOnly && PROFILE_PHOTOS.has(plant.id)) card.append(plantPhoto(plant, 'profile-photo'));
-  card.append(link);
+  if (plant.photo) link.append(plantPhoto(plant, 'profile-photo'));
+  link.append(copy);
+  const card = el('article', 'plant-card', link);
   if (plant.code) {
     const decodeLink = el('a', 'plant-code', codeText(plant.code));
     decodeLink.href = decoderHref(plant.code, plant.id);
@@ -385,7 +400,7 @@ function renderTreeGuide(plant) {
   const heading = el('div', 'tree-guide-heading',
     el('p', 'kicker', t(plant.group)), title, scientificLabel(plant));
   const masthead = el('header', 'tree-guide-masthead', heading);
-  if (PROFILE_PHOTOS.has(plant.id)) masthead.append(plantPhoto(plant, 'tree-guide-photo'));
+  if (plant.photo) masthead.append(plantPhotoFigure(plant));
   const { guide } = plant;
   const notes = el('dl', 'tree-care-grid', ...[
     ['whereToGrow', t(guide.site)],
