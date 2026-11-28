@@ -165,7 +165,7 @@ h1, h2 {
   letter-spacing: -.045em;
   line-height: 1.05;
 }
-h1 { max-inline-size: 11.75ch; margin-block-start: .7rem; font-size: clamp(2.65rem, 6.1vw, 4.6rem); }
+h1 { max-inline-size: 14ch; margin-block-start: .7rem; font-size: clamp(2.65rem, 6.1vw, 4.6rem); text-wrap: balance; }
 h2 { font-size: clamp(2.05rem, 4.1vw, 3.3rem); }
 h3 { font-size: 1.05rem; line-height: 1.3; }
 [lang="ar"] h1, [lang="ar"] h2 { font-family: var(--sans); font-weight: 750; letter-spacing: 0; line-height: 1.35; }
@@ -174,6 +174,8 @@ h3 { font-size: 1.05rem; line-height: 1.3; }
 .hero-description { margin-block: .9rem 1.35rem; max-inline-size: 43ch; color: var(--muted); }
 .actions, .text-links { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
 .text-links { margin-block-start: 1rem; gap: .5rem 1.1rem; font-size: .9rem; }
+.hero-links { gap: 0 1rem; margin-block-start: .55rem; }
+.hero-links a { display: inline-flex; align-items: center; gap: .2em; min-block-size: 2.75rem; }
 .button {
   display: inline-flex;
   justify-content: center;
@@ -204,15 +206,13 @@ h3 { font-size: 1.05rem; line-height: 1.3; }
 .specimen-heading, .specimen-name { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .3rem .8rem; }
 .specimen-heading { margin-block-end: .85rem; }
 .specimen-heading .kicker, .specimen-name i { color: var(--specimen-muted); }
-.specimen-version { font: .75rem var(--mono); color: var(--specimen-muted); letter-spacing: .07em; }
-.specimen-name strong { font-family: var(--display); font-size: clamp(1.75rem, 3vw, 2.4rem); font-weight: 500; line-height: 1.15; }
-[lang="ar"] .specimen-name strong { font-family: var(--sans); }
+.specimen-name h2 { font-size: clamp(1.75rem, 3vw, 2.4rem); line-height: 1.15; }
 .specimen-name i { font-size: .82rem; }
 .code-tile-row {
   display: grid;
   grid-template-columns: repeat(8, minmax(0, 1fr));
   gap: .28rem;
-  margin-block: .95rem 1rem;
+  margin-block: .95rem .35rem;
 }
 .code-tile-row code {
   display: grid;
@@ -226,14 +226,26 @@ h3 { font-size: 1.05rem; line-height: 1.3; }
 }
 .code-tile-row code:nth-of-type(n + 5) { color: #233629; background: #dce6c6; border-color: #dce6c6; }
 .code-tile-row code:nth-of-type(5) { margin-inline-start: .14rem; }
-.specimen-key {
+.specimen-groups, .specimen-readings {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: .48rem .35rem;
-  border-block-start: 1px solid #5f7b6b;
-  padding-block-start: .75rem;
+  gap: .6rem;
 }
-.specimen-key > div { display: flex; align-items: center; gap: .28rem; color: var(--specimen-muted); font-size: .75rem; line-height: 1.3; }
+.specimen-groups {
+  color: var(--specimen-muted);
+  text-align: center;
+  font-size: .8rem;
+  line-height: 1.35;
+}
+.specimen-readings {
+  margin-block-start: .9rem;
+  border-block-start: 1px solid #5f7b6b;
+  padding-block-start: .8rem;
+  font-size: .9rem;
+  line-height: 1.45;
+}
+.specimen-readings dt { margin-block-end: .2rem; color: var(--specimen-muted); font-size: .8rem; }
+.specimen-readings dd { font-weight: 650; }
 .attribute-icon {
   flex: none;
   display: inline-grid;
@@ -243,8 +255,6 @@ h3 { font-size: 1.05rem; line-height: 1.3; }
   color: var(--green);
   line-height: 1;
 }
-.specimen-key .attribute-icon { color: var(--specimen-muted); }
-.specimen-key code { font-size: .72em; }
 .icon-water::before {
   content: "";
   inline-size: .66em;
@@ -403,7 +413,6 @@ dialog input { display: block; inline-size: 100%; margin-block-end: .75rem; }
 
 @media (min-width: 36rem) {
   .shell { inline-size: min(100% - 3rem, 71.5rem); }
-  .specimen-key { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .decoder-toolbar .button { margin-block-start: 1.62rem; }
   .watering-grid, .attribute-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .encode-fields, .plant-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }

@@ -104,7 +104,6 @@ function translatePage() {
   document.querySelectorAll('[data-placeholder]').forEach(node => {
     node.placeholder = t(node.dataset.placeholder);
   });
-  $('example-name').textContent = plants.find(plant => plant.id === 'olive').names[language];
   renderSpecimen();
   renderDecoder();
   renderEncoder();
@@ -113,9 +112,12 @@ function translatePage() {
 }
 
 function renderSpecimen() {
-  $('specimen-key').replaceChildren(...POSITIONS.map((position, index) =>
-    el('div', '', codeText(String(index + 1)), icon(index), el('span', '', t(position)))
-  ));
+  const { water, sunlight } = decodeCode(DEFAULT_CODE);
+  $('example-name').textContent = plants.find(plant => plant.id === 'olive').names[language];
+  $('example-water-digit').textContent = t('firstDigit', { value: DEFAULT_CODE[0] });
+  $('example-water-value').textContent = t('exampleWater', { value: formatNumber(water) });
+  $('example-sun-digit').textContent = t('secondDigit', { value: DEFAULT_CODE[1] });
+  $('example-sun-value').textContent = t('exampleSun', { value: leftToRight(formatSun(sunlight)) });
 }
 
 function decoderError(code) {

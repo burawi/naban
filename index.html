@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="NABAN is an open eight-digit notation for outdoor plant care. Decode a plant label, make your own, or print the guide.">
+  <meta name="description" content="Learn how to read the eight digits on a NABAN plant label. Try the olive example, browse plant profiles, or make a code for your own label.">
   <meta name="color-scheme" content="light dark">
   <title>NABAN — نَبْعَن</title>
   <link rel="icon" href="./assets/logo.png" type="image/png">
@@ -20,9 +20,9 @@
         <span class="brand-ar" lang="ar" dir="rtl">نَبْعَن</span>
       </a>
       <nav aria-label="Site navigation" data-aria="navigation">
-        <a href="#decoder" data-i18n="decoder">Decoder</a>
-        <a href="#encoder" data-i18n="encoder">Encoder</a>
-        <a href="#catalogue" data-i18n="catalogue">Catalogue</a>
+        <a href="#decoder" data-i18n="decoder">Read a code</a>
+        <a href="#encoder" data-i18n="encoder">Make a code</a>
+        <a href="#catalogue" data-i18n="catalogueAction">Browse plants</a>
         <a href="#reference" data-i18n="reference">Reference</a>
         <a href="#about" data-i18n="about">About</a>
       </nav>
@@ -42,28 +42,43 @@
     <section id="top" class="shell hero" aria-labelledby="hero-title">
       <div>
         <p class="kicker" data-i18n="tagline">A simple plant care notation system</p>
-        <h1 id="hero-title" data-i18n="title">Eight digits to understand your plant.</h1>
-        <p class="hero-description" data-i18n="intro">NABAN records watering, sunlight, temperature and growing seasons in an open eight-digit code you can read, share or print on a plant label.</p>
+        <h1 id="hero-title" data-i18n="title">Plant care in eight digits.</h1>
+        <p class="hero-description" data-i18n="intro">A NABAN code fits on a plant label. Read it from left to right to learn how much to water, how much sun the plant needs, what temperatures it tolerates, and when to plant or harvest.</p>
         <div class="actions">
-          <a class="button primary" href="#decoder" data-i18n="decodeAction">Decode a code</a>
-          <a class="button secondary" href="#encoder" data-i18n="encodeAction">Create a code</a>
+          <a class="button primary" href="?code=44247174#decoder" data-i18n="tryExample">Try the olive example</a>
+          <a class="button secondary" href="#catalogue" data-i18n="catalogueAction">Browse plants</a>
         </div>
-        <div class="text-links">
+        <div class="text-links hero-links">
+          <a href="#decoder" data-i18n="decodeAction">Read my code</a>
+          <a href="#encoder" data-i18n="encoder">Make a code</a>
           <a href="./SPECIFICATION.md" data-i18n="specification">Specification</a>
           <a href="https://github.com/burawi/naban" lang="en">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <div class="specimen">
         <div class="specimen-heading">
-          <span class="kicker" data-i18n="exampleProfile">Example profile</span>
-          <span class="specimen-version" dir="ltr">V1.0.0</span>
+          <span class="kicker" data-i18n="exampleProfile">Plant label example</span>
+          <span class="status-badge" data-i18n="provisional">Provisional</span>
         </div>
-        <div class="specimen-name"><strong id="example-name">Olive</strong><i dir="ltr" lang="la">Olea europaea</i></div>
-        <div id="specimen-code" class="code-tile-row" dir="ltr">
+        <div class="specimen-name"><h2 id="example-name">Olive</h2><i dir="ltr" lang="la">Olea europaea</i></div>
+        <div class="code-tile-row" dir="ltr">
           <span class="sr-only">44247174</span>
           <code aria-hidden="true">4</code><code aria-hidden="true">4</code><code aria-hidden="true">2</code><code aria-hidden="true">4</code><code aria-hidden="true">7</code><code aria-hidden="true">1</code><code aria-hidden="true">7</code><code aria-hidden="true">4</code>
         </div>
-        <div id="specimen-key" class="specimen-key"></div>
+        <div class="specimen-groups" dir="ltr">
+          <span dir="auto" data-i18n="careDigits">Water, sun &amp; temperature</span>
+          <span dir="auto" data-i18n="seasonDigits">Plant seasons</span>
+        </div>
+        <dl class="specimen-readings">
+          <div>
+            <dt id="example-water-digit">First digit · 4</dt>
+            <dd id="example-water-value">40 litres of water per week in summer</dd>
+          </div>
+          <div>
+            <dt id="example-sun-digit">Second digit · 4</dt>
+            <dd id="example-sun-value">6+ hours of direct sun per day</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
@@ -73,8 +88,8 @@
     <section id="decoder" class="section-wrap" aria-labelledby="decoder-title">
       <div class="shell">
         <div class="section-heading">
-          <h2 id="decoder-title" data-i18n="decoder">Decoder</h2>
-          <p data-i18n="decoderIntro">Read the care instructions behind any NABAN code.</p>
+          <h2 id="decoder-title" data-i18n="decoder">Read a code</h2>
+          <p data-i18n="decoderIntro">Enter the eight digits from a plant label to see what they mean.</p>
         </div>
         <div class="panel decoder-panel">
           <div class="decoder-toolbar">
@@ -92,8 +107,8 @@
 
     <section id="encoder" class="shell section" aria-labelledby="encoder-title">
       <div class="section-heading">
-        <h2 id="encoder-title" data-i18n="encoder">Encoder</h2>
-        <p data-i18n="encoderIntro">Choose one predefined value for each position.</p>
+        <h2 id="encoder-title" data-i18n="encoder">Make a code</h2>
+        <p data-i18n="encoderIntro">Choose the water, sun, temperature and seasons for your plant, then copy the code onto a label.</p>
       </div>
       <div class="panel encoder-panel">
         <div id="encode-fields" class="encode-fields"></div>
@@ -102,7 +117,7 @@
           <output id="encode-output" class="generated-code" dir="ltr" for="encode-water encode-sunlight encode-minimumTemperature encode-maximumTemperature encode-planting encode-flowering encode-harvest encode-dormancy">44247174</output>
           <div class="actions">
             <button id="copy-code" class="button primary" type="button" data-i18n="copyCode">Copy code</button>
-            <a id="encode-link" class="button secondary" href="?code=44247174#decoder" data-i18n="openDecoder">Open in decoder</a>
+            <a id="encode-link" class="button secondary" href="?code=44247174#decoder" data-i18n="openDecoder">See what the code means</a>
           </div>
         </div>
       </div>
@@ -111,8 +126,8 @@
     <section id="catalogue" class="section-wrap" aria-labelledby="catalogue-title">
       <div class="shell">
         <div class="section-heading">
-          <h2 id="catalogue-title" data-i18n="catalogue">Catalogue</h2>
-          <p data-i18n="catalogueIntro">Provisional examples for outdoor cultivation in a Mediterranean climate. The care values have yet to be scientifically validated.</p>
+          <h2 id="catalogue-title" data-i18n="catalogue">Plant examples</h2>
+          <p data-i18n="catalogueIntro">Search for a plant and select its code to see the care details. These examples are for Mediterranean outdoor growing and are pending scientific validation.</p>
         </div>
         <label for="search" data-i18n="search">Search plants</label>
         <input id="search" class="search-input" type="search" data-placeholder="searchPlaceholder" placeholder="Name, scientific name or code" dir="auto">
