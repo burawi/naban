@@ -27,6 +27,11 @@ const files = new Set([
   ].map(path => absolute(path + assetQuery)),
   ...[
     './assets/logo.png',
+    './assets/olive-tree.webp',
+    './assets/olive.webp',
+    './assets/fig.webp',
+    './assets/pomegranate.webp',
+    './assets/dragon-fruit.webp',
     './assets/noto-sans-arabic.woff2',
     './assets/noto-sans-arabic-OFL.txt',
     './data/plants.json',

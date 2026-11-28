@@ -7,6 +7,7 @@ const DEFAULT_CODE = '44247174';
 const ASSET_QUERY = new URL(import.meta.url).search;
 const LANGUAGES = ['en', 'ar', 'fr'];
 const CATALOGUE_PAGE_SIZE = 12;
+const PROFILE_PHOTOS = new Set(['olive', 'fig', 'pomegranate', 'dragon-fruit']);
 const SYMBOLS = 'WSLUPFHD';
 const ICONS = ['', '☀', '❄', '♨', '', '✿', '', '☾'];
 const $ = id => document.getElementById(id);
@@ -27,6 +28,8 @@ let encoderCode = DEFAULT_CODE;
 let plants;
 let catalogueEntries;
 let catalogueLimit = CATALOGUE_PAGE_SIZE;
+let codedOnly = false;
+let decoderProfile;
 let translations;
 let copyTimer;
 
@@ -77,15 +80,45 @@ function icon(index) {
   return node;
 }
 
-function decoderHref(code) {
-  return '?' + new URLSearchParams({ code }) + '#decoder';
+function decoderHref(code, profileId) {
+  const params = new URLSearchParams({ code });
+  if (profileId) params.set('profile', profileId);
+  return '?' + params + '#decoder';
 }
 
 function readCodeFromUrl() {
-  const code = new URLSearchParams(location.search).get('code');
-  $('decode-input').value = code?.replace(/[\r\n]/g, '�') ?? DEFAULT_CODE;
+  const params = new URLSearchParams(location.search);
+  const code = params.get('code');
+  const input = $('decode-input');
+  input.value = normalizeDigits(code?.replace(/[\r\n]/g, '�') ?? '');
+  decoderProfile = plants.find(plant => plant.id === params.get('profile') && plant.code === input.value);
   renderDecoder();
   if (code !== null && !location.hash) $('decoder').scrollIntoView();
+}
+
+function normalizeDigits(value) {
+  return value.replace(/[\u0660-\u0669\u06F0-\u06F9]/g, digit => String(digit.charCodeAt(0) & 15));
+}
+
+function updateDecoderInput(event) {
+  const input = event.target;
+  const code = normalizeDigits(input.value);
+  if (code !== input.value) {
+    const { selectionStart, selectionEnd } = input;
+    input.value = code;
+    input.setSelectionRange(selectionStart, selectionEnd);
+  }
+  if (decoderProfile?.code !== code) decoderProfile = undefined;
+  const url = new URL(location.href);
+  if (validateCode(code)) {
+    url.searchParams.set('code', code);
+    url.hash = 'decoder';
+  } else {
+    url.searchParams.delete('code');
+  }
+  if (!decoderProfile) url.searchParams.delete('profile');
+  if (url.href !== location.href) history.replaceState(history.state, '', url);
+  renderDecoder(code);
 }
 
 function applyTheme() {
@@ -126,20 +159,47 @@ function renderSpecimen() {
 
 function decoderError(code) {
   if (/[^0-9]/.test(code)) return t('codeAscii');
-  if (code.length !== 8) return t('codeLength');
-  return t('codePrefix');
+  if (code.length > 8) return t('codeLength');
+  if (/[05-9]/.test(code.slice(0, 4))) return t('codePrefix');
+  return '';
+}
+
+function profileAge(plant) {
+  const ageKey = plant.referenceAgeYears === 1 ? 'ageOne'
+    : plant.referenceAgeYears === 2 && language === 'ar' ? 'ageTwo' : 'age';
+  return t(ageKey, { value: formatNumber(plant.referenceAgeYears) });
+}
+
+function scientificLabel(plant) {
+  const label = el('i', 'scientific-name', plant.scientificName);
+  label.lang = 'la';
+  label.dir = 'ltr';
+  return label;
 }
 
 function renderDecoder(code = $('decode-input').value) {
   const valid = validateCode(code);
   const error = !valid && code !== '' ? decoderError(code) : '';
-  $('decode-help').textContent = error || t('codeHint');
+  $('decode-help').textContent = error || (code && !valid ?
+    t('codeProgress', { count: formatNumber(code.length) }) : t('codeHint'));
   $('decode-help').classList.toggle('error', Boolean(error));
   $('decode-input').setAttribute('aria-invalid', String(Boolean(error)));
   $('copy-link').disabled = !valid;
   const output = $('decode-output');
   output.replaceChildren();
   if (!valid) return;
+
+  if (decoderProfile) {
+    const plant = decoderProfile;
+    const climate = plant.climate === 'Mediterranean' ? t('mediterraneanOutdoor') : plant.climate;
+    const heading = el('div', 'decoded-profile',
+      el('div', 'decoded-profile-heading',
+        el('h3', '', plant.names[language]), el('span', 'status-badge', t(plant.status))),
+      scientificLabel(plant),
+      el('p', 'plant-age', profileAge(plant) + ' · ' + climate));
+    if (plant.status === 'provisional') heading.append(el('p', 'profile-note', t('provisionalNote')));
+    output.append(heading);
+  }
 
   const attributes = decodeCode(code);
   const weekly = getSeasonalWatering(code[0]);
@@ -148,7 +208,8 @@ function renderDecoder(code = $('decode-input').value) {
   ));
   const water = el('div', 'water-summary',
     el('div', 'water-label', el('h3', '', icon(0), t('water')), el('p', '', t('waterUnit'))),
-    el('dl', 'watering-grid', ...seasonCards)
+    el('dl', 'watering-grid', ...seasonCards),
+    el('p', 'water-note', t('waterNote'))
   );
   const values = [
     t('directHours', { value: leftToRight(formatSun(attributes.sunlight)) }),
@@ -163,7 +224,7 @@ function renderDecoder(code = $('decode-input').value) {
       el('dt', '', icon(index + 1), t(position)), value);
   });
   output.append(water, el('dl', 'attribute-grid', ...cards),
-    el('div', 'care-notes', el('p', '', t('waterNote')), el('p', '', t('temperatureNote'))));
+    el('div', 'care-notes', el('p', '', t('temperatureNote'))));
 }
 
 function optionLabels() {
@@ -205,9 +266,8 @@ function updateGeneratedCode() {
 }
 
 function normalizeSearch(value) {
-  return value.toLowerCase().normalize('NFD')
+  return normalizeDigits(value).toLowerCase().normalize('NFD')
     .replace(/\p{M}/gu, '')
-    .replace(/[\u0660-\u0669\u06F0-\u06F9]/g, digit => String(digit.charCodeAt(0) & 15))
     .replace(/[’‘]/g, "'")
     .replace(/\s+[×x]\s+/g, ' ')
     .trim();
@@ -218,42 +278,59 @@ function renderCatalogue() {
   const filter = $('catalogue-filter').value;
   const collator = new Intl.Collator(language, { sensitivity: 'base' });
   const results = catalogueEntries
-    .filter(plant => !filter || (filter === 'coded' ? Boolean(plant.code) : plant.group === filter))
+    .filter(plant => (!filter || plant.group === filter) && (!codedOnly || plant.code))
     .filter(plant => [...Object.values(plant.names), plant.scientificName, plant.code ?? '']
       .some(value => normalizeSearch(value).includes(query)))
-    .sort((left, right) => Number(left.group === 'otherPlant') - Number(right.group === 'otherPlant') ||
-      Number(Boolean(right.code)) - Number(Boolean(left.code)) ||
+    .sort((left, right) => Number(Boolean(right.code)) - Number(Boolean(left.code)) ||
+      Number(left.group === 'otherPlant') - Number(right.group === 'otherPlant') ||
       collator.compare(left.names[language], right.names[language]));
   const visible = results.slice(0, catalogueLimit);
+  $('catalogue-totals').textContent = t('catalogueTotals', {
+    total: formatNumber(catalogueEntries.length), coded: formatNumber(plants.length),
+  });
+  $('catalogue-all').setAttribute('aria-pressed', String(!codedOnly));
+  $('catalogue-coded').setAttribute('aria-pressed', String(codedOnly));
   $('catalogue-count').textContent = results.length ? t('catalogueCount', {
     shown: formatNumber(visible.length), total: formatNumber(results.length),
   }) : t('empty');
   $('catalogue-more').hidden = visible.length === results.length;
-  $('plant-list').replaceChildren(...visible.map(renderPlantCard));
+  const profiles = visible.filter(plant => plant.code);
+  const species = visible.filter(plant => !plant.code);
+  $('profile-cards').replaceChildren(...profiles.map(renderPlantCard));
+  $('species-rows').replaceChildren(...species.map(renderPlantCard));
+  $('profile-cards').hidden = !profiles.length;
+  $('species-rows').hidden = !species.length;
 }
 
 function renderPlantCard(plant) {
   const name = plant.names[language];
-  const scientificName = el('i', 'scientific-name', plant.scientificName);
-  scientificName.lang = 'la';
-  scientificName.dir = 'ltr';
-  const card = el('article', 'panel plant-card', el('h3', '', name), scientificName);
+  const info = el('div', 'plant-info', el('h3', '', name), scientificLabel(plant));
+  const card = el('article', plant.code ? 'plant-card profile-card' : 'plant-card species-row');
   if (plant.code) {
-    const ageKey = plant.referenceAgeYears === 1 ? 'ageOne'
-      : plant.referenceAgeYears === 2 && language === 'ar' ? 'ageTwo' : 'age';
-    const link = el('a', 'plant-code', codeText(plant.code), el('span', 'link-arrow', '↗'));
-    link.href = decoderHref(plant.code);
-    link.setAttribute('aria-label', t('openDecoder') + ' · ' + name + ' · ' + plant.code);
-    link.lastElementChild.setAttribute('aria-hidden', 'true');
-    card.append(el('p', 'plant-age', t(ageKey, { value: formatNumber(plant.referenceAgeYears) })),
-      el('div', 'plant-card-footer', el('span', 'status-badge', t(plant.status)), link));
+    if (PROFILE_PHOTOS.has(plant.id)) {
+      const photo = el('img', 'profile-photo');
+      photo.src = './assets/' + plant.id + '.webp';
+      photo.alt = '';
+      photo.width = 600;
+      photo.height = 360;
+      photo.loading = 'lazy';
+      card.append(photo);
+    }
+    const link = el('a', 'plant-code', el('span', '', t('readCareCode')), codeText(plant.code));
+    link.href = decoderHref(plant.code, plant.id);
+    link.setAttribute('aria-label', t('readCareCode') + ' · ' + name + ' · ' + plant.code);
+    info.append(el('p', 'plant-age', profileAge(plant)),
+      el('span', 'status-badge', t(plant.status)), link);
   }
   if (plant.reference) {
-    const link = el('a', 'species-source', plant.reference.publisher);
+    const link = el('a', 'species-source', t('openSpeciesReference'));
     link.href = plant.reference.url;
     link.setAttribute('aria-label', t('speciesReference', { name, publisher: plant.reference.publisher }));
-    card.append(link);
+    const source = el('div', 'species-reference', link, el('span', 'publisher', plant.reference.publisher));
+    if (plant.code) info.append(source);
+    else return el('article', 'plant-card species-row', info, source);
   }
+  card.append(info);
   return card;
 }
 
@@ -329,6 +406,10 @@ async function loadJson(path) {
 
 async function start() {
   applyTheme();
+  const header = document.querySelector('.site-header');
+  new ResizeObserver(() => {
+    document.documentElement.style.setProperty('--header-height', header.offsetHeight + 'px');
+  }).observe(header);
   const [profiles, species, ...dictionaries] = await Promise.all([
     loadJson('./data/plants.json'),
     loadJson('./data/species.json'),
@@ -355,7 +436,7 @@ async function start() {
     applyTheme();
   });
   systemTheme.addEventListener('change', applyTheme);
-  $('decode-input').addEventListener('input', () => renderDecoder());
+  $('decode-input').addEventListener('input', updateDecoderInput);
   $('encode-fields').addEventListener('change', updateGeneratedCode);
   function updateCatalogueFilter() {
     catalogueLimit = CATALOGUE_PAGE_SIZE;
@@ -363,31 +444,41 @@ async function start() {
   }
   $('search').addEventListener('input', updateCatalogueFilter);
   $('catalogue-filter').addEventListener('change', updateCatalogueFilter);
+  function setCatalogueMode(coded) {
+    codedOnly = coded;
+    if (coded) $('catalogue-filter').value = '';
+    updateCatalogueFilter();
+  }
+  $('catalogue-all').addEventListener('click', () => setCatalogueMode(false));
+  $('catalogue-coded').addEventListener('click', () => setCatalogueMode(true));
   $('catalogue-more').addEventListener('click', () => {
     const firstNewIndex = catalogueLimit;
     catalogueLimit += CATALOGUE_PAGE_SIZE;
     renderCatalogue();
-    const firstNewCard = $('plant-list').children[firstNewIndex];
+    const firstNewCard = $('plant-list').querySelectorAll('article')[firstNewIndex];
     firstNewCard.tabIndex = -1;
     firstNewCard.focus();
   });
   $('copy-code').addEventListener('click', () => copyText(encoderCode, 'copiedCode'));
   $('copy-link').addEventListener('click', () => {
     const code = $('decode-input').value;
-    if (validateCode(code)) copyText(new URL(decoderHref(code), location.href).href, 'copiedLink');
+    if (validateCode(code)) {
+      copyText(new URL(decoderHref(code, decoderProfile?.id), location.href).href, 'copiedLink');
+    }
   });
   $('close-copy').addEventListener('click', () => $('copy-dialog').close());
   $('print').addEventListener('click', () => window.print());
 
   // Handle same-site decoder links in place and preserve back/forward navigation.
   document.addEventListener('click', event => {
-    const anchor = event.target.closest('a[href^="?code="]');
+    const anchor = event.target.closest('a[data-read-code], a[href^="?code="]');
     if (!anchor || event.defaultPrevented || event.button !== 0 ||
         event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     history.pushState(null, '', anchor.href);
     readCodeFromUrl();
-    $('decode-input').focus({ preventScroll: true });
+    const target = anchor.hasAttribute('data-read-code') ? $('decode-input') : $('decoder');
+    target.focus({ preventScroll: true });
     $('decoder').scrollIntoView();
   });
   addEventListener('popstate', readCodeFromUrl);
