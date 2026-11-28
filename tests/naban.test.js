@@ -1,0 +1,114 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import test from 'node:test';
+import {
+  validateCode, decodeCode, encodeCode, getSeasonalWatering, decodeSeason, getCurrentSeason,
+} from '../js/naban.js';
+
+test('validation requires exactly eight ASCII digits and a care prefix of 1–4', () => {
+  for (const code of ['11110000', '44449999', '44247174']) {
+    assert.equal(validateCode(code), true);
+  }
+  for (const code of [
+    null, 44247174, '', '4424717', '442471740', '44247174\n', '4424717\n',
+    ' 44247174', '４４２４７１７４', '٤٤٢٤٧١٧٤', '44247a74', '04247174', '44257174',
+  ]) {
+    assert.equal(validateCode(code), false);
+    assert.throws(() => decodeCode(code), RangeError);
+  }
+});
+
+test('the olive example resolves to measured care values and named seasons', () => {
+  assert.deepEqual(decodeCode('44247174'), {
+    water: 40,
+    sunlight: { minHours: 6, maxHours: null },
+    minimumTemperature: -5,
+    maximumTemperature: 45,
+    planting: ['autumn', 'winter'],
+    flowering: ['spring'],
+    harvest: ['autumn', 'winter'],
+    dormancy: ['winter'],
+  });
+});
+
+test('irrigation quantities match the specification for every digit', () => {
+  const expected = [
+    [2.5, 5, 2.5, 1.25],
+    [5, 10, 5, 2.5],
+    [10, 20, 10, 5],
+    [20, 40, 20, 10],
+  ];
+  expected.forEach(([spring, summer, autumn, winter], index) => {
+    assert.deepEqual(getSeasonalWatering(String(index + 1)), { spring, summer, autumn, winter });
+  });
+  assert.throws(() => getSeasonalWatering(0), RangeError);
+  assert.throws(() => getSeasonalWatering('1\n'), RangeError);
+});
+
+test('universal seasons decode exactly and encode regardless of array order', () => {
+  const expected = [
+    [], ['spring'], ['summer'], ['autumn'], ['winter'],
+    ['spring', 'summer'], ['summer', 'autumn'], ['autumn', 'winter'],
+    ['winter', 'spring'], ['spring', 'summer', 'autumn', 'winter'],
+  ];
+  expected.forEach((seasons, digit) => {
+    assert.deepEqual(decodeSeason(digit), seasons);
+    assert.equal(encodeCode({
+      ...decodeCode('44247174'), planting: [...seasons].reverse(),
+    }), '4424' + digit + '174');
+  });
+  assert.throws(() => decodeSeason('09'), RangeError);
+});
+
+test('encoder rejects unsupported values and season combinations', () => {
+  const attributes = decodeCode('44247174');
+  for (const change of [
+    { water: 30 }, { sunlight: { minHours: 3, maxHours: 5 } },
+    { minimumTemperature: -12 }, { maximumTemperature: 50 },
+    { planting: ['autumn', 'spring'] },
+    { flowering: ['spring', 'summer', 'autumn'] },
+    { dormancy: ['spring', 'spring'] },
+  ]) {
+    assert.throws(() => encodeCode({ ...attributes, ...change }), RangeError);
+  }
+  assert.throws(() => encodeCode(null), TypeError);
+});
+
+test('meteorological seasons begin in March, June, September and December', () => {
+  const north = [
+    'winter', 'winter', 'spring', 'spring', 'spring', 'summer',
+    'summer', 'summer', 'autumn', 'autumn', 'autumn', 'winter',
+  ];
+  for (let month = 0; month < 12; month++) {
+    const date = new Date(2026, month, 1);
+    assert.equal(getCurrentSeason(date), north[month]);
+    assert.equal(getCurrentSeason(date, 'south'), north[(month + 6) % 12]);
+  }
+  assert.throws(() => getCurrentSeason(new Date(NaN)), TypeError);
+  assert.throws(() => getCurrentSeason(new Date(), 'unknown'), RangeError);
+});
+
+test('all 2,560,000 valid codes round-trip', () => {
+  for (let prefix = 0; prefix < 256; prefix++) {
+    const digits = prefix.toString(4).padStart(4, '0').replace(/[0-3]/g, digit => Number(digit) + 1);
+    for (let suffix = 0; suffix < 10000; suffix++) {
+      const code = digits + String(suffix).padStart(4, '0');
+      const encoded = encodeCode(decodeCode(code));
+      if (encoded !== code) assert.equal(encoded, code);
+    }
+  }
+});
+
+test('the catalogue contains the four provisional two-year profiles', () => {
+  const profiles = JSON.parse(readFileSync(new URL('../data/plants.json', import.meta.url)));
+  assert.deepEqual(Object.fromEntries(profiles.map(({ id, code }) => [id, code])), {
+    olive: '44247174', fig: '34247664', pomegranate: '34247564', 'dragon-fruit': '23321560',
+  });
+  for (const profile of profiles) {
+    assert.equal(validateCode(profile.code), true);
+    assert.equal(profile.status, 'provisional');
+    assert.equal(profile.referenceAgeYears, 2);
+    assert.equal(profile.climate, 'Mediterranean');
+    assert.ok(profile.names.en && profile.names.ar && profile.names.fr && profile.scientificName);
+  }
+});

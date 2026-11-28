@@ -1,0 +1,9 @@
+# Contributing to NABAN
+
+Keep the notation usable on a plant label and in the field. A change to the position or meaning of any existing digit requires a major specification version. Update the specification, implementation and tests together when the standard changes. Preserve the meaning of previously published profiles within their specification version.
+
+For a catalogue profile, give it a unique ID, a scientific name, localized common names, a reference age, a climate, an eight-digit code, a verification status and a sources array. Add age, size or cultivar metadata when it materially affects the code. Distinct profiles may share a scientific name. Use `provisional` for illustrative or unverified profiles and cite relevant evidence before marking a profile `verified`. Third-party material must retain applicable licensing terms.
+
+When changing UI text, update the English, Arabic and French dictionaries. Check small screens, keyboard navigation, light and dark themes, Arabic RTL, and a single-page A4 print preview. Run `npm test` before proposing a change.
+
+The [licenses](LICENSE) cover contributions to the software, specification and original plant data.

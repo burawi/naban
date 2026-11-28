@@ -1,0 +1,42 @@
+[
+  {
+    "id": "olive",
+    "scientificName": "Olea europaea",
+    "names": { "en": "Olive", "ar": "زيتون", "fr": "Olivier" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "44247174",
+    "status": "provisional",
+    "sources": []
+  },
+  {
+    "id": "fig",
+    "scientificName": "Ficus carica",
+    "names": { "en": "Fig", "ar": "تين", "fr": "Figuier" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34247664",
+    "status": "provisional",
+    "sources": []
+  },
+  {
+    "id": "pomegranate",
+    "scientificName": "Punica granatum",
+    "names": { "en": "Pomegranate", "ar": "رمان", "fr": "Grenadier" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34247564",
+    "status": "provisional",
+    "sources": []
+  },
+  {
+    "id": "dragon-fruit",
+    "scientificName": "Selenicereus undatus",
+    "names": { "en": "Dragon fruit", "ar": "فاكهة التنين", "fr": "Fruit du dragon" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "23321560",
+    "status": "provisional",
+    "sources": []
+  }
+]

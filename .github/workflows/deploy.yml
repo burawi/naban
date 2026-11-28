@@ -1,0 +1,46 @@
+name: Deploy NABAN to GitHub Pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Test the notation
+        run: npm test
+      - uses: actions/configure-pages@v5
+      - name: Prepare the static site
+        run: |
+          mkdir _site
+          cp -R index.html sw.js SPECIFICATION.md LICENSE assets css js data _site/
+          sed -i "s/const cacheName = prefix + '1.0.0';/const cacheName = prefix + '${GITHUB_SHA}';/" _site/sw.js
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
