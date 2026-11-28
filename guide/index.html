@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Print a one-page NABAN guide to reading and writing plant labels by hand.">
+  <meta name="color-scheme" content="light dark">
+  <title>NABAN Printable Guide</title>
+  <link rel="icon" href="../assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script type="module" src="../js/app.js"></script>
+</head>
+<body data-page="guide">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../" aria-label="NABAN">
+        <img src="../assets/logo.png" alt="" width="42" height="42">
+        <span class="brand-word" lang="en">NABAN</span>
+        <span class="brand-ar" lang="ar" dir="rtl">نَبْعَن</span>
+      </a>
+
+      <nav aria-label="Site navigation" data-aria="navigation">
+        <a href="../learn/" data-i18n="navLearn">Learn</a>
+        <a href="../read/" data-i18n="navRead">Read code</a>
+        <a href="../make/" data-i18n="navMake">Make code</a>
+        <a href="../trees/" data-i18n="navTrees">Trees</a>
+        <a href="../guide/" aria-current="page" data-i18n="reference">Printable guide</a>
+      </nav>
+      <div class="preferences">
+        <label class="sr-only" for="language" data-i18n="language">Language</label>
+        <select id="language">
+          <option value="en" lang="en">English</option>
+          <option value="ar" lang="ar">العربية</option>
+          <option value="fr" lang="fr">Français</option>
+        </select>
+        <button id="theme" class="theme-button" type="button" aria-pressed="false" aria-label="Dark theme" data-aria="theme"><span aria-hidden="true">☾</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="load-error" class="shell load-error" role="alert" hidden></div>
+    <noscript><p class="shell">JavaScript is required for the interactive tools. Read the <a href="../docs/1.0.0/">NABAN specification</a> for the complete notation.</p></noscript>
+    <section id="reference" class="shell section reference-section" aria-labelledby="reference-title">
+      <div class="section-heading reference-heading">
+        <div>
+          <p class="kicker print-only">NABAN · 1.0.0</p>
+          <h1 id="reference-title" data-i18n="reference">Printable guide</h1>
+          <p data-i18n="referenceIntro">Use this sheet to read or write a plant label by hand.</p>
+        </div>
+        <button id="print" class="button secondary" type="button" data-i18n="print">Print A4 guide</button>
+      </div>
+      <div id="reference-content" class="panel reference-content"></div>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <span><strong lang="en">NABAN</strong> <span lang="ar" dir="rtl">نَبْعَن</span></span>
+    <span data-i18n="attribution">NABAN contributors</span>
+    <div class="footer-links">
+      <a href="../learn/#about" data-i18n="about">About</a>
+      <a href="../docs/1.0.0/" hreflang="en" data-i18n="documentation">Documentation</a>
+      <a href="https://github.com/burawi/naban" lang="en">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+
+</body>
+</html>

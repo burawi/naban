@@ -149,7 +149,6 @@ nav a {
 nav a:hover { color: var(--green); text-decoration: underline; }
 .site-header nav { gap: 0 clamp(.5rem, 1.7vw, 1.25rem); }
 .site-header nav a { font-size: .79rem; }
-.nav-docs-full { display: none; }
 .preferences { display: flex; align-items: center; gap: .4rem; }
 .preferences select { padding-inline: .4rem; font-size: .82rem; }
 .theme-button { inline-size: 2.75rem; padding: 0; font-size: 1.3rem; }
@@ -181,8 +180,7 @@ h3 { font-size: 1.05rem; line-height: 1.3; }
 [lang="ar"] h1 { max-inline-size: 13ch; font-size: clamp(2.05rem, 5.8vw, 4.2rem); }
 [lang="ar"] .kicker { letter-spacing: 0; }
 .hero-description { margin-block: .6rem .9rem; max-inline-size: 47ch; color: var(--muted); }
-.actions, .text-links { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
-.text-links { margin-block-start: 1rem; gap: .5rem 1.1rem; font-size: .9rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
 .button {
   display: inline-flex;
   justify-content: center;
@@ -404,28 +402,42 @@ label { display: block; margin-block-end: .3rem; font-size: .84rem; font-weight:
 .catalogue-controls { display: grid; gap: .75rem; max-inline-size: 41rem; }
 .catalogue-controls :is(input, select) { inline-size: 100%; }
 .section-heading .catalogue-totals { margin-block-start: .6rem; color: var(--green); font-weight: 750; }
-.catalogue-modes { display: flex; flex-wrap: wrap; gap: .45rem; margin-block-start: .75rem; }
-.catalogue-modes [aria-pressed="true"] { color: var(--on-green); background: var(--green); border-color: var(--green); }
-.catalogue-count { margin-block: .65rem; }
-.catalogue-more { margin-block-start: 1rem; }
-.plant-list { display: grid; gap: 1rem; }
-.profile-cards { display: grid; gap: .8rem; }
-.profile-card { min-inline-size: 0; overflow: hidden; border: 1px solid var(--line); border-radius: .7rem; background: var(--paper); }
-.profile-card:has(.profile-photo) { display: grid; grid-template-columns: minmax(0, 31%) minmax(0, 1fr); }
-.profile-photo { inline-size: 100%; block-size: auto; aspect-ratio: 5 / 3; object-fit: cover; }
-@media (max-width: 35.999rem) {
-  .profile-photo { block-size: 100%; aspect-ratio: auto; min-block-size: 0; }
+.catalogue-code-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  min-block-size: 2.75rem;
+  margin-block-start: .35rem;
+  cursor: pointer;
 }
-.profile-card .plant-info { padding: .8rem; }
-.profile-card .status-badge { display: inline-block; margin-block-start: .3rem; }
+.catalogue-code-filter input {
+  flex: none;
+  inline-size: 1rem;
+  block-size: 1rem;
+  min-block-size: 0;
+  margin: 0;
+  accent-color: var(--green);
+  cursor: pointer;
+}
+.catalogue-count { margin-block: .65rem; }
+.plant-list { display: grid; gap: .6rem; margin-block-start: .9rem; }
+.plant-card {
+  min-inline-size: 0;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  background: var(--paper);
+}
+.plant-card:has(.tree-title-link:hover) { border-color: var(--green); }
+.profile-photo {
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 5 / 3;
+  object-fit: cover;
+  border-radius: .65rem .65rem 0 0;
+}
 .scientific-name, .plant-age { font-size: .83rem; color: var(--muted); }
-.species-rows { display: grid; gap: .5rem; }
-.species-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .1rem .8rem; padding: .55rem .75rem; border-block-end: 1px solid var(--line); }
-.species-reference { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .6rem; }
-.species-source { display: inline-flex; align-items: center; min-block-size: 2.75rem; font-size: .84rem; }
-.publisher { color: var(--muted); font-size: .73rem; }
 .status-badge { background: var(--badge); color: var(--badge-ink); font-size: .72rem; font-weight: 700; padding: .12rem .5rem; border-radius: 1rem; }
-.plant-code { display: flex; align-items: center; flex-wrap: wrap; gap: .15rem .5rem; min-block-size: 2.75rem; margin-block-start: .3rem; font-size: .82rem; font-weight: 750; }
+.plant-code { display: inline-flex; align-items: center; min-block-size: 2.75rem; font-weight: 750; }
 .plant-code code { font-size: .95rem; }
 .photo-credits { font-size: .84rem; }
 .photo-credits summary { min-block-size: 2.75rem; color: var(--green); cursor: pointer; }
@@ -442,7 +454,6 @@ label { display: block; margin-block-end: .3rem; font-size: .84rem; font-weight:
 .about-grid { display: grid; gap: 1rem 2rem; }
 .about-grid .section-heading { margin-block-end: 0; }
 .about-copy { display: grid; gap: .7rem; max-inline-size: 67ch; color: var(--muted); }
-.about-copy .text-links { margin-block-start: .1rem; }
 .footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .4rem 1rem; padding-block: 1.15rem; color: var(--muted); font-size: .82rem; }
 .footer strong { color: var(--ink); letter-spacing: .08em; }
 
@@ -450,8 +461,6 @@ label { display: block; margin-block-end: .3rem; font-size: .84rem; font-weight:
 .docs-heading { padding-block-end: 1.65rem; border-block-end: 1px solid var(--line); }
 .docs-heading h1 { max-inline-size: none; }
 .docs-heading > p:not(.kicker) { max-inline-size: 62ch; margin-block-start: .85rem; color: var(--muted); }
-.docs-heading .text-links { margin-block-start: .65rem; }
-.docs-heading .text-links a { display: inline-flex; align-items: center; min-block-size: 2.75rem; }
 .docs-layout { display: grid; align-items: start; gap: 1.7rem 3rem; margin-block-start: 1.5rem; }
 .docs-toc {
   display: block;
@@ -508,15 +517,12 @@ dialog input { display: block; inline-size: 100%; margin-block-end: .75rem; }
   .catalogue-controls { grid-template-columns: 1fr minmax(11rem, auto); }
   .decoder-toolbar .button { margin-block-start: 1.62rem; }
   .watering-grid, .attribute-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .encode-fields, .profile-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .profile-card:has(.profile-photo) { display: block; }
+  .encode-fields, .plant-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-grid { grid-template-columns: 1fr 2fr; }
 }
 @media (min-width: 52rem) {
   .header-inner { grid-template-columns: auto 1fr auto; padding-block: .65rem; }
   nav { grid-row: auto; grid-column: auto; justify-content: center; gap: 0 clamp(.8rem, 1.6vw, 1.55rem); }
-  .nav-docs-full { display: inline; }
-  .nav-docs-short { display: none; }
   .hero { grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); gap: clamp(1.5rem, 5vw, 5rem); padding-block: 2.15rem; }
   .hero-photo { block-size: clamp(26rem, 38vw, 30rem); object-position: center 55%; }
   .specimen { margin: 9rem 1.2rem 1.15rem; }
@@ -525,8 +531,8 @@ dialog input { display: block; inline-size: 100%; margin-block-end: .75rem; }
   .encoder-panel { grid-template-columns: 2fr 1fr; align-items: start; }
   .encode-result { grid-column: 2; grid-row: 1; inset-block-start: calc(var(--header-height, 0px) + .75rem); padding: 1rem; }
   .encode-fields { grid-column: 1; grid-row: 1; }
-  .profile-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .species-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.15rem; }
+  .plant-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .coded-view { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .reference-content { grid-template-columns: 3fr 2fr; }
   .reference-content :is(th, td) { padding: .33rem .5rem; }
   .docs-layout { grid-template-columns: 15rem minmax(0, 1fr); }
@@ -570,11 +576,141 @@ dialog input { display: block; inline-size: 100%; margin-block-end: .75rem; }
   #reference { inline-size: 100%; margin: 0; padding: 0; }
   .print-only { display: block; }
   .reference-heading { margin-block-end: 4mm; }
-  .reference-heading h2 { font-size: 29pt; }
   .reference-content { grid-template-columns: 3fr 2fr; border: 0; border-radius: 0; padding: 0; }
   .reference-content, .reference-column { gap: 3mm; }
   .reference-content table { font-size: 9.25pt; break-inside: avoid; }
   .reference-content caption { font-size: 9.5pt; margin-block-end: 1mm; }
   .reference-content :is(th, td) { padding: 1.45mm 1mm; }
   .reference-notes { font-size: 9pt; }
+}
+
+.site-header nav a[aria-current="page"] {
+  color: var(--green);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .36rem;
+}
+.footer { border-block-start: 1px solid var(--line); }
+.footer-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+.footer-links a { display: inline-flex; align-items: center; gap: .28em; min-block-size: 2rem; }
+main .section-heading h1 { max-inline-size: none; margin-block-start: 0; font-size: clamp(2.2rem, 5vw, 3.65rem); }
+.home-paths { padding-block: 1.1rem; }
+.home-path-grid { display: grid; gap: .7rem; }
+.home-path {
+  display: grid;
+  align-content: start;
+  gap: .2rem;
+  padding: .8rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  background: var(--paper);
+  text-decoration: none;
+}
+.home-path:hover { border-color: var(--green); }
+.home-path strong { font-size: 1.05rem; }
+.home-path span { color: var(--muted); font-size: .9rem; }
+.story {
+  max-inline-size: 54rem;
+  display: grid;
+  gap: clamp(1.65rem, 4vw, 3rem);
+  padding-block: clamp(2rem, 6vw, 4.5rem);
+}
+.story-intro, .story-next, .story-example { display: grid; gap: .75rem; }
+.story h1 { max-inline-size: 18ch; margin: 0; }
+.story p { max-inline-size: 60ch; }
+.story-lead { font-size: clamp(1.08rem, 2vw, 1.26rem); }
+.story-example {
+  padding: clamp(1rem, 3vw, 1.85rem);
+  border: 1px solid var(--line);
+  border-radius: .8rem;
+  background: var(--paper);
+}
+.story-code { display: flex; flex-wrap: wrap; gap: .5rem; }
+.story-code code {
+  padding: .24rem .5rem;
+  border-radius: .36rem;
+  background: var(--tint);
+  color: var(--green);
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  letter-spacing: .085em;
+}
+.story-groups { display: grid; gap: 1rem; margin-block: .25rem; }
+.story-groups dt, .tree-care-grid dt { font-weight: 750; }
+.story-groups dd, .tree-care-grid dd { margin-block-start: .26rem; }
+.story-note { color: var(--muted); font-size: .9rem; }
+.story-example .button { justify-self: start; }
+.docs-heading > .actions { margin-block-start: 1rem; }
+
+.tree-title-link {
+  position: relative;
+  display: block;
+  padding-block: .8rem;
+  padding-inline: .9rem 2rem;
+  border-radius: .65rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+.tree-title-link h2 {
+  font-family: var(--sans);
+  font-size: 1.06rem;
+  font-weight: 750;
+  line-height: 1.3;
+}
+.tree-title-link:hover h2 { color: var(--green); text-decoration: underline; }
+.tree-title-link::after {
+  position: absolute;
+  inset-block-start: .65rem;
+  inset-inline-end: .8rem;
+  color: var(--green);
+  content: '→' / '';
+}
+[dir="rtl"] .tree-title-link::after { content: '←' / ''; }
+.tree-card-summary {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  margin-block-start: .2rem;
+  color: var(--muted);
+  font-size: .88rem;
+}
+.tree-card-profile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 .6rem;
+  padding-inline: .9rem;
+  border-block-start: 1px solid var(--line);
+}
+.tree-guide { max-inline-size: 58rem; }
+.tree-guide-back { display: inline-flex; align-items: center; min-block-size: 2.75rem; margin-block-end: .4rem; }
+.tree-guide-masthead {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-block-end: 1.3rem;
+}
+.tree-guide-heading h1 { max-inline-size: 21ch; margin-block: .32rem; }
+.tree-guide-photo { inline-size: min(100%, 15rem); block-size: auto; border-radius: .65rem; }
+.tree-care-grid { display: grid; gap: .7rem; }
+.tree-care-grid > div {
+  padding: .95rem 1.05rem;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  background: var(--paper);
+}
+.tree-guide-source { margin-block: .85rem 1.55rem; color: var(--muted); font-size: .88rem; }
+.tree-code-panel { display: grid; justify-items: start; gap: .65rem; padding: clamp(1rem, 3vw, 1.5rem); }
+.tree-code-panel h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); }
+.tree-code-panel p { max-inline-size: 58ch; }
+.tree-profile-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .7rem; }
+
+@media (min-width: 44rem) {
+  .home-path-grid, .tree-care-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .story-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media print {
+  main .reference-heading h1 { font-size: 29pt; }
 }

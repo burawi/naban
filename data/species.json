@@ -3,300 +3,800 @@
     "scientificName": "Olea europaea",
     "names": {"en": "Olive", "ar": "زيتون", "fr": "Olivier"},
     "group": "fruitNut",
+    "slug": "olea-europaea",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_dryOnce",
+      "note": {
+        "en": "Once established, olives handle dry weather. A young tree still needs attention through its first dry summers.",
+        "ar": "يتحمّل الزيتون الجفاف بعد أن يستقرّ، لكن الشجرة الصغيرة تحتاج إلى متابعة خلال سنواتها الأولى، خصوصاً في الصيف الجاف.",
+        "fr": "Une fois établi, l’olivier supporte la sécheresse. Surveillez encore un jeune arbre pendant ses premiers étés secs."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/olea-europaea/"}
   },
   {
     "scientificName": "Ficus carica",
     "names": {"en": "Fig", "ar": "تين", "fr": "Figuier"},
     "group": "fruitNut",
+    "slug": "ficus-carica",
+    "guide": {
+      "site": "site_sunOrShade",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Figs can ripen in late summer or autumn. The tiny flowers grow inside the developing fig.",
+        "ar": "قد ينضج التين في أواخر الصيف أو الخريف. أزهاره الصغيرة تنمو داخل الثمرة وهي تتكوّن.",
+        "fr": "Les figues peuvent mûrir à la fin de l’été ou en automne. Les petites fleurs se forment à l’intérieur de la figue."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ficus-carica/"}
   },
   {
     "scientificName": "Punica granatum",
     "names": {"en": "Pomegranate", "ar": "رمان", "fr": "Grenadier"},
     "group": "fruitNut",
+    "slug": "punica-granatum",
+    "guide": {
+      "site": "site_warmSun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Pomegranates lose their leaves in the cool season. Harvest timing varies by cultivar and climate.",
+        "ar": "يفقد الرمان أوراقه في الموسم البارد. يختلف موعد القطاف حسب الصنف والمناخ.",
+        "fr": "Le grenadier perd ses feuilles en saison froide. La date de récolte dépend de la variété et du climat."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/punica-granatum/"}
   },
   {
     "scientificName": "Prunus dulcis",
     "names": {"en": "Almond", "ar": "لوز", "fr": "Amandier"},
     "group": "fruitNut",
+    "slug": "prunus-dulcis",
+    "guide": {
+      "site": "site_shelteredSun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "The flowers open early, often before the leaves. Choose a spot where cold air does not collect.",
+        "ar": "تتفتح الأزهار مبكراً، غالباً قبل ظهور الأوراق. تجنّب المواقع المنخفضة التي يتجمّع فيها الهواء البارد.",
+        "fr": "Les fleurs s’ouvrent tôt, souvent avant les feuilles. Évitez les endroits où l’air froid s’accumule."
+      }
+    },
     "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/13964/prunus-dulcis/details"}
   },
   {
     "scientificName": "Prunus persica",
     "names": {"en": "Peach", "ar": "خوخ", "fr": "Pêcher"},
     "group": "fruitNut",
+    "slug": "prunus-persica",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Choose a variety whose winter chilling needs match your area. Peaches and nectarines are both forms of this tree.",
+        "ar": "اختر صنفاً تناسب حاجته إلى برودة الشتاء منطقتك. الدراق العادي والأملس ينتميان إلى النوع نفسه.",
+        "fr": "Choisissez une variété dont les besoins en froid hivernal correspondent à votre région. Pêchers et nectariniers appartiennent à la même espèce."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-persica/"}
   },
   {
     "scientificName": "Prunus armeniaca",
     "names": {"en": "Apricot", "ar": "مشمش", "fr": "Abricotier"},
     "group": "fruitNut",
+    "slug": "prunus-armeniaca",
+    "guide": {
+      "site": "site_shelteredSun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Apricot flowers open before the leaves and can be damaged by a late frost. Leave room for the spreading crown.",
+        "ar": "يزهر المشمش قبل ظهور الأوراق وقد يتضرّر من الصقيع المتأخر. اترك له مساحة ليتمدّد تاجه.",
+        "fr": "Les fleurs de l’abricotier s’ouvrent avant les feuilles et craignent le gel tardif. Prévoyez de la place pour sa couronne étalée."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-armeniaca/"}
   },
   {
     "scientificName": "Prunus domestica",
     "names": {"en": "European plum", "ar": "برقوق أوروبي", "fr": "Prunier domestique"},
     "group": "fruitNut",
+    "slug": "prunus-domestica",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "European plums flower in spring. Check whether your variety needs another compatible plum nearby to set fruit.",
+        "ar": "يزهر البرقوق الأوروبي في الربيع. تحقّق مما إذا كان صنفك يحتاج إلى شجرة برقوق متوافقة كي يثمر.",
+        "fr": "Le prunier européen fleurit au printemps. Vérifiez si votre variété a besoin d’un autre prunier compatible pour fructifier."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-domestica/"}
   },
   {
     "scientificName": "Malus domestica",
     "names": {"en": "Apple", "ar": "تفاح", "fr": "Pommier"},
     "group": "fruitNut",
+    "slug": "malus-domestica",
+    "guide": {
+      "site": "site_sunOrShade",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Ask about winter chill and a compatible pollinating variety when buying an apple tree, especially in mild-winter areas.",
+        "ar": "عند شراء شجرة تفاح اسأل عن حاجتها إلى برودة الشتاء وعن الصنف الملقّح المناسب، خاصة في المناطق ذات الشتاء المعتدل.",
+        "fr": "À l’achat, renseignez-vous sur les besoins en froid et sur les variétés pollinisatrices, surtout si vos hivers sont doux."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/malus-domestica/"}
   },
   {
     "scientificName": "Pyrus communis",
     "names": {"en": "European pear", "ar": "كمثرى أوروبية", "fr": "Poirier commun"},
     "group": "fruitNut",
+    "slug": "pyrus-communis",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_drain",
+      "note": {
+        "en": "A dwarfing rootstock keeps a pear tree smaller. Ask which varieties flower at the same time for pollination.",
+        "ar": "يحدّ الأصل المقزّم من حجم شجرة الإجاص. اسأل عن الأصناف التي تتزامن أزهارها لضمان التلقيح.",
+        "fr": "Un porte-greffe nanifiant limite la taille du poirier. Renseignez-vous sur les variétés qui fleurissent en même temps pour la pollinisation."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pyrus-communis/"}
   },
   {
     "scientificName": "Cydonia oblonga",
     "names": {"en": "Quince", "ar": "سفرجل", "fr": "Cognassier"},
     "group": "fruitNut",
+    "slug": "cydonia-oblonga",
+    "guide": {
+      "site": "site_shelteredSun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Quince flowers in spring. Pick the fragrant fruit when it turns golden in autumn.",
+        "ar": "يزهر السفرجل في الربيع. اقطف ثماره العطِرة عندما يصبح لونها ذهبياً في الخريف.",
+        "fr": "Le cognassier fleurit au printemps. Cueillez ses fruits parfumés lorsqu’ils deviennent dorés en automne."
+      }
+    },
     "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/fruit/quince/grow-your-own"}
   },
   {
     "scientificName": "Prunus avium",
     "names": {"en": "Sweet cherry", "ar": "كرز حلو", "fr": "Cerisier doux"},
     "group": "fruitNut",
+    "slug": "prunus-avium",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Some sweet cherries need a second compatible variety. Check before planting a single tree.",
+        "ar": "تحتاج بعض أصناف الكرز الحلو إلى صنف ثانٍ متوافق للتلقيح. تحقّق قبل غرس شجرة واحدة.",
+        "fr": "Certains cerisiers doux ont besoin d’une seconde variété compatible. Vérifiez avant de planter un arbre seul."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-avium/"}
   },
   {
     "scientificName": "Prunus cerasus",
     "names": {"en": "Sour cherry", "ar": "كرز حامض", "fr": "Griottier"},
     "group": "fruitNut",
+    "slug": "prunus-cerasus",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Expect white flowers in late spring and tart cherries in summer. The tree can send up shoots from its roots.",
+        "ar": "تظهر أزهار بيضاء في أواخر الربيع وثمار حامضة في الصيف. قد تنمو خلفات من الجذور.",
+        "fr": "Attendez-vous à des fleurs blanches en fin de printemps et à des cerises acidulées en été. Des rejets peuvent pousser depuis les racines."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-cerasus/"}
   },
   {
     "scientificName": "Eriobotrya japonica",
     "names": {"en": "Loquat", "ar": "بشملة يابانية", "fr": "Néflier du Japon"},
     "group": "fruitNut",
+    "slug": "eriobotrya-japonica",
+    "guide": {
+      "site": "site_sunOrShade",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Loquat flowers in the cool months. Frost can spoil the crop while the evergreen tree survives.",
+        "ar": "تزهر البشملة في الأشهر الباردة. قد يتلف الصقيع المحصول حتى إن بقيت الشجرة الدائمة الخضرة حيّة.",
+        "fr": "Le néflier du Japon fleurit pendant la saison fraîche. Le gel peut compromettre la récolte même si l’arbre persistant survit."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/eriobotrya-japonica/"}
   },
   {
     "scientificName": "Diospyros kaki",
     "names": {"en": "Japanese persimmon", "ar": "كاكي", "fr": "Plaqueminier du Japon"},
     "group": "fruitNut",
+    "slug": "diospyros-kaki",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Check the variety before picking. Astringent persimmons need to soften before eating, while others can be eaten firm.",
+        "ar": "تحقّق من الصنف قبل القطاف. تؤكل الأصناف القابضة بعد أن تلين، ويمكن أكل أصناف أخرى وهي متماسكة.",
+        "fr": "Vérifiez la variété avant la cueillette. Les kakis astringents se mangent très mûrs, tandis que d’autres se mangent fermes."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/diospyros-kaki/"}
   },
   {
     "scientificName": "Ziziphus jujuba",
     "names": {"en": "Chinese jujube", "ar": "عناب صيني", "fr": "Jujubier de Chine"},
     "group": "fruitNut",
+    "slug": "ziziphus-jujuba",
+    "guide": {
+      "site": "site_sunOrShade",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Jujube suits warm sites and tolerates alkaline soil. Watch for thorns when picking fruit or working around the tree.",
+        "ar": "يناسب العنّاب المواقع الدافئة ويتحمّل التربة القلوية. انتبه للأشواك عند القطاف أو العمل قرب الشجرة.",
+        "fr": "Le jujubier apprécie la chaleur et supporte les sols alcalins. Faites attention aux épines lors de la récolte."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/"}
   },
   {
     "scientificName": "Ceratonia siliqua",
     "names": {"en": "Carob", "ar": "خروب", "fr": "Caroubier"},
     "group": "fruitNut",
+    "slug": "ceratonia-siliqua",
+    "guide": {
+      "site": "site_warmSun",
+      "soil": "soil_dryOnce",
+      "note": {
+        "en": "Carob pods are ready to pick once they turn glossy brown. Leave room for this evergreen tree to spread.",
+        "ar": "تُقطف قرون الخروب عندما تصبح بنية لامعة. اترك مساحة لهذه الشجرة دائمة الخضرة كي تتمدّد.",
+        "fr": "Récoltez les gousses de caroube lorsqu’elles deviennent brunes et brillantes. Laissez de la place à cet arbre persistant."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ceratonia-siliqua/"}
   },
   {
     "scientificName": "Morus alba",
     "names": {"en": "White mulberry", "ar": "توت أبيض", "fr": "Mûrier blanc"},
     "group": "fruitNut",
+    "slug": "morus-alba",
+    "guide": {
+      "site": "site_sunOrShade",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Its spreading crown needs room. Plant away from busy paving where fallen fruit would be a nuisance.",
+        "ar": "يحتاج تاج التوت الأبيض المتمدّد إلى مساحة. اغرسه بعيداً عن الممرات كثيرة الاستخدام حيث تتساقط الثمار.",
+        "fr": "Sa couronne étalée demande de la place. Éloignez-le des allées très fréquentées où les fruits tomberaient."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/morus-alba/"}
   },
   {
     "scientificName": "Morus nigra",
     "names": {"en": "Black mulberry", "ar": "توت أسود", "fr": "Mûrier noir"},
     "group": "fruitNut",
+    "slug": "morus-nigra",
+    "guide": {
+      "site": "site_shelteredSun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Pick dark, soft berries as they ripen. Ripe fruit bruises easily, so handle it gently.",
+        "ar": "اقطف الثمار الداكنة والليّنة عند نضجها. تناولها برفق لأنها تتضرّر بسهولة.",
+        "fr": "Cueillez les fruits foncés et souples au fur et à mesure qu’ils mûrissent. Manipulez-les avec soin."
+      }
+    },
     "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/fruit/mulberries/grow-your-own"}
   },
   {
     "scientificName": "Pistacia vera",
     "names": {"en": "Pistachio", "ar": "فستق حلبي", "fr": "Pistachier vrai"},
     "group": "fruitNut",
+    "slug": "pistacia-vera",
+    "guide": {
+      "site": "site_warmSun",
+      "soil": "soil_deepDrain",
+      "note": {
+        "en": "Pistachio needs summer heat and winter chill. Nut-bearing female trees need a male that sheds pollen at the right time.",
+        "ar": "يحتاج الفستق إلى حرارة الصيف وبرودة الشتاء. تحتاج الأشجار الأنثوية إلى شجرة ذكر تتزامن فترة تلقيحها مع الإزهار.",
+        "fr": "Le pistachier demande de la chaleur en été et du froid en hiver. Les arbres femelles ont besoin d’un mâle dont le pollen arrive au bon moment."
+      }
+    },
     "reference": {"publisher": "New Mexico State Extension", "url": "https://pubs.nmsu.edu/_circulars/CR532/index.html"}
   },
   {
     "scientificName": "Juglans regia",
     "names": {"en": "Common walnut", "ar": "جوز شائع", "fr": "Noyer commun"},
     "group": "fruitNut",
+    "slug": "juglans-regia",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Walnuts mature in autumn. Leave space for the wide crown of a mature tree.",
+        "ar": "ينضج الجوز في الخريف. اترك مساحة كافية لتاج الشجرة العريض عند اكتمال نموّها.",
+        "fr": "Les noix mûrissent en automne. Prévoyez la place pour la large couronne d’un noyer adulte."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/juglans-regia/"}
   },
   {
     "scientificName": "Castanea sativa",
     "names": {"en": "Sweet chestnut", "ar": "كستناء أوروبية", "fr": "Châtaignier commun"},
     "group": "fruitNut",
+    "slug": "castanea-sativa",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_acidDrain",
+      "note": {
+        "en": "Sweet chestnuts thrive on suitable acidic to neutral ground. Wear gloves when handling the spiny burs.",
+        "ar": "تناسب الكستناء تربة حمضية إلى متعادلة. استعمل قفّازات عند التعامل مع الأغلفة الشوكية.",
+        "fr": "Le châtaignier apprécie un sol acide à neutre. Portez des gants pour manipuler les bogues épineuses."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/castanea-sativa/"}
   },
   {
     "scientificName": "Citrus × limon",
     "names": {"en": "Lemon", "ar": "ليمون", "fr": "Citronnier"},
     "group": "fruitNut",
+    "slug": "citrus-limon",
+    "guide": {
+      "site": "site_shelteredSun",
+      "soil": "soil_citrusWater",
+      "note": {
+        "en": "Choose a warm, wind-sheltered position. Protect young growth from frost, particularly on exposed sites.",
+        "ar": "اختر موضعاً دافئاً ومحميّاً من الرياح. احمِ النموّات الصغيرة من الصقيع خصوصاً في المواقع المكشوفة.",
+        "fr": "Choisissez un emplacement chaud à l’abri du vent. Protégez les jeunes pousses du gel, surtout en situation exposée."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-limon/"}
   },
   {
     "scientificName": "Citrus × sinensis",
     "names": {"en": "Sweet orange", "ar": "برتقال حلو", "fr": "Oranger doux"},
     "group": "fruitNut",
+    "slug": "citrus-sinensis",
+    "guide": {
+      "site": "site_shelteredSun",
+      "soil": "soil_citrusWater",
+      "note": {
+        "en": "Morning sun helps dry the leaves. Harvest timing depends on the orange variety and the local climate.",
+        "ar": "تساعد شمس الصباح على تجفيف الأوراق. يختلف موعد القطاف حسب صنف البرتقال والمناخ المحلي.",
+        "fr": "Le soleil matinal aide à sécher les feuilles. La période de récolte dépend de la variété et du climat local."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-sinensis/"}
   },
   {
     "scientificName": "Citrus reticulata",
     "names": {"en": "Mandarin", "ar": "يوسفي", "fr": "Mandarinier"},
     "group": "fruitNut",
+    "slug": "citrus-reticulata",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_citrusWater",
+      "note": {
+        "en": "Mandarins are available in early, mid- and late-season varieties. Ask the nursery when your chosen variety ripens locally.",
+        "ar": "توجد أصناف يوسفي مبكّرة ومتوسّطة ومتأخّرة النضج. اسأل المشتل عن موعد نضج صنفك في منطقتك.",
+        "fr": "Il existe des mandariniers précoces, de mi-saison et tardifs. Demandez à la pépinière quand votre variété mûrit dans la région."
+      }
+    },
     "reference": {"publisher": "UF/IFAS Extension", "url": "https://edis.ifas.ufl.edu/publication/HS132/pdf"}
   },
   {
     "scientificName": "Citrus × paradisi",
     "names": {"en": "Grapefruit", "ar": "جريب فروت", "fr": "Pomélo"},
     "group": "fruitNut",
+    "slug": "citrus-paradisi",
+    "guide": {
+      "site": "site_warmSun",
+      "soil": "soil_citrusWater",
+      "note": {
+        "en": "Grapefruit needs warmth for fruit. Give it a sunny position and avoid ground that stays saturated.",
+        "ar": "يحتاج الجريب فروت إلى الدفء للإثمار. اختر له مكاناً مشمساً وتجنّب التربة التي تبقى مشبعة بالماء.",
+        "fr": "Le pomélo a besoin de chaleur pour fructifier. Donnez-lui du soleil et évitez les terrains qui restent gorgés d’eau."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-paradisi/"}
   },
   {
     "scientificName": "Phoenix dactylifera",
     "names": {"en": "Date palm", "ar": "نخيل التمر", "fr": "Dattier"},
     "group": "fruitNut",
+    "slug": "phoenix-dactylifera",
+    "guide": {
+      "site": "site_warmSun",
+      "soil": "soil_palmSoil",
+      "note": {
+        "en": "Female date palms bear the fruit. In a planting with few palms, hand pollination is an option where pollen is available.",
+        "ar": "تحمل إناث نخيل التمر الثمار. يمكن التلقيح اليدوي في الغرسات الصغيرة إذا توفّر اللقاح.",
+        "fr": "Les palmiers dattiers femelles portent les fruits. Dans une petite plantation, on peut polliniser à la main si du pollen est disponible."
+      }
+    },
     "reference": {"publisher": "UF/IFAS Extension", "url": "https://edis.ifas.ufl.edu/publication/FR314/pdf"}
   },
   {
     "scientificName": "Quercus suber",
     "names": {"en": "Cork oak", "ar": "بلوط الفلين", "fr": "Chêne-liège"},
     "group": "shadeWoodland",
+    "slug": "quercus-suber",
+    "guide": {
+      "site": "site_sunOrShade",
+      "soil": "soil_acidDrain",
+      "note": {
+        "en": "Choose acidic ground for cork oak. The rough cork bark develops as the evergreen tree matures.",
+        "ar": "اختر تربة حمضية للبلوط الفلّيني. يزداد سمك قشرته الفلّينية مع نمو هذه الشجرة الدائمة الخضرة.",
+        "fr": "Choisissez un terrain acide pour le chêne-liège. Son écorce de liège se développe avec l’âge."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/quercus-suber/"}
   },
   {
     "scientificName": "Quercus ilex",
     "names": {"en": "Holm oak", "ar": "بلوط أخضر", "fr": "Chêne vert"},
     "group": "shadeWoodland",
+    "slug": "quercus-ilex",
+    "guide": {
+      "site": "site_sunOrShade",
+      "soil": "soil_dryOnce",
+      "note": {
+        "en": "Holm oak holds its leathery leaves through winter. Young plants can establish in partial shade.",
+        "ar": "يحتفظ السنديان الأخضر بأوراقه الجلدية في الشتاء. يمكن للشتلات أن تنمو في الظلّ الجزئي.",
+        "fr": "Le chêne vert garde ses feuilles coriaces en hiver. Les jeunes plants peuvent s’établir à mi-ombre."
+      }
+    },
     "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_ilex.pdf"}
   },
   {
     "scientificName": "Quercus pubescens",
     "names": {"en": "Downy oak", "ar": "بلوط زغبي", "fr": "Chêne pubescent"},
     "group": "shadeWoodland",
+    "slug": "quercus-pubescens",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_dryOnce",
+      "note": {
+        "en": "Downy oak often grows on warm, dry slopes. The soft fuzz beneath young leaves helps identify it.",
+        "ar": "ينمو البلوط الزغبي كثيراً على المنحدرات الدافئة والجافّة. يمكن تمييزه بالزغب أسفل أوراقه الصغيرة.",
+        "fr": "Le chêne pubescent pousse souvent sur les pentes chaudes et sèches. Le duvet sous ses jeunes feuilles aide à le reconnaître."
+      }
+    },
     "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_pubescens.pdf"}
   },
   {
     "scientificName": "Quercus cerris",
     "names": {"en": "Turkey oak", "ar": "بلوط تركي", "fr": "Chêne chevelu"},
     "group": "shadeWoodland",
+    "slug": "quercus-cerris",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_drain",
+      "note": {
+        "en": "This large deciduous oak needs space. Look for the distinctive whiskery cups around its acorns.",
+        "ar": "يحتاج هذا البلوط الكبير المتساقط الأوراق إلى مساحة. يمكن تمييز ثماره من القُبَيعات ذات الزوائد الطويلة.",
+        "fr": "Ce grand chêne caduc a besoin d’espace. Ses glands se reconnaissent à leurs cupules couvertes de longues écailles."
+      }
+    },
     "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_cerris.pdf"}
   },
   {
     "scientificName": "Pinus halepensis",
     "names": {"en": "Aleppo pine", "ar": "صنوبر حلبي", "fr": "Pin d’Alep"},
     "group": "shadeWoodland",
+    "slug": "pinus-halepensis",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_dryOnce",
+      "note": {
+        "en": "Aleppo pine suits sunny Mediterranean slopes with dry summers. Give a young tree room to establish deep roots.",
+        "ar": "يناسب الصنوبر الحلبي المنحدرات المشمسة ذات الصيف الجاف. اترك للشجرة الصغيرة مجالاً لتمتدّ جذورها في العمق.",
+        "fr": "Le pin d’Alep convient aux pentes méditerranéennes ensoleillées aux étés secs. Laissez aux jeunes arbres la place de s’enraciner profondément."
+      }
+    },
     "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Pinus_halepensis_brutia.pdf"}
   },
   {
     "scientificName": "Pinus pinea",
     "names": {"en": "Stone pine", "ar": "صنوبر ثمري", "fr": "Pin parasol"},
     "group": "shadeWoodland",
+    "slug": "pinus-pinea",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_dryOnce",
+      "note": {
+        "en": "Allow space for the wide, umbrella-shaped crown. The tree gives edible pine nuts once it produces mature cones.",
+        "ar": "اترك مساحة لتاجه العريض الشبيه بالمظلّة. تحتوي المخاريط الناضجة على حبّات صنوبر صالحة للأكل.",
+        "fr": "Laissez la place à sa large couronne en parasol. Les cônes mûrs contiennent des pignons comestibles."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pinus-pinea/"}
   },
   {
     "scientificName": "Pinus pinaster",
     "names": {"en": "Maritime pine", "ar": "صنوبر بحري", "fr": "Pin maritime"},
     "group": "shadeWoodland",
+    "slug": "pinus-pinaster",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_dryOnce",
+      "note": {
+        "en": "Maritime pine suits mild, wet winters and dry summers. Give it space away from buildings where strong winds are common.",
+        "ar": "يناسب الصنوبر البحري الشتاء المعتدل الماطر والصيف الجاف. أبعده عن المباني في المناطق ذات الرياح القويّة.",
+        "fr": "Le pin maritime apprécie les hivers doux et humides et les étés secs. Éloignez-le des bâtiments là où les vents forts sont fréquents."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pinus-pinaster/"}
   },
   {
     "scientificName": "Pinus nigra",
     "names": {"en": "Black pine", "ar": "صنوبر أسود", "fr": "Pin noir"},
     "group": "shadeWoodland",
+    "slug": "pinus-nigra",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_dryOnce",
+      "note": {
+        "en": "Black pine tolerates a range of exposed sites. Monitor young trees during their first dry summers.",
+        "ar": "يتحمّل الصنوبر الأسود عدّة أنواع من المواقع المكشوفة. راقب الأشجار الصغيرة خلال مواسم الصيف الجافّة الأولى.",
+        "fr": "Le pin noir tolère diverses situations exposées. Surveillez les jeunes arbres pendant leurs premiers étés secs."
+      }
+    },
     "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Pinus_nigra.pdf"}
   },
   {
     "scientificName": "Cupressus sempervirens",
     "names": {"en": "Mediterranean cypress", "ar": "سرو متوسطي", "fr": "Cyprès de Provence"},
     "group": "shadeWoodland",
+    "slug": "cupressus-sempervirens",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_dryOnce",
+      "note": {
+        "en": "Young cypresses need water while rooting in. Established trees cope with much drier conditions.",
+        "ar": "اسقِ أشجار السرو الصغيرة حتى تستقرّ جذورها. تتحمّل الأشجار المستقرّة ظروفاً أكثر جفافاً.",
+        "fr": "Arrosez les jeunes cyprès pendant leur enracinement. Les arbres établis supportent des conditions bien plus sèches."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cupressus-sempervirens/"}
   },
   {
     "scientificName": "Cedrus atlantica",
     "names": {"en": "Atlas cedar", "ar": "أرز أطلسي", "fr": "Cèdre de l’Atlas"},
     "group": "shadeWoodland",
+    "slug": "cedrus-atlantica",
+    "guide": {
+      "site": "site_sunOrShade",
+      "soil": "soil_drain",
+      "note": {
+        "en": "Give Atlas cedar room to develop its spreading branches. The outline broadens as this evergreen conifer ages.",
+        "ar": "اترك لأرز الأطلس مساحة كي تمتدّ أغصانه. يتّسع شكل هذه الشجرة المخروطيّة الدائمة الخضرة مع العمر.",
+        "fr": "Donnez au cèdre de l’Atlas la place de déployer ses branches. Ce conifère persistant s’élargit avec l’âge."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cedrus-atlantica/"}
   },
   {
     "scientificName": "Cedrus libani",
     "names": {"en": "Lebanon cedar", "ar": "أرز لبناني", "fr": "Cèdre du Liban"},
     "group": "shadeWoodland",
+    "slug": "cedrus-libani",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Allow for a large mature crown even though this evergreen often grows slowly when young.",
+        "ar": "اترك مساحة لتاج كبير عند النضج، حتى لو بدا نموّ أرز لبنان بطيئاً في سنواته الأولى.",
+        "fr": "Prévoyez une large couronne adulte même si ce conifère persistant pousse souvent lentement dans sa jeunesse."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cedrus-libani/"}
   },
   {
     "scientificName": "Celtis australis",
     "names": {"en": "European hackberry", "ar": "مَيْس جنوبي", "fr": "Micocoulier de Provence"},
     "group": "shadeWoodland",
+    "slug": "celtis-australis",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_rocky",
+      "note": {
+        "en": "European hackberry grows well on warm, sunny, rocky sites. Give its strong roots and mature crown plenty of space.",
+        "ar": "ينمو الميس الأوروبي جيداً في المواقع الصخريّة الدافئة والمشمسة. اترك مساحة لجذوره القويّة وتاجه عند النضج.",
+        "fr": "Le micocoulier pousse bien en terrain chaud, ensoleillé et rocailleux. Laissez de la place à ses racines et à sa couronne adulte."
+      }
+    },
     "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Celtis_australis.pdf"}
   },
   {
     "scientificName": "Platanus orientalis",
     "names": {"en": "Oriental plane", "ar": "دلب شرقي", "fr": "Platane d’Orient"},
     "group": "shadeWoodland",
+    "slug": "platanus-orientalis",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Keep Oriental plane away from buildings. Its vigorous roots and broad crown are best suited to a large site.",
+        "ar": "أبعد الدلب الشرقي عن المباني. تتطلّب جذوره القويّة وتاجه العريض موقعاً واسعاً.",
+        "fr": "Éloignez le platane d’Orient des bâtiments. Ses racines vigoureuses et sa large couronne demandent un grand espace."
+      }
+    },
     "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/details?plantid=1487"}
   },
   {
     "scientificName": "Fraxinus angustifolia",
     "names": {"en": "Narrow-leaved ash", "ar": "مران ضيق الأوراق", "fr": "Frêne à feuilles étroites"},
     "group": "shadeWoodland",
+    "slug": "fraxinus-angustifolia",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_damp",
+      "note": {
+        "en": "Often found by rivers, narrow-leaved ash can tolerate temporary flooding in suitable sites.",
+        "ar": "يوجد المران ضيّق الأوراق كثيراً على ضفاف الأنهار ويتحمّل الغمر المؤقّت في المواقع المناسبة.",
+        "fr": "Souvent présent près des rivières, le frêne à feuilles étroites tolère des inondations temporaires sur les sites adaptés."
+      }
+    },
     "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Fraxinus_angustifolia.pdf"}
   },
   {
     "scientificName": "Populus alba",
     "names": {"en": "White poplar", "ar": "حور أبيض", "fr": "Peuplier blanc"},
     "group": "shadeWoodland",
+    "slug": "populus-alba",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_damp",
+      "note": {
+        "en": "White poplar spreads by root suckers. Give it room to spread or choose a tree better suited to a small garden.",
+        "ar": "ينتشر الحور الأبيض عبر خلفات الجذور. اترك له مجالاً للانتشار أو اختر شجرة أنسب للحدائق الصغيرة.",
+        "fr": "Le peuplier blanc s’étend par drageons. Réservez-lui de la place ou choisissez un arbre plus adapté à un petit jardin."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/populus-alba/"}
   },
   {
     "scientificName": "Populus nigra",
     "names": {"en": "Black poplar", "ar": "حور أسود", "fr": "Peuplier noir"},
     "group": "shadeWoodland",
+    "slug": "populus-nigra",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_damp",
+      "note": {
+        "en": "A fast-growing poplar needs space away from paving and drains. Root suckers can spread beyond the crown.",
+        "ar": "ينمو الحور الأسود بسرعة. اغرسه بعيداً عن الرصف والمصارف لأنّ خلفات الجذور قد تمتدّ خارج حدود التاج.",
+        "fr": "Ce peuplier pousse vite. Plantez-le loin des allées et des drains, car les rejets peuvent dépasser la couronne."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/populus-nigra/"}
   },
   {
     "scientificName": "Ulmus minor",
     "names": {"en": "Field elm", "ar": "دردار حقلي", "fr": "Orme champêtre"},
     "group": "shadeWoodland",
+    "slug": "ulmus-minor",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Field elm can handle short wet spells in otherwise well-drained ground. Allow space for the mature crown.",
+        "ar": "يتحمّل الدردار الحقلي فترات رطبة قصيرة في تربة جيّدة التصريف عادةً. اترك مساحة لتاجه عند النضج.",
+        "fr": "L’orme champêtre supporte de brefs épisodes humides sur un sol habituellement drainant. Prévoyez de la place pour sa couronne adulte."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ulmus-minor/"}
   },
   {
     "scientificName": "Arbutus unedo",
     "names": {"en": "Strawberry tree", "ar": "قطلب", "fr": "Arbousier"},
     "group": "ornamental",
+    "slug": "arbutus-unedo",
+    "guide": {
+      "site": "site_sunOrShade",
+      "soil": "soil_dryOnce",
+      "note": {
+        "en": "In autumn you may see flowers alongside red fruit from an earlier flowering. The tree keeps its leaves in winter.",
+        "ar": "قد ترى في الخريف أزهاراً إلى جانب ثمار حمراء من إزهار سابق. يحتفظ القطلب بأوراقه في الشتاء.",
+        "fr": "En automne, les fleurs peuvent côtoyer les fruits rouges d’une floraison précédente. L’arbousier garde ses feuilles en hiver."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/arbutus-unedo/"}
   },
   {
     "scientificName": "Laurus nobilis",
     "names": {"en": "Bay laurel", "ar": "غار", "fr": "Laurier-sauce"},
     "group": "ornamental",
+    "slug": "laurus-nobilis",
+    "guide": {
+      "site": "site_sunOrShade",
+      "soil": "soil_drain",
+      "note": {
+        "en": "Bay keeps its fragrant leaves in winter. Give young plants shelter from severe frost.",
+        "ar": "يحتفظ الغار بأوراقه العطريّة في الشتاء. احمِ الشتلات الصغيرة من الصقيع الشديد.",
+        "fr": "Le laurier garde ses feuilles aromatiques en hiver. Protégez les jeunes plants des fortes gelées."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/laurus-nobilis/"}
   },
   {
     "scientificName": "Cercis siliquastrum",
     "names": {"en": "Judas tree", "ar": "أرجوان أوروبي", "fr": "Arbre de Judée"},
     "group": "ornamental",
+    "slug": "cercis-siliquastrum",
+    "guide": {
+      "site": "site_sunOrShade",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Pink flowers often appear on bare branches in spring. Choose a permanent location since established trees transplant poorly.",
+        "ar": "تظهر الأزهار الورديّة غالباً على الأغصان العارية في الربيع. اختر موقعاً نهائيّاً لأنّ نقل الشجرة بعد استقرارها صعب.",
+        "fr": "Des fleurs roses apparaissent souvent sur le bois nu au printemps. Choisissez un emplacement définitif, car l’arbre se transplante mal."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cercis-siliquastrum/"}
   },
   {
     "scientificName": "Lagerstroemia indica",
     "names": {"en": "Crape myrtle", "ar": "ليلك هندي", "fr": "Lilas des Indes"},
     "group": "ornamental",
+    "slug": "lagerstroemia-indica",
+    "guide": {
+      "site": "site_shelteredSun",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "Summer flowers are strongest in full sun. In exposed gardens, give the tree some protection from winter winds.",
+        "ar": "يزهر الليلك الهندي بغزارة في شمس الصيف. احمه من رياح الشتاء في الحدائق المكشوفة.",
+        "fr": "La floraison estivale est plus abondante en plein soleil. En jardin exposé, protégez l’arbre des vents hivernaux."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/lagerstroemia-indica/"}
   },
   {
     "scientificName": "Styphnolobium japonicum",
     "names": {"en": "Japanese pagoda tree", "ar": "صفورا يابانية", "fr": "Sophora du Japon"},
     "group": "ornamental",
+    "slug": "styphnolobium-japonicum",
+    "guide": {
+      "site": "site_sunOrShade",
+      "soil": "soil_moistDrain",
+      "note": {
+        "en": "This tree flowers in the warmer months. A young tree can take several years before its first bloom.",
+        "ar": "تزهر الصوفورا اليابانيّة في الأشهر الدافئة. قد تحتاج الشجرة الصغيرة إلى سنوات قبل إزهارها الأوّل.",
+        "fr": "Cet arbre fleurit pendant les mois chauds. Un jeune sujet peut mettre plusieurs années à fleurir."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/styphnolobium-japonicum/"}
   },
   {
     "scientificName": "Vitex agnus-castus",
     "names": {"en": "Chaste tree", "ar": "كف مريم", "fr": "Gattilier"},
     "group": "ornamental",
+    "slug": "vitex-agnus-castus",
+    "guide": {
+      "site": "site_sun",
+      "soil": "soil_dryOnce",
+      "note": {
+        "en": "Flowers attract pollinators in summer. Established plants handle dry weather, but poor drainage can damage the roots.",
+        "ar": "تجذب الأزهار الملقّحات في الصيف. تتحمّل كفّ مريم الجفاف بعد استقرارها، لكن سوء التصريف قد يؤذي الجذور.",
+        "fr": "Les fleurs attirent les pollinisateurs en été. La plante établie tolère la sécheresse, mais un mauvais drainage peut endommager les racines."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/vitex-agnus-castus/"}
   },
   {
     "scientificName": "Selenicereus undatus",
     "names": {"en": "Dragon fruit", "ar": "فاكهة التنين", "fr": "Fruit du dragon"},
     "group": "otherPlant",
+    "slug": "selenicereus-undatus",
+    "guide": {
+      "site": "site_warmSun",
+      "soil": "soil_cactus",
+      "note": {
+        "en": "Give the climbing cactus sturdy support. Its large flowers open at night.",
+        "ar": "وفّر دعامة متينة لهذا الصبّار المتسلّق. تتفتّح أزهاره الكبيرة ليلاً.",
+        "fr": "Installez un support solide pour ce cactus grimpant. Ses grandes fleurs s’ouvrent la nuit."
+      }
+    },
     "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/"}
   }
 ]

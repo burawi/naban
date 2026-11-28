@@ -19,9 +19,11 @@
         <span class="brand-ar" lang="ar" dir="rtl">نَبْعَن</span>
       </a>
       <nav aria-label="NABAN tools">
-        <a href="../../#decoder">Read a code</a>
-        <a href="../../#encoder">Make a code</a>
-        <a href="../../#reference">Printable guide</a>
+        <a href="../../learn/">Learn</a>
+        <a href="../../read/">Read code</a>
+        <a href="../../make/">Make code</a>
+        <a href="../../trees/">Trees</a>
+        <a href="../../guide/">Printable guide</a>
       </nav>
       <button id="docs-theme" class="theme-button" type="button" aria-pressed="false" aria-label="Dark theme" hidden><span aria-hidden="true">☾</span></button>
     </div>
@@ -31,16 +33,17 @@
     <header class="docs-heading">
       <p class="kicker">Version 1.0.0</p>
       <h1>NABAN specification</h1>
-      <p>NABAN records the basic outdoor care and seasons of a plant in eight digits. Use the same notation on a field label, in a public plant catalogue, or in your own software.</p>
-      <div class="text-links">
-        <a href="../../SPECIFICATION.md" download="NABAN-Specification-1.0.0.md">Download Markdown specification</a>
-        <a href="../../data/plants.json">Plant catalogue JSON</a>
+      <p>Picture finding an olive tree with a tag that still has its name, years after the nursery’s care instructions went missing. NABAN lets the instructions stay with the tree. This guide explains what you can read from its eight digits and gives you the tables to read any tag the same way.</p>
+      <div class="actions">
+        <a class="button primary" href="#read-a-label">Read a label together</a>
+        <a class="button secondary" href="../../guide/">Get the printable guide</a>
       </div>
     </header>
     <div class="docs-layout">
       <nav class="docs-toc" aria-labelledby="contents-title">
         <h2 id="contents-title">Contents</h2>
         <ul>
+          <li><a href="#read-a-label">Read a label together</a></li>
           <li><a href="#code-format">Code format</a></li>
           <li><a href="#water">Water</a></li>
           <li><a href="#sunlight-and-temperature">Sunlight and temperature</a></li>
@@ -53,6 +56,14 @@
         </ul>
       </nav>
       <article class="docs-article" aria-label="NABAN 1.0.0 specification">
+        <section id="read-a-label">
+          <h2>Read a label together</h2>
+          <p>Suppose the olive’s tag says <code>44247174</code>. It’s a dry summer and you’re deciding how much water to bring. For this example, the first digit, <code>4</code>, means 40 litres a week. Come back in autumn and the same digit gives you 20 litres a week. These figures are examples for a two-year-old tree. For your own tree, adjust watering for its size, recent rain and how damp the soil is.</p>
+          <p>The next three digits tell you how much direct sun it needs and give approximate cold and heat tolerances. The last four describe the tree’s year. For example, the sixth digit is <code>1</code>, which tells you to expect flowers in spring.</p>
+          <p>Keep the printed tables nearby when you’re getting started. The first digit always means water, whether the label is on an olive, a fig, or something you grow yourself.</p>
+          <p><a href="../../read/?code=44247174&amp;profile=olive">Open the olive example in the reader</a></p>
+        </section>
+
         <section id="code-format">
           <h2>Code format</h2>
           <p>Read the eight digits from left to right, including on Arabic labels. Each digit occupies a fixed position. The letters in the table are references used in documentation.</p>
@@ -155,10 +166,10 @@
             <caption>Example profiles</caption>
             <thead><tr><th scope="col">Plant</th><th scope="col">Open code in decoder</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Olive tree</th><td><a href="../../?code=44247174&amp;profile=olive#decoder"><code>44247174</code></a></td></tr>
-              <tr><th scope="row">Fig tree</th><td><a href="../../?code=34247664&amp;profile=fig#decoder"><code>34247664</code></a></td></tr>
-              <tr><th scope="row">Pomegranate</th><td><a href="../../?code=34247564&amp;profile=pomegranate#decoder"><code>34247564</code></a></td></tr>
-              <tr><th scope="row">Dragon fruit</th><td><a href="../../?code=23321560&amp;profile=dragon-fruit#decoder"><code>23321560</code></a></td></tr>
+              <tr><th scope="row">Olive tree</th><td><a href="../../read/?code=44247174&amp;profile=olive"><code>44247174</code></a></td></tr>
+              <tr><th scope="row">Fig tree</th><td><a href="../../read/?code=34247664&amp;profile=fig"><code>34247664</code></a></td></tr>
+              <tr><th scope="row">Pomegranate</th><td><a href="../../read/?code=34247564&amp;profile=pomegranate"><code>34247564</code></a></td></tr>
+              <tr><th scope="row">Dragon fruit</th><td><a href="../../read/?code=23321560&amp;profile=dragon-fruit"><code>23321560</code></a></td></tr>
             </tbody>
           </table>
           <h3>Worked example · Olive tree</h3>
@@ -186,8 +197,8 @@ getCurrentSeason(new Date(2026, 2, 1), 'north'); // 'spring'</code></pre>
 
         <section id="plant-profiles">
           <h2>Plant profiles</h2>
-          <p>The <a href="../../data/plants.json">public JSON catalogue</a> supplies the context that fits alongside a code. Give each profile a unique <code>id</code> and include its <code>scientificName</code>, localized <code>names</code>, <code>referenceAgeYears</code>, <code>climate</code>, string <code>code</code>, verification <code>status</code> and <code>sources</code> array.</p>
-          <p>A species can have several profiles when age, size, climate or cultivar materially affects the code. Add supporting sources as evidence becomes available.</p>
+          <p>A young tree and a mature tree of the same species can need different care. Keep age, size, variety and growing climate alongside any code you share. Each profile should also identify the plant, state how the care advice was checked, and credit the sources it draws on.</p>
+          <p>Open the <a href="../../trees/">tree care guides</a> to see practical notes, growing references and the example labels.</p>
         </section>
 
         <section id="scope-and-versioning">

@@ -1,20 +1,16 @@
 const scope = self.registration.scope;
 const prefix = 'naban:' + scope + ':';
 const revision = '';
-const cacheName = prefix + (revision || '1.0.0');
+const cacheName = prefix + (revision || '1.0.0-pages');
 const assetQuery = revision ? '?v=' + revision : '';
 const absolute = path => new URL(path, scope).href;
-const index = absolute('./index.html' + assetQuery);
-const docsIndex = absolute('./docs/1.0.0/index.html' + assetQuery);
-const pages = new Map([
-  [scope, index],
-  [absolute('./index.html'), index],
-  [absolute('./docs/1.0.0/'), docsIndex],
-  [absolute('./docs/1.0.0/index.html'), docsIndex],
-]);
+const pagePaths = ['./', './learn/', './read/', './make/', './trees/', './guide/', './docs/1.0.0/'];
+const pages = new Map(pagePaths.flatMap(path => {
+  const html = absolute(path + 'index.html');
+  return [[absolute(path), html + assetQuery], [html, html + assetQuery]];
+}));
 const files = new Set([
-  index,
-  docsIndex,
+  ...pages.values(),
   ...[
     './css/styles.css',
     './js/naban.js',

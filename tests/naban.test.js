@@ -112,3 +112,33 @@ test('the catalogue contains the four provisional two-year profiles', () => {
     assert.ok(profile.names.en && profile.names.ar && profile.names.fr && profile.scientificName);
   }
 });
+
+test('each catalogue entry has a unique guide link and complete localized growing notes', () => {
+  const readData = path => JSON.parse(readFileSync(new URL('../data/' + path, import.meta.url)));
+  const species = readData('species.json');
+  const languages = ['en', 'ar', 'fr'];
+  const dictionaries = Object.fromEntries(languages.map(lang =>
+    [lang, readData('translations/' + lang + '.json')]));
+  const slugs = new Set();
+
+  for (const { slug, names, guide, reference, scientificName, group } of species) {
+    assert.match(slug, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+    assert.ok(!slugs.has(slug), 'Duplicate guide link for ' + scientificName);
+    slugs.add(slug);
+    assert.equal(new URL(reference.url).protocol, 'https:');
+    assert.ok(reference.publisher.trim());
+    for (const lang of languages) {
+      const translations = dictionaries[lang];
+      assert.ok(names[lang]?.trim(), scientificName + ' name in ' + lang);
+      assert.ok(guide.note[lang]?.trim(), scientificName + ' care note in ' + lang);
+      assert.ok(translations[guide.site]?.trim(), scientificName + ' site advice in ' + lang);
+      assert.ok(translations[guide.soil]?.trim(), scientificName + ' soil advice in ' + lang);
+      assert.ok(translations[group]?.trim(), scientificName + ' group in ' + lang);
+    }
+  }
+
+  const knownSpecies = new Set(species.map(plant => plant.scientificName));
+  for (const { scientificName } of readData('plants.json')) {
+    assert.ok(knownSpecies.has(scientificName), 'Missing guide for ' + scientificName);
+  }
+});

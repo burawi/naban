@@ -10,24 +10,22 @@
   <link rel="stylesheet" href="./css/styles.css">
   <script type="module" src="./js/app.js"></script>
 </head>
-<body>
+<body data-page="home">
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="NABAN">
+      <a class="brand" href="./" aria-label="NABAN">
         <img src="./assets/logo.png" alt="" width="42" height="42">
         <span class="brand-word" lang="en">NABAN</span>
         <span class="brand-ar" lang="ar" dir="rtl">نَبْعَن</span>
       </a>
+
       <nav aria-label="Site navigation" data-aria="navigation">
-        <a href="./#decoder" data-read-code data-i18n="navRead">Read code</a>
-        <a href="#encoder" data-i18n="navMake">Make code</a>
-        <a href="#catalogue" data-i18n="navTrees">Trees</a>
-        <a href="./docs/1.0.0/" hreflang="en" data-aria="documentation">
-          <span class="nav-docs-full" data-i18n="documentation">Documentation</span>
-          <span class="nav-docs-short" data-i18n="navDocs">Docs</span>
-        </a>
-        <a href="#reference" data-i18n="reference">Printable guide</a>
+        <a href="./learn/" data-i18n="navLearn">Learn</a>
+        <a href="./read/" data-i18n="navRead">Read code</a>
+        <a href="./make/" data-i18n="navMake">Make code</a>
+        <a href="./trees/" data-i18n="navTrees">Trees</a>
+        <a href="./guide/" data-i18n="reference">Printable guide</a>
       </nav>
       <div class="preferences">
         <label class="sr-only" for="language" data-i18n="language">Language</label>
@@ -40,16 +38,17 @@
       </div>
     </div>
   </header>
-
   <main id="main" tabindex="-1">
+    <div id="load-error" class="shell load-error" role="alert" hidden></div>
+    <noscript><p class="shell">JavaScript is required for the interactive tools. Read the <a href="./docs/1.0.0/">NABAN specification</a> for the complete notation.</p></noscript>
     <section id="top" class="shell hero" aria-labelledby="hero-title">
       <div>
         <p class="kicker" data-i18n="tagline">An open standard for plant care</p>
-        <h1 id="hero-title" data-i18n="title">Plant care in eight digits.</h1>
-        <p class="hero-description" data-i18n="intro">Read a NABAN label from left to right for watering, sunlight, temperature and the seasons for planting, flowering, harvest and dormancy.</p>
+        <h1 id="hero-title" data-i18n="title">Keep plant care right on the label.</h1>
+        <p class="hero-description" data-i18n="intro">Eight digits tell you how much to water, how much sun a plant needs, what temperatures it tolerates, and when to plant or harvest. Read them right there in the garden.</p>
         <div class="actions">
-          <a class="button primary" href="./#decoder" data-read-code data-i18n="decodeAction">Read my code</a>
-          <a class="button secondary" href="#catalogue" data-i18n="catalogueAction">Browse trees</a>
+          <a class="button primary" href="./learn/" data-i18n="learnMore">Learn more about NABAN</a>
+          <a class="button secondary" href="./trees/" data-i18n="catalogueAction">Browse trees</a>
         </div>
       </div>
       <div class="hero-plant">
@@ -77,145 +76,36 @@
               <dd id="example-sun-value">6+ hours of direct sun per day</dd>
             </div>
           </dl>
-          <a class="specimen-link" href="?code=44247174&amp;profile=olive#decoder" data-i18n="tryExample">Try the olive example</a>
+          <a class="specimen-link" href="./read/?code=44247174&amp;profile=olive" data-i18n="tryExample">Try the olive example</a>
         </div>
       </div>
     </section>
-
-    <div id="load-error" class="shell load-error" role="alert" hidden></div>
-    <noscript><p class="shell">JavaScript is required for the interactive tools. Read the <a href="./docs/1.0.0/">NABAN specification</a> for the complete notation.</p></noscript>
-
-    <section id="decoder" class="section-wrap" aria-labelledby="decoder-title" tabindex="-1">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="decoder-title" data-i18n="decoder">Read a code</h2>
-          <p data-i18n="decoderIntro">Enter the eight digits from a plant label to see what they mean.</p>
-        </div>
-        <div class="panel decoder-panel">
-          <div class="decoder-toolbar">
-            <div>
-              <label for="decode-input" data-i18n="codeLabel">NABAN code</label>
-              <input id="decode-input" class="code-input" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" dir="ltr" aria-describedby="decode-help">
-              <p id="decode-help" class="field-help" role="status"></p>
-            </div>
-            <button id="copy-link" class="button secondary" type="button" data-i18n="copyLink">Copy decoder link</button>
-          </div>
-          <div id="decode-output"></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="encoder" class="shell section" aria-labelledby="encoder-title">
-      <div class="section-heading">
-        <h2 id="encoder-title" data-i18n="encoder">Make a code</h2>
-        <p data-i18n="encoderIntro">Choose the water, sun, temperature and seasons for your plant, then copy the code onto a label.</p>
-      </div>
-      <div class="panel encoder-panel">
-        <div class="encode-result">
-          <label for="encode-output" data-i18n="generated">Generated code</label>
-          <output id="encode-output" class="generated-code" dir="ltr" for="encode-water encode-sunlight encode-minimumTemperature encode-maximumTemperature encode-planting encode-flowering encode-harvest encode-dormancy">44247174</output>
-          <div class="actions">
-            <button id="copy-code" class="button primary" type="button" data-i18n="copyCode">Copy code</button>
-            <a id="encode-link" class="button secondary" href="?code=44247174#decoder" data-i18n="openDecoder">Read this code</a>
-          </div>
-        </div>
-        <div id="encode-fields" class="encode-fields"></div>
-      </div>
-    </section>
-
-    <section id="catalogue" class="section-wrap" aria-labelledby="catalogue-title">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="catalogue-title" data-i18n="catalogue">Tree catalogue</h2>
-          <p data-i18n="catalogueIntro">Find trees for Mediterranean orchards and landscapes.</p>
-          <p id="catalogue-totals" class="catalogue-totals"></p>
-        </div>
-        <div class="catalogue-controls">
-          <div>
-            <label for="search" data-i18n="search">Search the catalogue</label>
-            <input id="search" class="search-input" type="search" data-placeholder="searchPlaceholder" placeholder="Name, scientific name or code" dir="auto">
-          </div>
-          <div>
-            <label for="catalogue-filter" data-i18n="catalogueFilter">Filter by</label>
-            <select id="catalogue-filter">
-              <option value="" data-i18n="allPlants">All species</option>
-              <option value="fruitNut" data-i18n="fruitNut">Fruit &amp; nut</option>
-              <option value="shadeWoodland" data-i18n="shadeWoodland">Shade &amp; woodland</option>
-              <option value="ornamental" data-i18n="ornamental">Ornamental</option>
-            </select>
-          </div>
-        </div>
-        <div class="catalogue-modes" role="group" aria-label="Catalogue views" data-aria="catalogueViews">
-          <button class="button secondary" id="catalogue-all" type="button" aria-pressed="true" data-i18n="allPlants">All species</button>
-          <button class="button secondary" id="catalogue-coded" type="button" aria-pressed="false" data-i18n="coded">With NABAN codes</button>
-        </div>
-        <p id="catalogue-count" class="field-help catalogue-count" role="status"></p>
-        <div id="plant-list" class="plant-list">
-          <div id="profile-cards" class="profile-cards" hidden></div>
-          <div id="species-rows" class="species-rows" hidden></div>
-        </div>
-        <button id="catalogue-more" class="button secondary catalogue-more" type="button" data-i18n="catalogueMore" hidden>Show more</button>
-        <div class="text-links">
-          <a href="./data/species.json" data-i18n="downloadSpecies">Species directory (JSON)</a>
-          <a href="./data/plants.json" data-i18n="downloadData">NABAN profiles (JSON)</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="reference" class="shell section reference-section" aria-labelledby="reference-title">
-      <div class="section-heading reference-heading">
-        <div>
-          <p class="kicker print-only">NABAN · 1.0.0</p>
-          <h2 id="reference-title" data-i18n="reference">Printable guide</h2>
-          <p data-i18n="referenceIntro">Use this sheet to read or write a plant label by hand.</p>
-        </div>
-        <button id="print" class="button secondary" type="button" data-i18n="print">Print A4 guide</button>
-      </div>
-      <div id="reference-content" class="panel reference-content"></div>
-    </section>
-
-    <section id="about" class="section-wrap" aria-labelledby="about-title">
-      <div class="shell about-grid">
-        <div class="section-heading">
-          <p class="kicker" data-i18n="openStandard">Open standard · 1.0.0</p>
-          <h2 id="about-title" data-i18n="about">About</h2>
-        </div>
-        <div class="about-copy">
-          <p data-i18n="aboutPurpose"></p>
-          <p data-i18n="aboutScope"></p>
-          <p data-i18n="aboutLimits"></p>
-          <p data-i18n="aboutVersion"></p>
-          <div class="text-links">
-            <a href="./docs/1.0.0/" hreflang="en" data-i18n="documentation">Documentation</a>
-            <a href="./LICENSE" data-i18n="licenses">Licenses</a>
-            <a href="https://github.com/burawi/naban" lang="en">GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-          <details class="photo-credits">
-            <summary data-i18n="photoCredits">Photo credits and licenses</summary>
-            <ul lang="en" dir="ltr">
-              <li><a href="https://commons.wikimedia.org/wiki/File:Olive_tree_olea_europaea_mallorca.jpg">Olive tree in Mallorca</a> by David Brühlmeier · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
-              <li><a href="https://commons.wikimedia.org/wiki/File:Olives_on_tree.jpg">Olives on tree</a> by Bj.schoenmakers · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
-              <li><a href="https://commons.wikimedia.org/wiki/File:Figuier_commun_FR_2012.jpg">Common fig</a> by JLPC · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
-              <li><a href="https://commons.wikimedia.org/wiki/File:Punica_granatum_fruit_Grenade.jpg">Pomegranate in Granada</a> by Jebulon · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
-              <li><a href="https://commons.wikimedia.org/wiki/File:Dragonfruit.jpg">Dragon fruit in the rain</a> by Wilhelms · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
-            </ul>
-            <p data-i18n="photoChanges">Photographs were cropped and resized for the website.</p>
-          </details>
-        </div>
+    <section class="section-wrap home-paths" aria-label="Ways to use NABAN" data-aria="waysToUse">
+      <div class="shell home-path-grid">
+        <a class="home-path" href="./read/">
+          <strong data-i18n="decodeAction">Read my code</strong>
+          <span data-i18n="startRead">Have eight digits on a plant label? See what each one means.</span>
+        </a>
+        <a class="home-path" href="./make/">
+          <strong data-i18n="encoder">Make a code</strong>
+          <span data-i18n="startMake">Turn what you know about your plant into a label you can share.</span>
+        </a>
+        <a class="home-path" href="./guide/">
+          <strong data-i18n="reference">Printable guide</strong>
+          <span data-i18n="startPrint">Keep the code key with you in the garden.</span>
+        </a>
       </div>
     </section>
   </main>
-
   <footer class="shell footer">
     <span><strong lang="en">NABAN</strong> <span lang="ar" dir="rtl">نَبْعَن</span></span>
     <span data-i18n="attribution">NABAN contributors</span>
-    <a href="#about" data-i18n="about">About</a>
+    <div class="footer-links">
+      <a href="./learn/#about" data-i18n="about">About</a>
+      <a href="./docs/1.0.0/" hreflang="en" data-i18n="documentation">Documentation</a>
+      <a href="https://github.com/burawi/naban" lang="en">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
   </footer>
-  <div id="copy-status" class="copy-status" role="status" hidden></div>
-  <dialog id="copy-dialog" aria-labelledby="copy-dialog-label">
-    <label id="copy-dialog-label" for="copy-value" data-i18n="copyFailed">Select and copy this text.</label>
-    <input id="copy-value" type="text" dir="ltr" readonly autofocus>
-    <button id="close-copy" class="button secondary" type="button" data-i18n="close">Close</button>
-  </dialog>
+
 </body>
 </html>
