@@ -2,8 +2,10 @@
 
 A simple eight-digit notation for outdoor plant care. The website includes a decoder, encoder, plant catalogue and printable A4 guide in English, Arabic and French.
 
-- [NABAN specification 1.0.0](SPECIFICATION.md)
-- [Plant catalogue JSON](data/plants.json)
+- [NABAN 1.0.0 documentation](https://burawi.github.io/naban/docs/1.0.0/)
+- [NABAN specification in Markdown](SPECIFICATION.md)
+- [NABAN care profiles](data/plants.json)
+- [Species directory and references](data/species.json)
 - [Contribution guide](CONTRIBUTING.md)
 - [Changelog](CHANGELOG.md)
 
@@ -30,6 +32,8 @@ getCurrentSeason(new Date(2026, 2, 1), 'north'); // 'spring'
 `decodeCode` returns summer `water` in litres per plant per week, `sunlight` with `minHours` and `maxHours` (`null` for open-ended), `minimumTemperature` and `maximumTemperature` in Celsius, and season arrays under `planting`, `flowering`, `harvest` and `dormancy`. Pass the same structure to `encodeCode`. Season array order is immaterial. `decodeSeason` and `getSeasonalWatering` accept a number or a single ASCII digit string. Invalid calls to the conversion functions throw. `getCurrentSeason` uses the local month of a JavaScript `Date`. The optional hemisphere defaults to `north` and also accepts `south`.
 
 A decoder URL uses `?code=44247174#decoder`. Relative URLs keep the site functional under a repository subpath.
+
+The directory in `data/species.json` stores localized names, a catalogue group, and a source for each species. The catalogue matches those records to `data/plants.json` by scientific name. Only care profiles carry an eight-digit code, reference age and verification status.
 
 ## GitHub Pages
 

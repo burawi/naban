@@ -6,6 +6,7 @@ import {
 const DEFAULT_CODE = '44247174';
 const ASSET_QUERY = new URL(import.meta.url).search;
 const LANGUAGES = ['en', 'ar', 'fr'];
+const CATALOGUE_PAGE_SIZE = 12;
 const SYMBOLS = 'WSLUPFHD';
 const ICONS = ['', '☀', '❄', '♨', '', '✿', '', '☾'];
 const $ = id => document.getElementById(id);
@@ -24,6 +25,8 @@ let language = LANGUAGES.includes(preferredLanguage) ? preferredLanguage : 'en';
 let theme = settings.get('theme');
 let encoderCode = DEFAULT_CODE;
 let plants;
+let catalogueEntries;
+let catalogueLimit = CATALOGUE_PAGE_SIZE;
 let translations;
 let copyTimer;
 
@@ -205,31 +208,53 @@ function normalizeSearch(value) {
   return value.toLowerCase().normalize('NFD')
     .replace(/\p{M}/gu, '')
     .replace(/[\u0660-\u0669\u06F0-\u06F9]/g, digit => String(digit.charCodeAt(0) & 15))
+    .replace(/[’‘]/g, "'")
+    .replace(/\s+[×x]\s+/g, ' ')
     .trim();
 }
 
 function renderCatalogue() {
   const query = normalizeSearch($('search').value);
-  const results = plants.filter(plant =>
-    [...Object.values(plant.names), plant.scientificName, plant.code]
-      .some(value => normalizeSearch(value).includes(query))
-  );
-  $('empty-catalogue').hidden = results.length > 0;
-  $('plant-list').replaceChildren(...results.map(plant => {
-    const scientificName = el('i', 'scientific-name', plant.scientificName);
-    scientificName.lang = 'la';
-    scientificName.dir = 'ltr';
+  const filter = $('catalogue-filter').value;
+  const collator = new Intl.Collator(language, { sensitivity: 'base' });
+  const results = catalogueEntries
+    .filter(plant => !filter || (filter === 'coded' ? Boolean(plant.code) : plant.group === filter))
+    .filter(plant => [...Object.values(plant.names), plant.scientificName, plant.code ?? '']
+      .some(value => normalizeSearch(value).includes(query)))
+    .sort((left, right) => Number(left.group === 'otherPlant') - Number(right.group === 'otherPlant') ||
+      Number(Boolean(right.code)) - Number(Boolean(left.code)) ||
+      collator.compare(left.names[language], right.names[language]));
+  const visible = results.slice(0, catalogueLimit);
+  $('catalogue-count').textContent = results.length ? t('catalogueCount', {
+    shown: formatNumber(visible.length), total: formatNumber(results.length),
+  }) : t('empty');
+  $('catalogue-more').hidden = visible.length === results.length;
+  $('plant-list').replaceChildren(...visible.map(renderPlantCard));
+}
+
+function renderPlantCard(plant) {
+  const name = plant.names[language];
+  const scientificName = el('i', 'scientific-name', plant.scientificName);
+  scientificName.lang = 'la';
+  scientificName.dir = 'ltr';
+  const card = el('article', 'panel plant-card', el('h3', '', name), scientificName);
+  if (plant.code) {
     const ageKey = plant.referenceAgeYears === 1 ? 'ageOne'
       : plant.referenceAgeYears === 2 && language === 'ar' ? 'ageTwo' : 'age';
     const link = el('a', 'plant-code', codeText(plant.code), el('span', 'link-arrow', '↗'));
     link.href = decoderHref(plant.code);
-    link.setAttribute('aria-label', t('openDecoder') + ' · ' + plant.names[language] + ' · ' + plant.code);
+    link.setAttribute('aria-label', t('openDecoder') + ' · ' + name + ' · ' + plant.code);
     link.lastElementChild.setAttribute('aria-hidden', 'true');
-    return el('article', 'panel plant-card',
-      el('div', 'plant-info', el('h3', '', plant.names[language]), scientificName),
-      el('p', 'plant-age', t(ageKey, { value: formatNumber(plant.referenceAgeYears) })),
+    card.append(el('p', 'plant-age', t(ageKey, { value: formatNumber(plant.referenceAgeYears) })),
       el('div', 'plant-card-footer', el('span', 'status-badge', t(plant.status)), link));
-  }));
+  }
+  if (plant.reference) {
+    const link = el('a', 'species-source', plant.reference.publisher);
+    link.href = plant.reference.url;
+    link.setAttribute('aria-label', t('speciesReference', { name, publisher: plant.reference.publisher }));
+    card.append(link);
+  }
+  return card;
 }
 
 function table(caption, headings, rows) {
@@ -304,11 +329,18 @@ async function loadJson(path) {
 
 async function start() {
   applyTheme();
-  const [catalogue, ...dictionaries] = await Promise.all([
+  const [profiles, species, ...dictionaries] = await Promise.all([
     loadJson('./data/plants.json'),
+    loadJson('./data/species.json'),
     ...LANGUAGES.map(lang => loadJson('./data/translations/' + lang + '.json')),
   ]);
-  plants = catalogue;
+  plants = profiles;
+  const speciesByName = new Map(species.map(entry => [entry.scientificName, entry]));
+  const profiledSpecies = new Set(profiles.map(profile => profile.scientificName));
+  catalogueEntries = [
+    ...profiles.map(profile => ({ ...speciesByName.get(profile.scientificName), ...profile })),
+    ...species.filter(entry => !profiledSpecies.has(entry.scientificName)),
+  ];
   translations = Object.fromEntries(LANGUAGES.map((lang, index) => [lang, dictionaries[index]]));
 
   $('language').addEventListener('change', event => {
@@ -325,7 +357,20 @@ async function start() {
   systemTheme.addEventListener('change', applyTheme);
   $('decode-input').addEventListener('input', () => renderDecoder());
   $('encode-fields').addEventListener('change', updateGeneratedCode);
-  $('search').addEventListener('input', renderCatalogue);
+  function updateCatalogueFilter() {
+    catalogueLimit = CATALOGUE_PAGE_SIZE;
+    renderCatalogue();
+  }
+  $('search').addEventListener('input', updateCatalogueFilter);
+  $('catalogue-filter').addEventListener('change', updateCatalogueFilter);
+  $('catalogue-more').addEventListener('click', () => {
+    const firstNewIndex = catalogueLimit;
+    catalogueLimit += CATALOGUE_PAGE_SIZE;
+    renderCatalogue();
+    const firstNewCard = $('plant-list').children[firstNewIndex];
+    firstNewCard.tabIndex = -1;
+    firstNewCard.focus();
+  });
   $('copy-code').addEventListener('click', () => copyText(encoderCode, 'copiedCode'));
   $('copy-link').addEventListener('click', () => {
     const code = $('decode-input').value;
@@ -357,6 +402,6 @@ start().catch(error => {
   console.error(error);
   const notice = $('load-error');
   notice.textContent = translations ? t('loadError')
-    : 'The interactive tools could not load. Reload the page or use the specification link.';
+    : 'The interactive tools could not load. Reload the page or open the documentation.';
   notice.hidden = false;
 });

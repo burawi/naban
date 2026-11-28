@@ -5,14 +5,22 @@ const cacheName = prefix + (revision || '1.0.0');
 const assetQuery = revision ? '?v=' + revision : '';
 const absolute = path => new URL(path, scope).href;
 const index = absolute('./index.html' + assetQuery);
-const pages = new Set([scope, absolute('./index.html')]);
+const docsIndex = absolute('./docs/1.0.0/index.html' + assetQuery);
+const pages = new Map([
+  [scope, index],
+  [absolute('./index.html'), index],
+  [absolute('./docs/1.0.0/'), docsIndex],
+  [absolute('./docs/1.0.0/index.html'), docsIndex],
+]);
 const files = new Set([
   index,
+  docsIndex,
   ...[
     './css/styles.css',
     './js/naban.js',
     './js/app.js',
     './data/plants.json',
+    './data/species.json',
     './data/translations/en.json',
     './data/translations/ar.json',
     './data/translations/fr.json',
@@ -22,6 +30,7 @@ const files = new Set([
     './assets/noto-sans-arabic.woff2',
     './assets/noto-sans-arabic-OFL.txt',
     './data/plants.json',
+    './data/species.json',
     './SPECIFICATION.md',
     './LICENSE',
   ].map(absolute),
@@ -44,12 +53,12 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
-  const page = event.request.mode === 'navigate' && pages.has(url.origin + url.pathname);
+  const page = event.request.mode === 'navigate' && pages.get(url.origin + url.pathname);
   if (!page && !files.has(url.href)) return;
 
   event.respondWith((async () => {
     const cache = await caches.open(cacheName);
-    const cached = await cache.match(page ? index : url.href);
+    const cached = await cache.match(page || url.href);
     // The offline copy stays with its release even when a newer page is online.
     if (!page && revision && cached) return cached;
     try {

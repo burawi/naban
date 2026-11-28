@@ -22,7 +22,7 @@
       <nav aria-label="Site navigation" data-aria="navigation">
         <a href="#decoder" data-i18n="decoder">Read a code</a>
         <a href="#encoder" data-i18n="encoder">Make a code</a>
-        <a href="#catalogue" data-i18n="catalogueAction">Browse plants</a>
+        <a href="#catalogue" data-i18n="catalogueAction">Browse trees</a>
         <a href="#reference" data-i18n="reference">Reference</a>
         <a href="#about" data-i18n="about">About</a>
       </nav>
@@ -46,12 +46,12 @@
         <p class="hero-description" data-i18n="intro">A NABAN code fits on a plant label. Read it from left to right to learn how much to water, how much sun the plant needs, what temperatures it tolerates, and when to plant or harvest.</p>
         <div class="actions">
           <a class="button primary" href="?code=44247174#decoder" data-i18n="tryExample">Try the olive example</a>
-          <a class="button secondary" href="#catalogue" data-i18n="catalogueAction">Browse plants</a>
+          <a class="button secondary" href="#catalogue" data-i18n="catalogueAction">Browse trees</a>
         </div>
         <div class="text-links hero-links">
           <a href="#decoder" data-i18n="decodeAction">Read my code</a>
           <a href="#encoder" data-i18n="encoder">Make a code</a>
-          <a href="./SPECIFICATION.md" data-i18n="specification">Specification</a>
+          <a href="./docs/1.0.0/" hreflang="en" data-i18n="documentation">Documentation</a>
           <a href="https://github.com/burawi/naban" lang="en">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
@@ -83,7 +83,7 @@
     </section>
 
     <div id="load-error" class="shell load-error" role="alert" hidden></div>
-    <noscript><p class="shell">JavaScript is required for the interactive tools. Read the <a href="./SPECIFICATION.md">NABAN specification</a> for the complete notation.</p></noscript>
+    <noscript><p class="shell">JavaScript is required for the interactive tools. Read the <a href="./docs/1.0.0/">NABAN specification</a> for the complete notation.</p></noscript>
 
     <section id="decoder" class="section-wrap" aria-labelledby="decoder-title">
       <div class="shell">
@@ -126,14 +126,32 @@
     <section id="catalogue" class="section-wrap" aria-labelledby="catalogue-title">
       <div class="shell">
         <div class="section-heading">
-          <h2 id="catalogue-title" data-i18n="catalogue">Plant examples</h2>
-          <p data-i18n="catalogueIntro">Search for a plant and select its code to see the care details. These examples are for Mediterranean outdoor growing and are pending scientific validation.</p>
+          <h2 id="catalogue-title" data-i18n="catalogue">Tree catalogue</h2>
+          <p data-i18n="catalogueIntro">Find trees for Mediterranean orchards and landscapes. Each listing links to a species reference. Select a NABAN code where a provisional care profile is available.</p>
         </div>
-        <label for="search" data-i18n="search">Search plants</label>
-        <input id="search" class="search-input" type="search" data-placeholder="searchPlaceholder" placeholder="Name, scientific name or code" dir="auto">
-        <p id="empty-catalogue" class="field-help" role="status" hidden data-i18n="empty">No matching profiles.</p>
+        <div class="catalogue-controls">
+          <div>
+            <label for="search" data-i18n="search">Search the catalogue</label>
+            <input id="search" class="search-input" type="search" data-placeholder="searchPlaceholder" placeholder="Name, scientific name or code" dir="auto">
+          </div>
+          <div>
+            <label for="catalogue-filter" data-i18n="catalogueFilter">Filter by</label>
+            <select id="catalogue-filter">
+              <option value="" data-i18n="allPlants">All species</option>
+              <option value="fruitNut" data-i18n="fruitNut">Fruit &amp; nut</option>
+              <option value="shadeWoodland" data-i18n="shadeWoodland">Shade &amp; woodland</option>
+              <option value="ornamental" data-i18n="ornamental">Ornamental</option>
+              <option value="coded" data-i18n="coded">With NABAN codes</option>
+            </select>
+          </div>
+        </div>
+        <p id="catalogue-count" class="field-help catalogue-count" role="status"></p>
         <div id="plant-list" class="plant-list"></div>
-        <a class="data-link" href="./data/plants.json" data-i18n="downloadData">Plant database (JSON)</a>
+        <button id="catalogue-more" class="button secondary catalogue-more" type="button" data-i18n="catalogueMore" hidden>Show more</button>
+        <div class="text-links">
+          <a href="./data/species.json" data-i18n="downloadSpecies">Species directory (JSON)</a>
+          <a href="./data/plants.json" data-i18n="downloadData">NABAN profiles (JSON)</a>
+        </div>
       </div>
     </section>
 
@@ -161,7 +179,7 @@
           <p data-i18n="aboutLimits"></p>
           <p data-i18n="aboutVersion"></p>
           <div class="text-links">
-            <a href="./SPECIFICATION.md" data-i18n="specification">Specification</a>
+            <a href="./docs/1.0.0/" hreflang="en" data-i18n="documentation">Documentation</a>
             <a href="./LICENSE" data-i18n="licenses">Licenses</a>
             <a href="https://github.com/burawi/naban" lang="en">GitHub <span aria-hidden="true">↗</span></a>
           </div>

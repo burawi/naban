@@ -1,0 +1,302 @@
+[
+  {
+    "scientificName": "Olea europaea",
+    "names": {"en": "Olive", "ar": "زيتون", "fr": "Olivier"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/olea-europaea/"}
+  },
+  {
+    "scientificName": "Ficus carica",
+    "names": {"en": "Fig", "ar": "تين", "fr": "Figuier"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ficus-carica/"}
+  },
+  {
+    "scientificName": "Punica granatum",
+    "names": {"en": "Pomegranate", "ar": "رمان", "fr": "Grenadier"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/punica-granatum/"}
+  },
+  {
+    "scientificName": "Prunus dulcis",
+    "names": {"en": "Almond", "ar": "لوز", "fr": "Amandier"},
+    "group": "fruitNut",
+    "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/13964/prunus-dulcis/details"}
+  },
+  {
+    "scientificName": "Prunus persica",
+    "names": {"en": "Peach", "ar": "خوخ", "fr": "Pêcher"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-persica/"}
+  },
+  {
+    "scientificName": "Prunus armeniaca",
+    "names": {"en": "Apricot", "ar": "مشمش", "fr": "Abricotier"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-armeniaca/"}
+  },
+  {
+    "scientificName": "Prunus domestica",
+    "names": {"en": "European plum", "ar": "برقوق أوروبي", "fr": "Prunier domestique"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-domestica/"}
+  },
+  {
+    "scientificName": "Malus domestica",
+    "names": {"en": "Apple", "ar": "تفاح", "fr": "Pommier"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/malus-domestica/"}
+  },
+  {
+    "scientificName": "Pyrus communis",
+    "names": {"en": "European pear", "ar": "كمثرى أوروبية", "fr": "Poirier commun"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pyrus-communis/"}
+  },
+  {
+    "scientificName": "Cydonia oblonga",
+    "names": {"en": "Quince", "ar": "سفرجل", "fr": "Cognassier"},
+    "group": "fruitNut",
+    "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/fruit/quince/grow-your-own"}
+  },
+  {
+    "scientificName": "Prunus avium",
+    "names": {"en": "Sweet cherry", "ar": "كرز حلو", "fr": "Cerisier doux"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-avium/"}
+  },
+  {
+    "scientificName": "Prunus cerasus",
+    "names": {"en": "Sour cherry", "ar": "كرز حامض", "fr": "Griottier"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-cerasus/"}
+  },
+  {
+    "scientificName": "Eriobotrya japonica",
+    "names": {"en": "Loquat", "ar": "بشملة يابانية", "fr": "Néflier du Japon"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/eriobotrya-japonica/"}
+  },
+  {
+    "scientificName": "Diospyros kaki",
+    "names": {"en": "Japanese persimmon", "ar": "كاكي", "fr": "Plaqueminier du Japon"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/diospyros-kaki/"}
+  },
+  {
+    "scientificName": "Ziziphus jujuba",
+    "names": {"en": "Chinese jujube", "ar": "عناب صيني", "fr": "Jujubier de Chine"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/"}
+  },
+  {
+    "scientificName": "Ceratonia siliqua",
+    "names": {"en": "Carob", "ar": "خروب", "fr": "Caroubier"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ceratonia-siliqua/"}
+  },
+  {
+    "scientificName": "Morus alba",
+    "names": {"en": "White mulberry", "ar": "توت أبيض", "fr": "Mûrier blanc"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/morus-alba/"}
+  },
+  {
+    "scientificName": "Morus nigra",
+    "names": {"en": "Black mulberry", "ar": "توت أسود", "fr": "Mûrier noir"},
+    "group": "fruitNut",
+    "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/fruit/mulberries/grow-your-own"}
+  },
+  {
+    "scientificName": "Pistacia vera",
+    "names": {"en": "Pistachio", "ar": "فستق حلبي", "fr": "Pistachier vrai"},
+    "group": "fruitNut",
+    "reference": {"publisher": "New Mexico State Extension", "url": "https://pubs.nmsu.edu/_circulars/CR532/index.html"}
+  },
+  {
+    "scientificName": "Juglans regia",
+    "names": {"en": "Common walnut", "ar": "جوز شائع", "fr": "Noyer commun"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/juglans-regia/"}
+  },
+  {
+    "scientificName": "Castanea sativa",
+    "names": {"en": "Sweet chestnut", "ar": "كستناء أوروبية", "fr": "Châtaignier commun"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/castanea-sativa/"}
+  },
+  {
+    "scientificName": "Citrus × limon",
+    "names": {"en": "Lemon", "ar": "ليمون", "fr": "Citronnier"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-limon/"}
+  },
+  {
+    "scientificName": "Citrus × sinensis",
+    "names": {"en": "Sweet orange", "ar": "برتقال حلو", "fr": "Oranger doux"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-sinensis/"}
+  },
+  {
+    "scientificName": "Citrus reticulata",
+    "names": {"en": "Mandarin", "ar": "يوسفي", "fr": "Mandarinier"},
+    "group": "fruitNut",
+    "reference": {"publisher": "UF/IFAS Extension", "url": "https://edis.ifas.ufl.edu/publication/HS132/pdf"}
+  },
+  {
+    "scientificName": "Citrus × paradisi",
+    "names": {"en": "Grapefruit", "ar": "جريب فروت", "fr": "Pomélo"},
+    "group": "fruitNut",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-paradisi/"}
+  },
+  {
+    "scientificName": "Phoenix dactylifera",
+    "names": {"en": "Date palm", "ar": "نخيل التمر", "fr": "Dattier"},
+    "group": "fruitNut",
+    "reference": {"publisher": "UF/IFAS Extension", "url": "https://edis.ifas.ufl.edu/publication/FR314/pdf"}
+  },
+  {
+    "scientificName": "Quercus suber",
+    "names": {"en": "Cork oak", "ar": "بلوط الفلين", "fr": "Chêne-liège"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/quercus-suber/"}
+  },
+  {
+    "scientificName": "Quercus ilex",
+    "names": {"en": "Holm oak", "ar": "بلوط أخضر", "fr": "Chêne vert"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_ilex.pdf"}
+  },
+  {
+    "scientificName": "Quercus pubescens",
+    "names": {"en": "Downy oak", "ar": "بلوط زغبي", "fr": "Chêne pubescent"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_pubescens.pdf"}
+  },
+  {
+    "scientificName": "Quercus cerris",
+    "names": {"en": "Turkey oak", "ar": "بلوط تركي", "fr": "Chêne chevelu"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_cerris.pdf"}
+  },
+  {
+    "scientificName": "Pinus halepensis",
+    "names": {"en": "Aleppo pine", "ar": "صنوبر حلبي", "fr": "Pin d’Alep"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Pinus_halepensis_brutia.pdf"}
+  },
+  {
+    "scientificName": "Pinus pinea",
+    "names": {"en": "Stone pine", "ar": "صنوبر ثمري", "fr": "Pin parasol"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pinus-pinea/"}
+  },
+  {
+    "scientificName": "Pinus pinaster",
+    "names": {"en": "Maritime pine", "ar": "صنوبر بحري", "fr": "Pin maritime"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pinus-pinaster/"}
+  },
+  {
+    "scientificName": "Pinus nigra",
+    "names": {"en": "Black pine", "ar": "صنوبر أسود", "fr": "Pin noir"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Pinus_nigra.pdf"}
+  },
+  {
+    "scientificName": "Cupressus sempervirens",
+    "names": {"en": "Mediterranean cypress", "ar": "سرو متوسطي", "fr": "Cyprès de Provence"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cupressus-sempervirens/"}
+  },
+  {
+    "scientificName": "Cedrus atlantica",
+    "names": {"en": "Atlas cedar", "ar": "أرز أطلسي", "fr": "Cèdre de l’Atlas"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cedrus-atlantica/"}
+  },
+  {
+    "scientificName": "Cedrus libani",
+    "names": {"en": "Lebanon cedar", "ar": "أرز لبناني", "fr": "Cèdre du Liban"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cedrus-libani/"}
+  },
+  {
+    "scientificName": "Celtis australis",
+    "names": {"en": "European hackberry", "ar": "مَيْس جنوبي", "fr": "Micocoulier de Provence"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Celtis_australis.pdf"}
+  },
+  {
+    "scientificName": "Platanus orientalis",
+    "names": {"en": "Oriental plane", "ar": "دلب شرقي", "fr": "Platane d’Orient"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/details?plantid=1487"}
+  },
+  {
+    "scientificName": "Fraxinus angustifolia",
+    "names": {"en": "Narrow-leaved ash", "ar": "مران ضيق الأوراق", "fr": "Frêne à feuilles étroites"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Fraxinus_angustifolia.pdf"}
+  },
+  {
+    "scientificName": "Populus alba",
+    "names": {"en": "White poplar", "ar": "حور أبيض", "fr": "Peuplier blanc"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/populus-alba/"}
+  },
+  {
+    "scientificName": "Populus nigra",
+    "names": {"en": "Black poplar", "ar": "حور أسود", "fr": "Peuplier noir"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/populus-nigra/"}
+  },
+  {
+    "scientificName": "Ulmus minor",
+    "names": {"en": "Field elm", "ar": "دردار حقلي", "fr": "Orme champêtre"},
+    "group": "shadeWoodland",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ulmus-minor/"}
+  },
+  {
+    "scientificName": "Arbutus unedo",
+    "names": {"en": "Strawberry tree", "ar": "قطلب", "fr": "Arbousier"},
+    "group": "ornamental",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/arbutus-unedo/"}
+  },
+  {
+    "scientificName": "Laurus nobilis",
+    "names": {"en": "Bay laurel", "ar": "غار", "fr": "Laurier-sauce"},
+    "group": "ornamental",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/laurus-nobilis/"}
+  },
+  {
+    "scientificName": "Cercis siliquastrum",
+    "names": {"en": "Judas tree", "ar": "أرجوان أوروبي", "fr": "Arbre de Judée"},
+    "group": "ornamental",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cercis-siliquastrum/"}
+  },
+  {
+    "scientificName": "Lagerstroemia indica",
+    "names": {"en": "Crape myrtle", "ar": "ليلك هندي", "fr": "Lilas des Indes"},
+    "group": "ornamental",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/lagerstroemia-indica/"}
+  },
+  {
+    "scientificName": "Styphnolobium japonicum",
+    "names": {"en": "Japanese pagoda tree", "ar": "صفورا يابانية", "fr": "Sophora du Japon"},
+    "group": "ornamental",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/styphnolobium-japonicum/"}
+  },
+  {
+    "scientificName": "Vitex agnus-castus",
+    "names": {"en": "Chaste tree", "ar": "كف مريم", "fr": "Gattilier"},
+    "group": "ornamental",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/vitex-agnus-castus/"}
+  },
+  {
+    "scientificName": "Selenicereus undatus",
+    "names": {"en": "Dragon fruit", "ar": "فاكهة التنين", "fr": "Fruit du dragon"},
+    "group": "otherPlant",
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/"}
+  }
+]

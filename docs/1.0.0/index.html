@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The NABAN 1.0.0 specification. Read the eight-digit plant care notation, validate a code, and implement it in your own tools.">
+  <meta name="color-scheme" content="light dark">
+  <title>NABAN Specification 1.0.0</title>
+  <link rel="icon" href="../../assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body class="docs-page">
+  <a class="skip-link" href="#main">Skip to specification</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../../" aria-label="NABAN home">
+        <img src="../../assets/logo.png" alt="" width="42" height="42">
+        <span class="brand-word">NABAN</span>
+        <span class="brand-ar" lang="ar" dir="rtl">نَبْعَن</span>
+      </a>
+      <nav aria-label="NABAN tools">
+        <a href="../../#decoder">Read a code</a>
+        <a href="../../#encoder">Make a code</a>
+        <a href="../../#reference">Printable guide</a>
+      </nav>
+      <button id="docs-theme" class="theme-button" type="button" aria-pressed="false" aria-label="Dark theme" hidden><span aria-hidden="true">☾</span></button>
+    </div>
+  </header>
+
+  <main id="main" class="shell docs-main" tabindex="-1">
+    <header class="docs-heading">
+      <p class="kicker">Version 1.0.0</p>
+      <h1>NABAN specification</h1>
+      <p>NABAN records the basic outdoor care and seasons of a plant in eight digits. Use the same notation on a field label, in a public plant catalogue, or in your own software.</p>
+      <div class="text-links">
+        <a href="../../SPECIFICATION.md" download="NABAN-Specification-1.0.0.md">Download Markdown specification</a>
+        <a href="../../data/plants.json">Plant catalogue JSON</a>
+      </div>
+    </header>
+    <div class="docs-layout">
+      <nav class="docs-toc" aria-labelledby="contents-title">
+        <h2 id="contents-title">Contents</h2>
+        <ul>
+          <li><a href="#code-format">Code format</a></li>
+          <li><a href="#water">Water</a></li>
+          <li><a href="#sunlight-and-temperature">Sunlight and temperature</a></li>
+          <li><a href="#seasons">Season codes</a></li>
+          <li><a href="#examples">Examples</a></li>
+          <li><a href="#implementation">Implementation</a></li>
+          <li><a href="#plant-profiles">Plant profiles</a></li>
+          <li><a href="#scope-and-versioning">Scope and versioning</a></li>
+          <li><a href="#licensing">Licensing</a></li>
+        </ul>
+      </nav>
+      <article class="docs-article" aria-label="NABAN 1.0.0 specification">
+        <section id="code-format">
+          <h2>Code format</h2>
+          <p>Read the eight digits from left to right, including on Arabic labels. Each digit occupies a fixed position. The letters in the table are references used in documentation.</p>
+          <table>
+            <caption>Positions in a NABAN code</caption>
+            <thead><tr><th scope="col">Position</th><th scope="col">Attribute</th><th scope="col">Symbol</th><th scope="col">Digits</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1</th><td>Water requirement</td><td><code>W</code></td><td>1–4</td></tr>
+              <tr><th scope="row">2</th><td>Sunlight requirement</td><td><code>S</code></td><td>1–4</td></tr>
+              <tr><th scope="row">3</th><td>Minimum temperature</td><td><code>L</code></td><td>1–4</td></tr>
+              <tr><th scope="row">4</th><td>Maximum temperature</td><td><code>U</code></td><td>1–4</td></tr>
+              <tr><th scope="row">5</th><td>Planting season</td><td><code>P</code></td><td>0–9</td></tr>
+              <tr><th scope="row">6</th><td>Flowering season</td><td><code>F</code></td><td>0–9</td></tr>
+              <tr><th scope="row">7</th><td>Harvest season</td><td><code>H</code></td><td>0–9</td></tr>
+              <tr><th scope="row">8</th><td>Dormancy season</td><td><code>D</code></td><td>0–9</td></tr>
+            </tbody>
+          </table>
+          <h3>Validation</h3>
+          <p>Store codes as strings. A valid string has exactly eight characters and matches <code>^[1-4]{4}[0-9]{4}$</code> using ASCII digits. Check the length explicitly. Syntax validation establishes that the code can be read. Suitability depends on the plant and growing conditions.</p>
+          <table>
+            <caption>Validation examples</caption>
+            <thead><tr><th scope="col">Input</th><th scope="col">Result</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><code>"44247174"</code></th><td>Valid code</td></tr>
+              <tr><th scope="row"><code>"11110000"</code></th><td>Valid code with all four seasons set to None</td></tr>
+              <tr><th scope="row"><code>"4424717"</code></th><td>Invalid length</td></tr>
+              <tr><th scope="row"><code>"54247174"</code></th><td>Invalid first digit</td></tr>
+              <tr><th scope="row"><code>"٤٤٢٤٧١٧٤"</code></th><td>Invalid digit characters</td></tr>
+              <tr><th scope="row"><code>44247174</code></th><td>Invalid type when supplied as a number</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="water">
+          <h2>Water</h2>
+          <p>The first digit sets the summer water target in litres per plant per week under dry conditions. Multiply the summer value by the season’s factor.</p>
+          <table>
+            <caption>Litres per plant per week</caption>
+            <thead><tr><th scope="col">Digit</th><th scope="col">Spring <span>×0.50</span></th><th scope="col">Summer <span>×1.00</span></th><th scope="col">Autumn <span>×0.50</span></th><th scope="col">Winter <span>×0.25</span></th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1</th><td>2.5</td><td>5</td><td>2.5</td><td>1.25</td></tr>
+              <tr><th scope="row">2</th><td>5</td><td>10</td><td>5</td><td>2.5</td></tr>
+              <tr><th scope="row">3</th><td>10</td><td>20</td><td>10</td><td>5</td></tr>
+              <tr><th scope="row">4</th><td>20</td><td>40</td><td>20</td><td>10</td></tr>
+            </tbody>
+          </table>
+          <p>Adjust these approximate targets for rainfall, soil moisture and plant size. Record age and size with the plant profile.</p>
+        </section>
+
+        <section id="sunlight-and-temperature">
+          <h2>Sunlight and temperature</h2>
+          <p>Position 2 gives hours of direct sunlight per day. Positions 3 and 4 give approximate lower and upper tolerance categories in Celsius. Optimal growing temperatures and survival depend on the plant and conditions.</p>
+          <table>
+            <caption>Digit lookup for positions 2–4</caption>
+            <thead><tr><th scope="col">Digit</th><th scope="col">Direct sun per day</th><th scope="col">Minimum</th><th scope="col">Maximum</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1</th><td>0–2 hours</td><td>−15 °C</td><td>25 °C</td></tr>
+              <tr><th scope="row">2</th><td>2–4 hours</td><td>−5 °C</td><td>35 °C</td></tr>
+              <tr><th scope="row">3</th><td>4–6 hours</td><td>0 °C</td><td>40 °C</td></tr>
+              <tr><th scope="row">4</th><td>6 hours or more</td><td>10 °C</td><td>45 °C</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="seasons">
+          <h2>Season codes</h2>
+          <p>Use the same lookup independently for planting, flowering, harvest and dormancy in positions 5–8. This table defines every supported combination.</p>
+          <table>
+            <caption>Season code lookup</caption>
+            <thead><tr><th scope="col">Digit</th><th scope="col">Meaning</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">0</th><td>None</td></tr>
+              <tr><th scope="row">1</th><td>Spring</td></tr>
+              <tr><th scope="row">2</th><td>Summer</td></tr>
+              <tr><th scope="row">3</th><td>Autumn</td></tr>
+              <tr><th scope="row">4</th><td>Winter</td></tr>
+              <tr><th scope="row">5</th><td>Spring + Summer</td></tr>
+              <tr><th scope="row">6</th><td>Summer + Autumn</td></tr>
+              <tr><th scope="row">7</th><td>Autumn + Winter</td></tr>
+              <tr><th scope="row">8</th><td>Winter + Spring</td></tr>
+              <tr><th scope="row">9</th><td>All year</td></tr>
+            </tbody>
+          </table>
+          <table>
+            <caption>Northern Hemisphere meteorological seasons</caption>
+            <thead><tr><th scope="col">Season</th><th scope="col">Months</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Spring</th><td>March–May</td></tr>
+              <tr><th scope="row">Summer</th><td>June–August</td></tr>
+              <tr><th scope="row">Autumn</th><td>September–November</td></tr>
+              <tr><th scope="row">Winter</th><td>December–February</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="examples">
+          <h2>Examples</h2>
+          <p>These four profiles illustrate the notation for two-year-old plants grown outdoors in Mediterranean conditions. Their care values are provisional and await scientific validation.</p>
+          <table>
+            <caption>Example profiles</caption>
+            <thead><tr><th scope="col">Plant</th><th scope="col">Open code in decoder</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Olive tree</th><td><a href="../../?code=44247174#decoder"><code>44247174</code></a></td></tr>
+              <tr><th scope="row">Fig tree</th><td><a href="../../?code=34247664#decoder"><code>34247664</code></a></td></tr>
+              <tr><th scope="row">Pomegranate</th><td><a href="../../?code=34247564#decoder"><code>34247564</code></a></td></tr>
+              <tr><th scope="row">Dragon fruit</th><td><a href="../../?code=23321560#decoder"><code>23321560</code></a></td></tr>
+            </tbody>
+          </table>
+          <h3>Worked example · Olive tree</h3>
+          <p>In <code>44247174</code>, the first <code>4</code> gives 40 L per week in summer and the second <code>4</code> gives at least 6 hours of direct sun per day. The next pair <code>24</code> gives −5 °C to 45 °C. The last four digits <code>7174</code> give autumn and winter planting, spring flowering, autumn and winter harvest, and winter dormancy. Dormancy here describes a seasonal slowdown in growth.</p>
+        </section>
+
+        <section id="implementation">
+          <h2>Implementation</h2>
+          <p>Validate the string before looking up its digits. To encode a profile, choose the digit for each supported value in position order. Decoding a valid code and encoding those values again yields the original string.</p>
+          <p>The <a href="https://github.com/burawi/naban/blob/main/js/naban.js">JavaScript reference implementation</a> is an ES module. A single module supports both the browser tools and the round-trip tests.</p>
+          <pre><code>import {
+  validateCode, decodeCode, encodeCode,
+  getSeasonalWatering, decodeSeason, getCurrentSeason,
+} from './js/naban.js';
+
+const code = '44247174';
+validateCode(code);
+encodeCode(decodeCode(code)); // '44247174'
+getSeasonalWatering('4');     // { spring: 20, summer: 40, autumn: 20, winter: 10 }
+decodeSeason('7');            // ['autumn', 'winter']
+getCurrentSeason(new Date(2026, 2, 1), 'north'); // 'spring'</code></pre>
+          <p><code>decodeCode</code> returns summer <code>water</code> in litres per plant per week, <code>sunlight</code> with <code>minHours</code> and <code>maxHours</code>, <code>minimumTemperature</code> and <code>maximumTemperature</code> in Celsius, and arrays for <code>planting</code>, <code>flowering</code>, <code>harvest</code> and <code>dormancy</code>. An open-ended sunlight range has a <code>null</code> maximum. Pass this structure to <code>encodeCode</code>. The order of seasons within an array is immaterial.</p>
+          <p><code>getSeasonalWatering</code> and <code>decodeSeason</code> accept a number or a single ASCII digit string. Conversion functions throw for invalid inputs. <code>getCurrentSeason</code> uses the local month of a JavaScript <code>Date</code> and accepts <code>north</code> or <code>south</code>. It defaults to <code>north</code>.</p>
+        </section>
+
+        <section id="plant-profiles">
+          <h2>Plant profiles</h2>
+          <p>The <a href="../../data/plants.json">public JSON catalogue</a> supplies the context that fits alongside a code. Give each profile a unique <code>id</code> and include its <code>scientificName</code>, localized <code>names</code>, <code>referenceAgeYears</code>, <code>climate</code>, string <code>code</code>, verification <code>status</code> and <code>sources</code> array.</p>
+          <p>A species can have several profiles when age, size, climate or cultivar materially affects the code. Add supporting sources as evidence becomes available.</p>
+        </section>
+
+        <section id="scope-and-versioning">
+          <h2>Scope and versioning</h2>
+          <p>NABAN covers everyday outdoor care. Air humidity, soil composition, soil pH, drainage, fertilization, pruning, pests, diseases, wind and salinity are outside the notation.</p>
+          <p>NABAN follows semantic versioning. Changing a digit’s meaning or position requires a new major version. Keep the specification version with the profile when publishing or citing it.</p>
+          <p class="docs-citation">Suggested citation · NABAN contributors, <cite>NABAN Specification 1.0.0</cite>.</p>
+        </section>
+
+        <section id="licensing">
+          <h2>Licensing</h2>
+          <p>NABAN contributors license the specification and original catalogue data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The software uses the <a href="../../LICENSE">MIT License</a>. Third-party material retains its applicable terms.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="shell footer">
+    <a href="../../">NABAN home</a>
+    <a href="https://github.com/burawi/naban">GitHub repository</a>
+  </footer>
+  <script type="module">
+    const button = document.querySelector('#docs-theme');
+    const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+    let preference;
+    try { preference = localStorage.getItem('naban-theme'); } catch { /* Use the system theme. */ }
+    function applyTheme() {
+      const dark = preference ? preference === 'dark' : systemTheme.matches;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      button.setAttribute('aria-pressed', String(dark));
+      button.firstElementChild.textContent = dark ? '☀' : '☾';
+    }
+    button.addEventListener('click', () => {
+      preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('naban-theme', preference); } catch { /* Keep the session preference. */ }
+      applyTheme();
+    });
+    systemTheme.addEventListener('change', applyTheme);
+    applyTheme();
+    button.hidden = false;
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('../../sw.js').catch(console.warn);
+  </script>
+</body>
+</html>
