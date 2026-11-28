@@ -1,5 +1,10 @@
 {
   "skip": "Aller au contenu",
+  "navHome": "Accueil",
+  "navLearnShort": "Découvrir",
+  "navReadShort": "Lire",
+  "navMakeShort": "Créer",
+  "navGuideShort": "Guide",
   "navigation": "Navigation du site",
   "navRead": "Lire un code",
   "navMake": "Créer un code",

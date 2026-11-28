@@ -1,5 +1,10 @@
 {
   "skip": "انتقل إلى المحتوى",
+  "navHome": "الرئيسية",
+  "navLearnShort": "تعرّف",
+  "navReadShort": "اقرأ",
+  "navMakeShort": "أنشئ",
+  "navGuideShort": "الدليل",
   "navigation": "التنقّل في الموقع",
   "navRead": "اقرأ رمزًا",
   "navMake": "أنشئ رمزًا",

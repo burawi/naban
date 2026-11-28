@@ -1,5 +1,10 @@
 {
   "skip": "Skip to content",
+  "navHome": "Home",
+  "navLearnShort": "Learn",
+  "navReadShort": "Read",
+  "navMakeShort": "Make",
+  "navGuideShort": "Guide",
   "navigation": "Site navigation",
   "navRead": "Read code",
   "navMake": "Make code",
