@@ -99,18 +99,63 @@ test('all 2,560,000 valid codes round-trip', () => {
   }
 });
 
-test('the catalogue contains the four provisional two-year profiles', () => {
+test('the four original provisional two-year profiles retain their published codes', () => {
   const profiles = JSON.parse(readFileSync(new URL('../data/plants.json', import.meta.url)));
-  assert.deepEqual(Object.fromEntries(profiles.map(({ id, code }) => [id, code])), {
+  const expected = {
     olive: '44247174', fig: '34247664', pomegranate: '34247564', 'dragon-fruit': '23321560',
-  });
-  for (const profile of profiles) {
-    assert.equal(validateCode(profile.code), true);
+  };
+  for (const [id, code] of Object.entries(expected)) {
+    const profile = profiles.find(plant => plant.id === id);
+    assert.equal(profile.code, code);
     assert.equal(profile.status, 'provisional');
     assert.equal(profile.referenceAgeYears, 2);
     assert.equal(profile.climate, 'Mediterranean');
-    assert.ok(profile.names.en && profile.names.ar && profile.names.fr && profile.scientificName);
   }
+});
+
+test('every species has a valid, distinct catalogue profile with a documented estimate', () => {
+  const readData = path => JSON.parse(readFileSync(new URL('../data/' + path, import.meta.url)));
+  const species = readData('species.json');
+  const byName = new Map(species.map(plant => [plant.scientificName, plant]));
+  const profiles = readData('plants.json');
+  const dictionaries = ['en', 'ar', 'fr'].map(lang => readData('translations/' + lang + '.json'));
+  const original = new Set(['olive', 'fig', 'pomegranate', 'dragon-fruit']);
+  const ids = new Set();
+  const represented = new Set();
+
+  for (const profile of profiles) {
+    const { id, code, scientificName, names } = profile;
+    assert.match(id, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+    assert.ok(!ids.has(id), 'Duplicate profile ID ' + id);
+    ids.add(id);
+    const guide = byName.get(scientificName);
+    assert.ok(guide, 'Missing guide for ' + id);
+    represented.add(scientificName);
+    assert.deepEqual(names, guide.names);
+    assert.ok(validateCode(code), 'Invalid code for ' + id);
+    assert.equal(encodeCode(decodeCode(code)), code);
+    assert.ok(Number.isFinite(profile.referenceAgeYears) && profile.referenceAgeYears > 0);
+    assert.ok(profile.climate);
+    if (original.has(id)) continue;
+
+    const { setting, waterModel, canopyDiameterM } = profile.basis;
+    assert.equal(profile.status, 'provisional');
+    for (const dictionary of dictionaries) {
+      assert.ok(dictionary[setting]?.trim(), 'Missing translation for ' + setting);
+      assert.ok(dictionary[waterModel]?.trim(), 'Missing translation for ' + waterModel);
+    }
+    if (waterModel === 'landscape') {
+      const litres = 35 * 0.5 * Math.PI * (canopyDiameterM / 2) ** 2;
+      assert.ok(Math.abs(litres - decodeCode(code).water) < 1, id + ' canopy estimate');
+    }
+    assert.ok(profile.sources.length >= 2, id + ' growing and method references');
+    for (const { publisher, url } of profile.sources) {
+      assert.ok(publisher.trim());
+      assert.equal(new URL(url).protocol, 'https:');
+    }
+  }
+
+  assert.deepEqual(represented, new Set(byName.keys()));
 });
 
 test('each catalogue entry has a unique guide link and complete localized growing notes', () => {
@@ -135,10 +180,5 @@ test('each catalogue entry has a unique guide link and complete localized growin
       assert.ok(translations[guide.soil]?.trim(), scientificName + ' soil advice in ' + lang);
       assert.ok(translations[group]?.trim(), scientificName + ' group in ' + lang);
     }
-  }
-
-  const knownSpecies = new Set(species.map(plant => plant.scientificName));
-  for (const { scientificName } of readData('plants.json')) {
-    assert.ok(knownSpecies.has(scientificName), 'Missing guide for ' + scientificName);
   }
 });

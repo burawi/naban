@@ -38,5 +38,720 @@
     "code": "23321560",
     "status": "provisional",
     "sources": []
+  },
+  {
+    "id": "prunus-dulcis",
+    "scientificName": "Prunus dulcis",
+    "names": { "en": "Almond", "ar": "لوز", "fr": "Amandier" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34228834",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/13964/prunus-dulcis/details" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" },
+      { "publisher": "UC Davis", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/planting-and-harvesting-edible-crops.pdf" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/agriculture/almond/why-is-the-bloom-stage-important-in-an-ipm-program/" }
+    ]
+  },
+  {
+    "id": "prunus-persica",
+    "scientificName": "Prunus persica",
+    "names": { "en": "Peach", "ar": "خوخ", "fr": "Pêcher" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34128124",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-persica/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "prunus-armeniaca",
+    "scientificName": "Prunus armeniaca",
+    "names": { "en": "Apricot", "ar": "مشمش", "fr": "Abricotier" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34128854",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-armeniaca/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" },
+      { "publisher": "UC Davis", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/planting-and-harvesting-edible-crops.pdf" }
+    ]
+  },
+  {
+    "id": "prunus-domestica",
+    "scientificName": "Prunus domestica",
+    "names": { "en": "European plum", "ar": "برقوق أوروبي", "fr": "Prunier domestique" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34128134",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-domestica/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "malus-domestica",
+    "scientificName": "Malus domestica",
+    "names": { "en": "Apple", "ar": "تفاح", "fr": "Pommier" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34128164",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/malus-domestica/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" },
+      { "publisher": "UC Davis", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/planting-and-harvesting-edible-crops.pdf" }
+    ]
+  },
+  {
+    "id": "pyrus-communis",
+    "scientificName": "Pyrus communis",
+    "names": { "en": "European pear", "ar": "كمثرى أوروبية", "fr": "Poirier commun" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34128164",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pyrus-communis/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "cydonia-oblonga",
+    "scientificName": "Cydonia oblonga",
+    "names": { "en": "Quince", "ar": "سفرجل", "fr": "Cognassier" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34128134",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/fruit/quince/grow-your-own" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "prunus-avium",
+    "scientificName": "Prunus avium",
+    "names": { "en": "Sweet cherry", "ar": "كرز حلو", "fr": "Cerisier doux" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34128154",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-avium/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" },
+      { "publisher": "UC Davis", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/planting-and-harvesting-edible-crops.pdf" }
+    ]
+  },
+  {
+    "id": "prunus-cerasus",
+    "scientificName": "Prunus cerasus",
+    "names": { "en": "Sour cherry", "ar": "كرز حامض", "fr": "Griottier" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34128124",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/prunus-cerasus/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "eriobotrya-japonica",
+    "scientificName": "Eriobotrya japonica",
+    "names": { "en": "Loquat", "ar": "بشملة يابانية", "fr": "Néflier du Japon" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34221750",
+    "status": "provisional",
+    "basis": { "setting": "sheltered", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/eriobotrya-japonica/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" },
+      { "publisher": "UC Master Gardener Program of Sonoma County", "url": "https://ucanr.edu/site/mg-sonoma/loquats" }
+    ]
+  },
+  {
+    "id": "diospyros-kaki",
+    "scientificName": "Diospyros kaki",
+    "names": { "en": "Japanese persimmon", "ar": "كاكي", "fr": "Plaqueminier du Japon" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34228134",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/diospyros-kaki/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "ziziphus-jujuba",
+    "scientificName": "Ziziphus jujuba",
+    "names": { "en": "Chinese jujube", "ar": "عناب صيني", "fr": "Jujubier de Chine" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34138564",
+    "status": "provisional",
+    "basis": { "setting": "hotSummer", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "ceratonia-siliqua",
+    "scientificName": "Ceratonia siliqua",
+    "names": { "en": "Carob", "ar": "خروب", "fr": "Caroubier" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "24331660",
+    "status": "provisional",
+    "basis": { "setting": "sheltered", "waterModel": "landscape", "canopyDiameterM": 0.85 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ceratonia-siliqua/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" },
+      { "publisher": "Kyriacou and colleagues, carob ripening study", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7824902/" }
+    ]
+  },
+  {
+    "id": "morus-alba",
+    "scientificName": "Morus alba",
+    "names": { "en": "White mulberry", "ar": "توت أبيض", "fr": "Mûrier blanc" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34128124",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/morus-alba/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "morus-nigra",
+    "scientificName": "Morus nigra",
+    "names": { "en": "Black mulberry", "ar": "توت أسود", "fr": "Mûrier noir" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34121124",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/fruit/mulberries/grow-your-own" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "pistacia-vera",
+    "scientificName": "Pistacia vera",
+    "names": { "en": "Pistachio", "ar": "فستق حلبي", "fr": "Pistachier vrai" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "44238164",
+    "status": "provisional",
+    "basis": { "setting": "hotSummer", "waterModel": "hotOrchard" },
+    "sources": [
+      { "publisher": "New Mexico State Extension", "url": "https://pubs.nmsu.edu/_circulars/CR532/index.html" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/sites/default/files/2026-04/anrcatalog%20Planting%20and%20Care%20of%20Young%20Fruit%20Trees%208048.pdf" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "juglans-regia",
+    "scientificName": "Juglans regia",
+    "names": { "en": "Common walnut", "ar": "جوز شائع", "fr": "Noyer commun" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34128134",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/juglans-regia/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" },
+      { "publisher": "UC Davis Fruit & Nut Research & Information Center", "url": "https://fruitsandnuts.ucdavis.edu/walnuts-california" }
+    ]
+  },
+  {
+    "id": "castanea-sativa",
+    "scientificName": "Castanea sativa",
+    "names": { "en": "Sweet chestnut", "ar": "كستناء أوروبية", "fr": "Châtaignier commun" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34128234",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/castanea-sativa/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "citrus-limon",
+    "scientificName": "Citrus × limon",
+    "names": { "en": "Lemon", "ar": "ليمون", "fr": "Citronnier" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "cultivar": "Eureka",
+    "code": "34321190",
+    "status": "provisional",
+    "basis": { "setting": "sheltered", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-limon/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" },
+      { "publisher": "UC Cooperative Extension Ventura County", "url": "https://www.ucanr.edu/county/cooperative-extension-ventura-county/citrus-and-other-subtropicals" },
+      { "publisher": "UC Master Gardeners of Placer County", "url": "https://ucanr.edu/site/uc-master-gardeners-placer-county/article/growing-citrus-sierra-nevada-foothills" }
+    ]
+  },
+  {
+    "id": "citrus-sinensis",
+    "scientificName": "Citrus × sinensis",
+    "names": { "en": "Sweet orange", "ar": "برتقال حلو", "fr": "Oranger doux" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "cultivar": "Washington navel",
+    "code": "34321180",
+    "status": "provisional",
+    "basis": { "setting": "sheltered", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-sinensis/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" },
+      { "publisher": "UC Master Gardeners of San Luis Obispo County", "url": "https://ucanr.edu/site/uc-master-gardeners-san-luis-obispo-county/citrus-cultural-practices" },
+      { "publisher": "UC Master Gardeners of Placer County", "url": "https://ucanr.edu/site/uc-master-gardeners-placer-county/article/growing-citrus-sierra-nevada-foothills" }
+    ]
+  },
+  {
+    "id": "citrus-reticulata",
+    "scientificName": "Citrus reticulata",
+    "names": { "en": "Mandarin", "ar": "يوسفي", "fr": "Mandarinier" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "cultivar": "Owari Satsuma",
+    "code": "34221140",
+    "status": "provisional",
+    "basis": { "setting": "sheltered", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "UF/IFAS Extension", "url": "https://edis.ifas.ufl.edu/publication/HS132/pdf" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" },
+      { "publisher": "UC Cooperative Extension Ventura County", "url": "https://www.ucanr.edu/county/cooperative-extension-ventura-county/citrus-and-other-subtropicals" },
+      { "publisher": "UC Master Gardeners of Placer County", "url": "https://ucanr.edu/site/uc-master-gardeners-placer-county/article/growing-citrus-sierra-nevada-foothills" }
+    ]
+  },
+  {
+    "id": "citrus-paradisi",
+    "scientificName": "Citrus × paradisi",
+    "names": { "en": "Grapefruit", "ar": "جريب فروت", "fr": "Pomélo" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "cultivar": "Redblush",
+    "code": "34321140",
+    "status": "provisional",
+    "basis": { "setting": "sheltered", "waterModel": "youngOrchard" },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/citrus-x-paradisi/" },
+      { "publisher": "UC Integrated Pest Management", "url": "https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" },
+      { "publisher": "UC Cooperative Extension Ventura County", "url": "https://www.ucanr.edu/county/cooperative-extension-ventura-county/citrus-and-other-subtropicals" },
+      { "publisher": "UC Master Gardeners of Placer County", "url": "https://ucanr.edu/site/uc-master-gardeners-placer-county/article/growing-citrus-sierra-nevada-foothills" }
+    ]
+  },
+  {
+    "id": "phoenix-dactylifera",
+    "scientificName": "Phoenix dactylifera",
+    "names": { "en": "Date palm", "ar": "نخيل التمر", "fr": "Dattier" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "44348164",
+    "status": "provisional",
+    "basis": { "setting": "hotSummer", "waterModel": "datePalm" },
+    "sources": [
+      { "publisher": "UF/IFAS Extension", "url": "https://edis.ifas.ufl.edu/publication/FR314/pdf" },
+      { "publisher": "FAO Date Palm Cultivation", "url": "https://www.fao.org/4/Y4360E/y4360e0b.htm" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" },
+      { "publisher": "FAO Date Palm Cultivation", "url": "https://www.fao.org/4/Y4360E/y4360e08.htm" },
+      { "publisher": "FAO Date Palm Cultivation", "url": "https://www.fao.org/4/Y4360E/y4360e0f.htm" }
+    ]
+  },
+  {
+    "id": "quercus-suber",
+    "scientificName": "Quercus suber",
+    "names": { "en": "Cork oak", "ar": "بلوط الفلين", "fr": "Chêne-liège" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "24237100",
+    "status": "provisional",
+    "basis": { "setting": "hotSummer", "waterModel": "landscape", "canopyDiameterM": 0.85 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/quercus-suber/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "quercus-ilex",
+    "scientificName": "Quercus ilex",
+    "names": { "en": "Holm oak", "ar": "بلوط أخضر", "fr": "Chêne vert" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "24237100",
+    "status": "provisional",
+    "basis": { "setting": "hotSummer", "waterModel": "landscape", "canopyDiameterM": 0.85 },
+    "sources": [
+      { "publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_ilex.pdf" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "quercus-pubescens",
+    "scientificName": "Quercus pubescens",
+    "names": { "en": "Downy oak", "ar": "بلوط زغبي", "fr": "Chêne pubescent" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34137104",
+    "status": "provisional",
+    "basis": { "setting": "hotSummer", "waterModel": "landscape", "canopyDiameterM": 1.2 },
+    "sources": [
+      { "publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_pubescens.pdf" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "quercus-cerris",
+    "scientificName": "Quercus cerris",
+    "names": { "en": "Turkey oak", "ar": "بلوط تركي", "fr": "Chêne chevelu" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34127104",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "landscape", "canopyDiameterM": 1.2 },
+    "sources": [
+      { "publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Quercus_cerris.pdf" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "pinus-halepensis",
+    "scientificName": "Pinus halepensis",
+    "names": { "en": "Aleppo pine", "ar": "صنوبر حلبي", "fr": "Pin d’Alep" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "24237004",
+    "status": "provisional",
+    "basis": { "setting": "hotSummer", "waterModel": "landscape", "canopyDiameterM": 0.85 },
+    "sources": [
+      { "publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Pinus_halepensis_brutia.pdf" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "pinus-pinea",
+    "scientificName": "Pinus pinea",
+    "names": { "en": "Stone pine", "ar": "صنوبر ثمري", "fr": "Pin parasol" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "24237044",
+    "status": "provisional",
+    "basis": { "setting": "hotSummer", "waterModel": "landscape", "canopyDiameterM": 0.85 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pinus-pinea/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" },
+      { "publisher": "European Atlas of Forest Tree Species", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Pinus_pinea.pdf" },
+      { "publisher": "Portuguese Integrated Rural Fire Management System", "url": "https://www.sgifr.gov.pt/documents/196633/2025776/VisaoJunior-Especial_ARaposaChama_01_07_2021.pdf" }
+    ]
+  },
+  {
+    "id": "pinus-pinaster",
+    "scientificName": "Pinus pinaster",
+    "names": { "en": "Maritime pine", "ar": "صنوبر بحري", "fr": "Pin maritime" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34227004",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "landscape", "canopyDiameterM": 1.2 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/pinus-pinaster/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "pinus-nigra",
+    "scientificName": "Pinus nigra",
+    "names": { "en": "Black pine", "ar": "صنوبر أسود", "fr": "Pin noir" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34127004",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "landscape", "canopyDiameterM": 1.2 },
+    "sources": [
+      { "publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Pinus_nigra.pdf" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "cupressus-sempervirens",
+    "scientificName": "Cupressus sempervirens",
+    "names": { "en": "Mediterranean cypress", "ar": "سرو متوسطي", "fr": "Cyprès de Provence" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "24237004",
+    "status": "provisional",
+    "basis": { "setting": "hotSummer", "waterModel": "landscape", "canopyDiameterM": 0.85 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cupressus-sempervirens/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "cedrus-atlantica",
+    "scientificName": "Cedrus atlantica",
+    "names": { "en": "Atlas cedar", "ar": "أرز أطلسي", "fr": "Cèdre de l’Atlas" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34127004",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "landscape", "canopyDiameterM": 1.2 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cedrus-atlantica/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "cedrus-libani",
+    "scientificName": "Cedrus libani",
+    "names": { "en": "Lebanon cedar", "ar": "أرز لبناني", "fr": "Cèdre du Liban" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34127004",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "landscape", "canopyDiameterM": 1.2 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cedrus-libani/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "celtis-australis",
+    "scientificName": "Celtis australis",
+    "names": { "en": "European hackberry", "ar": "مَيْس جنوبي", "fr": "Micocoulier de Provence" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34237104",
+    "status": "provisional",
+    "basis": { "setting": "hotSummer", "waterModel": "landscape", "canopyDiameterM": 1.2 },
+    "sources": [
+      { "publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Celtis_australis.pdf" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "platanus-orientalis",
+    "scientificName": "Platanus orientalis",
+    "names": { "en": "Oriental plane", "ar": "دلب شرقي", "fr": "Platane d’Orient" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "44127104",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "landscape", "canopyDiameterM": 1.7 },
+    "sources": [
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/details?plantid=1487" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "fraxinus-angustifolia",
+    "scientificName": "Fraxinus angustifolia",
+    "names": { "en": "Narrow-leaved ash", "ar": "مران ضيق الأوراق", "fr": "Frêne à feuilles étroites" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "44227804",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "landscape", "canopyDiameterM": 1.7 },
+    "sources": [
+      { "publisher": "EU Forest Atlas", "url": "https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Fraxinus_angustifolia.pdf" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "populus-alba",
+    "scientificName": "Populus alba",
+    "names": { "en": "White poplar", "ar": "حور أبيض", "fr": "Peuplier blanc" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "44127104",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "landscape", "canopyDiameterM": 1.7 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/populus-alba/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "populus-nigra",
+    "scientificName": "Populus nigra",
+    "names": { "en": "Black poplar", "ar": "حور أسود", "fr": "Peuplier noir" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "44127104",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "landscape", "canopyDiameterM": 1.7 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/populus-nigra/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "ulmus-minor",
+    "scientificName": "Ulmus minor",
+    "names": { "en": "Field elm", "ar": "دردار حقلي", "fr": "Orme champêtre" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34127404",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "landscape", "canopyDiameterM": 1.2 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/ulmus-minor/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "arbutus-unedo",
+    "scientificName": "Arbutus unedo",
+    "names": { "en": "Strawberry tree", "ar": "قطلب", "fr": "Arbousier" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "24227730",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "landscape", "canopyDiameterM": 0.85 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/arbutus-unedo/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "laurus-nobilis",
+    "scientificName": "Laurus nobilis",
+    "names": { "en": "Bay laurel", "ar": "غار", "fr": "Laurier-sauce" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "23227190",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "landscape", "canopyDiameterM": 0.85 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/laurus-nobilis/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/herbs/bay/grow-your-own" }
+    ]
+  },
+  {
+    "id": "cercis-siliquastrum",
+    "scientificName": "Cercis siliquastrum",
+    "names": { "en": "Judas tree", "ar": "أرجوان أوروبي", "fr": "Arbre de Judée" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34127104",
+    "status": "provisional",
+    "basis": { "setting": "temperate", "waterModel": "landscape", "canopyDiameterM": 1.2 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/cercis-siliquastrum/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "lagerstroemia-indica",
+    "scientificName": "Lagerstroemia indica",
+    "names": { "en": "Crape myrtle", "ar": "ليلك هندي", "fr": "Lilas des Indes" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34131604",
+    "status": "provisional",
+    "basis": { "setting": "hotSummer", "waterModel": "landscape", "canopyDiameterM": 1.2 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/lagerstroemia-indica/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "styphnolobium-japonicum",
+    "scientificName": "Styphnolobium japonicum",
+    "names": { "en": "Japanese pagoda tree", "ar": "صفورا يابانية", "fr": "Sophora du Japon" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "34137204",
+    "status": "provisional",
+    "basis": { "setting": "hotSummer", "waterModel": "landscape", "canopyDiameterM": 1.2 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/styphnolobium-japonicum/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
+  },
+  {
+    "id": "vitex-agnus-castus",
+    "scientificName": "Vitex agnus-castus",
+    "names": { "en": "Chaste tree", "ar": "كف مريم", "fr": "Gattilier" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "24237204",
+    "status": "provisional",
+    "basis": { "setting": "hotSummer", "waterModel": "landscape", "canopyDiameterM": 0.85 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/vitex-agnus-castus/" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" },
+      { "publisher": "Royal Horticultural Society", "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs" }
+    ]
   }
 ]

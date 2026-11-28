@@ -714,3 +714,15 @@ main .section-heading h1 { max-inline-size: none; margin-block-start: 0; font-si
 @media print {
   main .reference-heading h1 { font-size: 29pt; }
 }
+
+
+.profile-basis { max-inline-size: 64ch; margin-block-start: .35rem; font-size: .88rem; }
+.profile-basis summary {
+  min-block-size: 2.75rem;
+  padding-block: .55rem;
+  color: var(--green);
+  cursor: pointer;
+}
+.profile-basis p + p { margin-block-start: .4rem; }
+.profile-basis ul { margin-block: .45rem; padding-inline-start: 1.3rem; }
+.profile-basis a { overflow-wrap: anywhere; }

@@ -61,7 +61,7 @@
   "openDecoder": "Lire ce code",
   "catalogue": "Guides de culture des arbres",
   "catalogueIntro": "Découvrez où planter, comment arroser et à quoi veiller au fil des saisons. Le catalogue couvre des arbres et d’autres plantes pour les vergers et jardins méditerranéens.",
-  "catalogueTotals": "{total} guides de culture",
+  "catalogueTotals": "{total} guides de culture · {codes} profils NABAN",
   "search": "Rechercher dans le catalogue",
   "searchPlaceholder": "Nom courant, nom scientifique ou code",
   "catalogueFilter": "Filtrer par",
@@ -154,5 +154,18 @@
   "soil_rocky": "Un sol rocailleux peut convenir à cet arbre. Arrosez-le pendant les épisodes secs le temps qu’il s’enracine.",
   "soil_damp": "Choisissez un sol qui reste humide. Surveillez la zone des racines lorsque le temps sec se prolonge.",
   "soil_cactus": "Utilisez une terre bien drainée ou un mélange pour cactus. Laissez sécher la surface avant d’arroser de nouveau.",
-  "waysToUse": "Comment utiliser NABAN"
+  "waysToUse": "Comment utiliser NABAN",
+  "catalogueProfile": "Profil de culture NABAN",
+  "provisionalEstimate": "Estimation provisoire pour les conditions ci-dessus. Adaptez l’arrosage à la plante et au site. Les températures sont approximatives.",
+  "profileBasis": "Hypothèses et sources",
+  "profileMethod": "Comment NABAN estime ces profils",
+  "profileSeasonScope": "Les saisons décrivent la plante à maturité. L’âge indiqué sert de référence pour les soins.",
+  "profileCultivar": "Variété {cultivar}",
+  "temperate": "Climat méditerranéen tempéré",
+  "sheltered": "Site méditerranéen abrité",
+  "hotSummer": "Climat méditerranéen à été chaud",
+  "youngOrchard": "L’estimation d’arrosage en été part des conseils pour les jeunes arbres fruitiers. Les besoins réels varient selon les pluies, le sol et la taille de la plante.",
+  "hotOrchard": "Ce profil retient la tranche d’arrosage supérieure pour un jeune arbre dans un verger chaud et sec. Vérifiez le sol et adaptez l’apport aux conditions locales.",
+  "landscape": "L’arrosage est estimé pour une couronne d’environ {size} m de diamètre pendant une semaine d’été sèche. La couronne et les besoins de votre arbre peuvent différer.",
+  "datePalm": "L’exemple du jeune palmier utilise la tranche d’arrosage la plus élevée. Les besoins réels peuvent dépasser 40 litres par semaine, surtout par forte chaleur."
 }

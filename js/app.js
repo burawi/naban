@@ -174,6 +174,36 @@ function profileAge(plant) {
   return t(ageKey, { value: formatNumber(plant.referenceAgeYears) });
 }
 
+function profileContext(plant) {
+  const climate = plant.climate === 'Mediterranean' ? t('mediterraneanOutdoor') : plant.climate;
+  const context = [profileAge(plant), plant.basis ? t(plant.basis.setting) : climate];
+  if (plant.cultivar) context.push(t('profileCultivar', { cultivar: leftToRight(plant.cultivar) }));
+  return context.join(' · ');
+}
+
+function appendProfileNotes(container, plant) {
+  if (plant.status === 'provisional') {
+    const note = plant.basis ? 'provisionalEstimate' : 'provisionalNote';
+    container.append(el('p', 'profile-note', t(note)));
+  }
+  if (!plant.basis) return;
+
+  const { waterModel, canopyDiameterM } = plant.basis;
+  const sources = plant.sources.map(source => {
+    const link = el('a', '', source.title || source.publisher);
+    link.href = source.url;
+    return el('li', '', link);
+  });
+  const method = el('a', '', t('profileMethod'));
+  method.href = new URL('docs/1.0.0/#catalogue-estimates', SITE_ROOT);
+  container.append(el('details', 'profile-basis',
+    el('summary', '', t('profileBasis')),
+    el('p', '', t(waterModel, { size: canopyDiameterM ? formatNumber(canopyDiameterM) : '' })),
+    el('p', '', t('profileSeasonScope')),
+    el('ul', '', ...sources),
+    method));
+}
+
 function scientificLabel(plant) {
   const label = el('i', 'scientific-name', plant.scientificName);
   label.lang = 'la';
@@ -195,13 +225,12 @@ function renderDecoder(code = $('decode-input').value) {
 
   if (decoderProfile) {
     const plant = decoderProfile;
-    const climate = plant.climate === 'Mediterranean' ? t('mediterraneanOutdoor') : plant.climate;
     const heading = el('div', 'decoded-profile',
       el('div', 'decoded-profile-heading',
         el('h3', '', plant.names[language]), el('span', 'status-badge', t(plant.status))),
       scientificLabel(plant),
-      el('p', 'plant-age', profileAge(plant) + ' · ' + climate));
-    if (plant.status === 'provisional') heading.append(el('p', 'profile-note', t('provisionalNote')));
+      el('p', 'plant-age', profileContext(plant)));
+    appendProfileNotes(heading, plant);
     output.append(heading);
   }
 
@@ -296,9 +325,11 @@ function renderCatalogue() {
     .filter(plant => [...Object.values(plant.names), plant.scientificName, plant.code ?? '']
       .some(value => normalizeSearch(value).includes(query)))
     .sort((left, right) => collator.compare(left.names[language], right.names[language]));
+  const codeCount = catalogueEntries.filter(plant => plant.code).length;
   $('catalogue-totals').textContent = t('catalogueTotals', {
-    total: formatNumber(catalogueEntries.length),
+    total: formatNumber(catalogueEntries.length), codes: formatNumber(codeCount),
   });
+  $('catalogue-coded').closest('label').hidden = codeCount === catalogueEntries.length;
   $('catalogue-count').textContent = results.length ? t('catalogueCount', {
     total: formatNumber(results.length),
   }) : t('empty');
@@ -367,9 +398,11 @@ function renderTreeGuide(plant) {
   if (plant.code) {
     const read = el('a', 'button secondary', t('readCareCode'), codeText(plant.code));
     read.href = decoderHref(plant.code, plant.id);
-    codePanel.append(el('p', 'tree-profile-meta', profileAge(plant),
-      el('span', 'status-badge', t(plant.status))),
-      el('p', '', t('provisionalNote')), el('div', 'actions', read, create));
+    codePanel.firstElementChild.textContent = t('catalogueProfile');
+    codePanel.append(el('p', 'tree-profile-meta', profileContext(plant),
+      el('span', 'status-badge', t(plant.status))));
+    codePanel.append(el('div', 'actions', read, create));
+    appendProfileNotes(codePanel, plant);
   } else {
     codePanel.append(el('p', '', t('makeFromCareNotes')), create);
   }

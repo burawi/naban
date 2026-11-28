@@ -61,7 +61,7 @@
   "openDecoder": "Read this code",
   "catalogue": "Tree care guides",
   "catalogueIntro": "Find out where to plant, how to water, and what to watch for through the seasons. The catalogue covers trees and other plants for Mediterranean orchards and gardens.",
-  "catalogueTotals": "{total} growing guides",
+  "catalogueTotals": "{total} growing guides · {codes} NABAN profiles",
   "search": "Search the catalogue",
   "searchPlaceholder": "Name, scientific name or code",
   "catalogueFilter": "Filter by",
@@ -154,5 +154,18 @@
   "soil_rocky": "Rocky soil can suit this tree. Give it water during dry spells as it puts down roots.",
   "soil_damp": "Choose soil that stays moist. Check the root zone during prolonged dry weather.",
   "soil_cactus": "Use a freely draining soil or cactus mix. Let the surface dry before watering again.",
-  "waysToUse": "Ways to use NABAN"
+  "waysToUse": "Ways to use NABAN",
+  "catalogueProfile": "NABAN care profile",
+  "provisionalEstimate": "Provisional estimate for the conditions above. Adjust watering to the plant and site. The temperature bands are approximate.",
+  "profileBasis": "Assumptions and sources",
+  "profileMethod": "How NABAN estimates these profiles",
+  "profileSeasonScope": "Season dates describe the plant when mature. The reference age applies to the care scenario.",
+  "profileCultivar": "Cultivar {cultivar}",
+  "temperate": "Temperate Mediterranean setting",
+  "sheltered": "Sheltered Mediterranean setting",
+  "hotSummer": "Hot-summer Mediterranean setting",
+  "youngOrchard": "The summer water estimate uses guidance for young fruit and nut trees. Actual demand varies with rainfall, soil and plant size.",
+  "hotOrchard": "This profile uses the upper NABAN watering band for a young tree in a hot, dry orchard. Check the soil and adjust for local demand.",
+  "landscape": "Water is estimated for a crown about {size} m across during a dry summer week. Your tree may have a different crown size and water demand.",
+  "datePalm": "The young-palm example uses the highest NABAN water band. The actual need can exceed 40 litres per week, especially in very hot conditions."
 }

@@ -51,6 +51,7 @@
           <li><a href="#examples">Examples</a></li>
           <li><a href="#implementation">Implementation</a></li>
           <li><a href="#plant-profiles">Plant profiles</a></li>
+          <li><a href="#catalogue-estimates">Catalogue estimates</a></li>
           <li><a href="#scope-and-versioning">Scope and versioning</a></li>
           <li><a href="#licensing">Licensing</a></li>
         </ul>
@@ -199,6 +200,17 @@ getCurrentSeason(new Date(2026, 2, 1), 'north'); // 'spring'</code></pre>
           <h2>Plant profiles</h2>
           <p>A young tree and a mature tree of the same species can need different care. Keep age, size, variety and growing climate alongside any code you share. Each profile should also identify the plant, state how the care advice was checked, and credit the sources it draws on.</p>
           <p>Open the <a href="../../trees/">tree care guides</a> to see practical notes, growing references and the example labels.</p>
+        </section>
+
+        <section id="catalogue-estimates">
+          <h2>How catalogue codes are estimated</h2>
+          <p>The added catalogue profiles describe two-year-old plants outdoors in a stated Mediterranean setting. Each guide links to its growing references. The seasonal digits describe a typical mature plant under those conditions, including any named cultivar. A harvest season on the label does not imply a two-year-old tree will bear fruit.</p>
+          <ul>
+            <li><strong>Water.</strong> The 20-litre orchard band is a starting estimate rounded from UC guidance for young fruit and nut trees. The hot-orchard example uses 40 litres, the upper band, in the range discussed by UC for young fruit trees in dry summer conditions. For landscape examples we adapted the isolated-tree canopy calculation and assumed a dry week with 35 mm of reference evapotranspiration and a plant factor of 0.5. A canopy 0.85, 1.2 or 1.7 m across gives about 10, 20 or 40 litres, respectively. The canopy sizes are assumptions. The young date-palm example uses the 40-litre upper band, and actual palm demand can be higher. <a href="https://ipm.ucanr.edu/home-and-landscape/watering-fruit-and-nut-trees/">UC fruit-tree watering</a>, <a href="https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements">UC landscape-tree estimates</a>, <a href="https://www.fao.org/4/Y4360E/y4360e0b.htm">FAO date-palm irrigation</a>.</li>
+            <li><strong>Sun and temperature.</strong> Sun categories reflect the guide’s growing position or a sunny planting scenario where partial shade is also tolerated. Cold categories use species hardiness and frost guidance. Heat categories are editorial estimates for the described growing conditions. They depend on exposure, establishment and irrigation. <a href="https://planthardiness.ars.usda.gov/pages/how-to-use-the-maps">USDA hardiness guidance</a>, <a href="https://ucanr.edu/blog/topics-subtropics/article/mitigating-sunburn-damage-tree-fruit-and-canopy">UC heat and sunburn guidance</a>.</li>
+            <li><strong>Seasons.</strong> Planting and growth stages are rounded to the nearest useful supported window, which can vary by cultivar and location. For planted shade trees and ornamentals without a crop, the harvest digit is <code>0</code>. Conifers have cones instead of flowers, so their flowering digit is <code>0</code>. Winter dormancy can describe a seasonal slowdown.</li>
+          </ul>
+          <p><a href="../../trees/">Browse the catalogue profiles</a></p>
         </section>
 
         <section id="scope-and-versioning">
