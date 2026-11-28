@@ -7,7 +7,8 @@ const DEFAULT_CODE = '44247174';
 const ASSET_QUERY = new URL(import.meta.url).search;
 const SITE_ROOT = new URL('../', import.meta.url);
 const PAGE = document.body.dataset.page;
-const PLANT_KEY = new URLSearchParams(location.search).get('plant');
+const PAGE_PARAMS = new URLSearchParams(location.search);
+const PLANT_KEY = PAGE_PARAMS.get('plant');
 const LANGUAGES = ['en', 'ar', 'fr'];
 const SYMBOLS = 'WSLUPFHD';
 const ICONS = ['', '☀', '❄', '♨', '', '✿', '', '☾'];
@@ -31,6 +32,7 @@ let catalogueEntries;
 let selectedPlant;
 let encoderDigits = POSITIONS.map(() => '');
 let decoderProfile;
+let labelNameEdited = false;
 let translations;
 let copyTimer;
 
@@ -86,6 +88,21 @@ function decoderHref(code, profileId) {
   url.searchParams.set('code', code);
   if (profileId) url.searchParams.set('profile', profileId);
   return url.href;
+}
+
+function labelHref(code, { profileId, plantSlug } = {}) {
+  const url = new URL('label/', SITE_ROOT);
+  url.searchParams.set('code', code);
+  if (profileId) url.searchParams.set('profile', profileId);
+  if (plantSlug) url.searchParams.set('plant', plantSlug);
+  return url.href;
+}
+
+function plantLabelLink(plant, className) {
+  const link = el('a', className, t('printLabel'));
+  link.href = labelHref(plant.code, { profileId: plant.id });
+  link.setAttribute('aria-label', t('printLabelFor', { name: plant.names[language] }));
+  return link;
 }
 
 function readCodeFromUrl() {
@@ -149,6 +166,7 @@ function translatePage() {
     else renderCatalogue();
   }
   if (PAGE === 'guide') renderReference();
+  if (PAGE === 'label') renderLabel();
 }
 
 function renderSpecimen() {
@@ -218,6 +236,8 @@ function renderDecoder(code = $('decode-input').value) {
   $('decode-help').classList.toggle('error', Boolean(error));
   $('decode-input').setAttribute('aria-invalid', String(Boolean(error)));
   $('copy-link').disabled = !valid;
+  $('decode-label').hidden = !valid;
+  if (valid) $('decode-label').href = labelHref(code, { profileId: decoderProfile?.id });
   const output = $('decode-output');
   output.replaceChildren();
   if (!valid) return;
@@ -303,7 +323,38 @@ function updateGeneratedCode() {
   $('copy-code').disabled = !encoderCode;
   $('copy-link').disabled = !encoderCode;
   $('encode-link').hidden = !encoderCode;
-  if (encoderCode) $('encode-link').href = decoderHref(encoderCode);
+  $('encode-label').hidden = !encoderCode;
+  if (encoderCode) {
+    $('encode-link').href = decoderHref(encoderCode);
+    $('encode-label').href = labelHref(encoderCode, { plantSlug: selectedPlant?.slug });
+  }
+}
+
+function updateLabelName() {
+  const name = $('label-name').value.trim();
+  const printedName = $('label-printed-name');
+  printedName.textContent = name;
+  printedName.hidden = !name;
+  printedName.classList.toggle('long-name', name.length > 28);
+}
+
+function renderLabel() {
+  document.title = t('labelTitle') + ' · NABAN';
+  const code = PAGE_PARAMS.get('code');
+  const valid = validateCode(code);
+  $('label-unavailable').hidden = valid;
+  $('label-layout').hidden = !valid;
+  if (!valid) return;
+
+  const profile = plants.find(plant => plant.id === PAGE_PARAMS.get('profile') && plant.code === code);
+  const plant = profile ?? selectedPlant;
+  if (!labelNameEdited) $('label-name').value = plant?.names[language] ?? '';
+  updateLabelName();
+  $('label-code').textContent = code;
+  $('label-scientific-name').textContent = plant?.scientificName ?? '';
+  $('label-scientific-name').hidden = !plant;
+  $('label-status').textContent = profile ? t(profile.status) : '';
+  $('label-status').hidden = !profile;
 }
 
 function normalizeSearch(value) {
@@ -385,7 +436,8 @@ function renderPlantCard(plant) {
     decodeLink.href = decoderHref(plant.code, plant.id);
     decodeLink.setAttribute('aria-label', t('readCareCode') + ' · ' + name + ' · ' + plant.code);
     const profile = el('div', 'tree-card-profile', decodeLink,
-      el('span', 'status-badge', t(plant.status)), el('p', 'plant-age', profileAge(plant)));
+      el('span', 'status-badge', t(plant.status)), el('p', 'plant-age', profileAge(plant)),
+      plantLabelLink(plant, 'tree-card-label'));
     card.append(profile);
   }
   return card;
@@ -416,7 +468,7 @@ function renderTreeGuide(plant) {
     codePanel.firstElementChild.textContent = t('catalogueProfile');
     codePanel.append(el('p', 'tree-profile-meta', profileContext(plant),
       el('span', 'status-badge', t(plant.status))));
-    codePanel.append(el('div', 'actions', read, create));
+    codePanel.append(el('div', 'actions', read, plantLabelLink(plant, 'button secondary'), create));
     appendProfileNotes(codePanel, plant);
   } else {
     codePanel.append(el('p', '', t('makeFromCareNotes')), create);
@@ -532,8 +584,9 @@ async function start() {
   new ResizeObserver(() => {
     document.documentElement.style.setProperty('--header-height', header.offsetHeight + 'px');
   }).observe(header);
-  const needsSpecies = PAGE === 'trees' || (PAGE === 'make' && PLANT_KEY);
-  const needsProfiles = ['home', 'read', 'trees'].includes(PAGE);
+  const profileKey = PAGE_PARAMS.get('profile');
+  const needsSpecies = PAGE === 'trees' || (['make', 'label'].includes(PAGE) && PLANT_KEY);
+  const needsProfiles = ['home', 'read', 'trees'].includes(PAGE) || (PAGE === 'label' && profileKey);
   const [profiles, species, ...dictionaries] = await Promise.all([
     needsProfiles ? loadJson('data/plants.json') : [],
     needsSpecies ? loadJson('data/species.json') : [],
@@ -546,7 +599,6 @@ async function start() {
     ...profiles.map(profile => ({ ...speciesByName.get(profile.scientificName), ...profile })),
     ...species.filter(entry => !profiledSpecies.has(entry.scientificName)),
   ];
-  const profileKey = new URLSearchParams(location.search).get('profile');
   const matchingPlants = catalogueEntries.filter(plant => plant.slug === PLANT_KEY);
   selectedPlant = matchingPlants.find(plant => plant.id === profileKey) ?? matchingPlants[0];
   translations = Object.fromEntries(LANGUAGES.map((lang, index) => [lang, dictionaries[index]]));
@@ -579,6 +631,12 @@ async function start() {
     $('copy-link').addEventListener('click', () => copyText(decoderHref(encoderCode), 'copiedLink'));
   }
   if (PAGE === 'trees' && !selectedPlant) bindCatalogue();
+  if (PAGE === 'label') {
+    $('label-name').addEventListener('input', () => {
+      labelNameEdited = true;
+      updateLabelName();
+    });
+  }
   $('close-copy')?.addEventListener('click', () => $('copy-dialog').close());
   $('print')?.addEventListener('click', () => window.print());
   translatePage();

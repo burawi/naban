@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Print a plant label with an eight-digit NABAN code.">
+  <meta name="color-scheme" content="light dark">
+  <title>Plant label · NABAN</title>
+  <link rel="icon" href="../assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script type="module" src="../js/app.js"></script>
+</head>
+<body data-page="label">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../" aria-label="NABAN">
+        <img src="../assets/logo.png" alt="" width="42" height="42">
+        <span class="brand-word" lang="en">NABAN</span>
+        <span class="brand-ar" lang="ar" dir="rtl">نَبْعَن</span>
+      </a>
+      <nav class="site-nav" aria-label="Site navigation" data-aria="navigation">
+        <a href="../" data-i18n="navHome">Home</a>
+        <a href="../learn/">
+          <span class="nav-label-wide" data-i18n="navLearn">Learn</span>
+          <span class="nav-label-compact" data-i18n="navLearnShort">Learn</span>
+        </a>
+        <a href="../read/">
+          <span class="nav-label-wide" data-i18n="navRead">Read code</span>
+          <span class="nav-label-compact" data-i18n="navReadShort">Read</span>
+        </a>
+        <a href="../make/">
+          <span class="nav-label-wide" data-i18n="navMake">Make code</span>
+          <span class="nav-label-compact" data-i18n="navMakeShort">Make</span>
+        </a>
+        <a href="../trees/" data-i18n="navTrees">Trees</a>
+        <a href="../guide/">
+          <span class="nav-label-wide" data-i18n="reference">Printable guide</span>
+          <span class="nav-label-compact" data-i18n="navGuideShort">Guide</span>
+        </a>
+      </nav>
+      <div class="preferences">
+        <label class="sr-only" for="language" data-i18n="language">Language</label>
+        <select id="language">
+          <option value="en" lang="en">English</option>
+          <option value="ar" lang="ar">العربية</option>
+          <option value="fr" lang="fr">Français</option>
+        </select>
+        <button id="theme" class="theme-button" type="button" aria-pressed="false" aria-label="Dark theme" data-aria="theme"><span aria-hidden="true">☾</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="load-error" class="shell load-error" role="alert" hidden></div>
+    <noscript><p class="shell">JavaScript is required to prepare a plant label.</p></noscript>
+    <section id="plant-label" class="shell section" aria-labelledby="label-title">
+      <div class="section-heading">
+        <h1 id="label-title" data-i18n="labelTitle">Plant label</h1>
+      </div>
+      <div id="label-unavailable" hidden>
+        <p data-i18n="labelInvalid">Enter a valid NABAN code to print a plant label.</p>
+        <div class="actions">
+          <a class="button primary" href="../read/" data-i18n="navRead">Read code</a>
+          <a class="button secondary" href="../make/" data-i18n="navMake">Make code</a>
+        </div>
+      </div>
+      <div id="label-layout" class="panel" hidden>
+        <div id="label-preview">
+          <div class="label-preview-heading">
+            <h2 data-i18n="labelPreview">Preview</h2>
+            <bdi class="label-size" dir="ltr">90 × 45 mm</bdi>
+          </div>
+          <div class="plant-tag">
+            <div class="plant-tag-header">
+              <div class="plant-tag-brand">
+                <img src="../assets/logo.png" width="40" height="40" alt="">
+                <span dir="ltr"><span lang="en">NABAN</span> <span lang="ar" dir="rtl">نَبْعَن</span></span>
+              </div>
+              <span id="label-status" hidden></span>
+            </div>
+            <code id="label-code" dir="ltr"></code>
+            <div class="plant-tag-specimen">
+              <p id="label-printed-name" dir="auto" hidden></p>
+              <i id="label-scientific-name" lang="la" dir="ltr" hidden></i>
+            </div>
+          </div>
+        </div>
+        <div id="label-settings">
+          <label for="label-name" data-i18n="labelName">Plant name (optional)</label>
+          <input id="label-name" type="text" maxlength="48" dir="auto">
+          <button id="print" class="button primary" type="button" aria-describedby="label-print-hint" data-i18n="printLabel">Print label</button>
+          <p id="label-print-hint" data-i18n="labelPrintHint">Print at 100% scale and cut along the outer border.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <span><strong lang="en">NABAN</strong> <span lang="ar" dir="rtl">نَبْعَن</span></span>
+    <span data-i18n="attribution">NABAN contributors</span>
+    <div class="footer-links">
+      <a href="../learn/#about" data-i18n="about">About</a>
+      <a href="../docs/1.0.0/" hreflang="en" data-i18n="documentation">Documentation</a>
+      <a href="https://github.com/burawi/naban" lang="en">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>

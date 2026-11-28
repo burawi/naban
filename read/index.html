@@ -67,7 +67,10 @@
               <input id="decode-input" class="code-input" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" dir="ltr" aria-describedby="decode-help">
               <p id="decode-help" class="field-help" role="status"></p>
             </div>
-            <button id="copy-link" class="button secondary" type="button" disabled data-i18n="copyLink">Copy decoder link</button>
+            <div class="actions">
+              <button id="copy-link" class="button secondary" type="button" disabled data-i18n="copyLink">Copy decoder link</button>
+              <a id="decode-label" class="button secondary" href="../label/" hidden data-i18n="printLabel">Print label</a>
+            </div>
           </div>
           <div id="decode-output"></div>
         </div>

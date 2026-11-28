@@ -325,8 +325,8 @@ h3 { font-size: 1.05rem; line-height: 1.3; }
 .panel { border: 1px solid var(--line); border-radius: .9rem; background: var(--paper); }
 .decoder-panel, .encoder-panel, .reference-content { padding: clamp(.85rem, 2.6vw, 1.65rem); }
 .decoder-toolbar { display: flex; flex-wrap: wrap; align-items: start; gap: .65rem 1rem; }
-.decoder-toolbar > div { flex: 0 1 22rem; }
-.decoder-toolbar .button { margin-block-start: .15rem; }
+.decoder-toolbar > :first-child { flex: 0 1 22rem; }
+.decoder-toolbar .actions { margin-block-start: .15rem; }
 label { display: block; margin-block-end: .3rem; font-size: .84rem; font-weight: 700; }
 .code-input {
   display: block;
@@ -441,8 +441,132 @@ label { display: block; margin-block-end: .3rem; font-size: .84rem; font-weight:
 .status-badge { background: var(--badge); color: var(--badge-ink); font-size: .72rem; font-weight: 700; padding: .12rem .5rem; border-radius: 1rem; }
 .plant-code { display: inline-flex; align-items: center; min-block-size: 2.75rem; font-weight: 750; }
 .plant-code code { font-size: .95rem; }
+.tree-card-label {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  margin-inline-start: auto;
+  font-size: .83rem;
+  font-weight: 700;
+}
 .photo-credits { font-size: .84rem; }
 .photo-credits summary { min-block-size: 2.75rem; color: var(--green); cursor: pointer; }
+
+#plant-label { max-inline-size: 52rem; }
+#plant-label .section-heading h1 { font-size: clamp(1.9rem, 4vw, 3rem); }
+#label-layout { display: grid; overflow: hidden; }
+#label-settings { padding: clamp(1rem, 3.5vw, 2rem); }
+#label-name { inline-size: 100%; }
+#label-settings .button { inline-size: 100%; margin-block-start: 1rem; }
+#label-print-hint {
+  margin-block-start: .55rem;
+  color: var(--muted);
+  font-size: .8rem;
+}
+#label-unavailable p {
+  margin-block-end: 1rem;
+  color: var(--muted);
+  font-size: .9rem;
+}
+#label-preview {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  min-inline-size: 0;
+  gap: .85rem;
+  padding: clamp(.75rem, 3.5vw, 1.75rem);
+  border-block-end: 1px solid var(--line);
+  background: var(--band);
+}
+.label-preview-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .3rem .8rem;
+  inline-size: min(100%, 90mm);
+  color: var(--muted);
+  font-size: .8rem;
+}
+#label-preview h2 {
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: .85rem;
+  font-weight: 700;
+  letter-spacing: normal;
+}
+.label-size { font-family: var(--mono); }
+.plant-tag {
+  display: flex;
+  flex-direction: column;
+  gap: 2mm;
+  inline-size: min(100%, 90mm);
+  min-block-size: 45mm;
+  padding: 3mm 4mm;
+  border: .25mm solid #7d907b;
+  border-radius: 1.3mm;
+  background: #fffef9;
+  color: #243d2a;
+  box-shadow: 0 .2rem .75rem #17251922;
+  line-height: 1.15;
+}
+.plant-tag-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2mm;
+}
+.plant-tag-brand {
+  display: flex;
+  align-items: center;
+  gap: 1.25mm;
+  font-size: 9pt;
+  font-weight: 750;
+  white-space: nowrap;
+}
+.plant-tag-brand img { inline-size: 8mm; block-size: 8mm; }
+.plant-tag-brand [lang="en"] { letter-spacing: .1em; }
+#label-status {
+  padding: .6mm 1.5mm;
+  border: .2mm solid #c2cbbc;
+  border-radius: 1mm;
+  font-size: 7pt;
+  font-weight: 650;
+}
+#label-code {
+  display: grid;
+  flex: 1;
+  place-items: center;
+  min-block-size: 12mm;
+  padding: 1mm;
+  border: .2mm solid #c9d6c5;
+  border-radius: .85mm;
+  background: #edf2e7;
+  font-size: clamp(1.55rem, 8.5vw, 2.4rem);
+  font-weight: 750;
+  letter-spacing: .07em;
+  line-height: 1;
+}
+.plant-tag-specimen {
+  display: grid;
+  justify-items: start;
+  gap: .55mm;
+}
+.plant-tag-specimen:not(:has(> :not([hidden]))) { display: none; }
+#label-printed-name {
+  max-inline-size: 100%;
+  font: 700 12pt/1.15 var(--display);
+  overflow-wrap: anywhere;
+}
+#label-printed-name:dir(rtl) { font-family: var(--sans); line-height: 1.25; }
+#label-printed-name.long-name { font-size: 9.75pt; }
+#label-scientific-name { font: italic 9pt/1.15 var(--display); }
+
+@media (min-width: 44rem) {
+  #label-layout { grid-template-columns: 1.3fr 1fr; }
+  #label-preview { border-block-end: 0; border-inline-end: 1px solid var(--line); }
+  #label-settings { align-self: center; }
+}
 
 .reference-heading { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: .7rem; }
 .reference-content, .reference-column { display: grid; gap: 1rem; align-content: start; min-inline-size: 0; }
@@ -517,7 +641,7 @@ dialog input { display: block; inline-size: 100%; margin-block-end: .75rem; }
 @media (min-width: 36rem) {
   .shell { inline-size: min(100% - 3rem, 71.5rem); }
   .catalogue-controls { grid-template-columns: 1fr minmax(11rem, auto); }
-  .decoder-toolbar .button { margin-block-start: 1.62rem; }
+  .decoder-toolbar .actions { margin-block-start: 1.62rem; }
   .watering-grid, .attribute-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .encode-fields, .plant-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-grid { grid-template-columns: 1fr 2fr; }
@@ -598,7 +722,9 @@ dialog input { display: block; inline-size: 100%; margin-block-end: .75rem; }
     --tint: #e9eee7;
   }
   body { font-size: 9pt; line-height: 1.35; }
-  body > :not(main), body:not(.docs-page) main > :not(#reference), #reference button { display: none !important; }
+  body > :not(main), body:not(.docs-page) main > :not(#reference, #plant-label), #reference button {
+    display: none !important;
+  }
   .docs-main { inline-size: 100%; padding: 0; }
   .docs-layout { display: block; }
   .docs-toc { display: none; }
@@ -614,6 +740,28 @@ dialog input { display: block; inline-size: 100%; margin-block-end: .75rem; }
   .reference-content caption { font-size: 9.5pt; margin-block-end: 1mm; }
   .reference-content :is(th, td) { padding: 1.45mm 1mm; }
   .reference-notes { font-size: 9pt; }
+  #plant-label { inline-size: 100%; max-inline-size: none; margin: 0; padding: 0; }
+  #plant-label .section-heading,
+  #label-settings, #label-unavailable, .label-preview-heading { display: none; }
+  #label-layout, #label-preview { display: block; padding: 0; border: 0; background: none; }
+  .plant-tag {
+    inline-size: 90mm;
+    block-size: 45mm;
+    border-color: #414741;
+    border-radius: 0;
+    background: white;
+    color: #141814;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+  .plant-tag-brand img { filter: grayscale(1); }
+  #label-code {
+    min-block-size: 11.5mm;
+    padding: .5mm;
+    border-color: #a8afa8;
+    background: none;
+    font-size: 28pt;
+  }
 }
 
 .site-nav a[aria-current="page"] {

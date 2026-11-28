@@ -27,8 +27,8 @@ jobs:
       - name: Prepare the static site
         run: |
           mkdir _site
-          cp -R index.html sw.js SPECIFICATION.md LICENSE assets css js data docs learn read make trees guide _site/
-          pages=(_site/index.html _site/{learn,read,make,trees,guide}/index.html)
+          cp -R index.html sw.js SPECIFICATION.md LICENSE assets css js data docs learn read make trees guide label _site/
+          pages=(_site/index.html _site/{learn,read,make,trees,guide,label}/index.html)
           sed -i "s|css/styles.css\"|css/styles.css?v=${GITHUB_SHA}\"|" "${pages[@]}" _site/docs/*/index.html
           sed -i "s|js/app.js\"|js/app.js?v=${GITHUB_SHA}\"|" "${pages[@]}"
           sed -i "s|./naban.js'|./naban.js?v=${GITHUB_SHA}'|" _site/js/app.js
