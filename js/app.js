@@ -4,6 +4,7 @@ import {
 } from './naban.js';
 
 const DEFAULT_CODE = '44247174';
+const ASSET_QUERY = new URL(import.meta.url).search;
 const LANGUAGES = ['en', 'ar', 'fr'];
 const SYMBOLS = 'WSLUPFHD';
 const ICONS = ['', '☀', '❄', '♨', '', '✿', '', '☾'];
@@ -296,7 +297,7 @@ async function copyText(value, successKey) {
 }
 
 async function loadJson(path) {
-  const response = await fetch(path);
+  const response = await fetch(path + ASSET_QUERY);
   if (!response.ok) throw new Error('Unable to load ' + path);
   return response.json();
 }

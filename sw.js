@@ -1,24 +1,31 @@
 const scope = self.registration.scope;
 const prefix = 'naban:' + scope + ':';
-const cacheName = prefix + '1.0.0';
+const revision = '';
+const cacheName = prefix + (revision || '1.0.0');
+const assetQuery = revision ? '?v=' + revision : '';
 const absolute = path => new URL(path, scope).href;
-const index = absolute('./index.html');
-const pages = new Set([scope, index]);
+const index = absolute('./index.html' + assetQuery);
+const pages = new Set([scope, absolute('./index.html')]);
 const files = new Set([
-  './index.html',
-  './assets/logo.png',
-  './assets/noto-sans-arabic.woff2',
-  './assets/noto-sans-arabic-OFL.txt',
-  './css/styles.css',
-  './js/naban.js',
-  './js/app.js',
-  './data/plants.json',
-  './data/translations/en.json',
-  './data/translations/ar.json',
-  './data/translations/fr.json',
-  './SPECIFICATION.md',
-  './LICENSE',
-].map(absolute));
+  index,
+  ...[
+    './css/styles.css',
+    './js/naban.js',
+    './js/app.js',
+    './data/plants.json',
+    './data/translations/en.json',
+    './data/translations/ar.json',
+    './data/translations/fr.json',
+  ].map(path => absolute(path + assetQuery)),
+  ...[
+    './assets/logo.png',
+    './assets/noto-sans-arabic.woff2',
+    './assets/noto-sans-arabic-OFL.txt',
+    './data/plants.json',
+    './SPECIFICATION.md',
+    './LICENSE',
+  ].map(absolute),
+]);
 
 self.addEventListener('install', event => {
   const requests = [...files].map(url => new Request(url, { cache: 'reload' }));
@@ -40,22 +47,16 @@ self.addEventListener('fetch', event => {
   const page = event.request.mode === 'navigate' && pages.has(url.origin + url.pathname);
   if (!page && !files.has(url.href)) return;
 
-  // A query string selects a decoder code inside the same cached page.
-  // Network access refreshes the offline copy when the static files change.
-  const cacheKey = page ? index : url.href;
   event.respondWith((async () => {
     const cache = await caches.open(cacheName);
-    let response;
+    const cached = await cache.match(page ? index : url.href);
+    // The offline copy stays with its release even when a newer page is online.
+    if (!page && revision && cached) return cached;
     try {
-      response = await fetch(event.request);
+      return await fetch(event.request, { cache: 'no-cache' });
     } catch (error) {
-      const cached = await cache.match(cacheKey);
       if (cached) return cached;
       throw error;
     }
-    if (response.ok) {
-      try { await cache.put(cacheKey, response.clone()); } catch { /* Online access still works. */ }
-    }
-    return response;
   })());
 });
