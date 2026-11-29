@@ -442,6 +442,23 @@
     "photo": {"file": "assets/plants/phoenix-dactylifera.webp", "title": "Dates005.jpg", "author": "Nepenthes", "source": "https://commons.wikimedia.org/wiki/File:Dates005.jpg", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   {
+    "scientificName": "Carissa macrocarpa",
+    "names": {"en": "Natal plum", "ar": "كاريس كبير الثمار", "fr": "Prunier du Natal"},
+    "group": "fruitNut",
+    "slug": "carissa-macrocarpa",
+    "guide": {
+      "site": "site_shelteredSun",
+      "soil": "soil_dryOnce",
+      "note": {
+        "en": "Plant after the last spring frost. In a mild Mediterranean garden, expect flowers in spring and summer and ripe fruit in summer and autumn.",
+        "ar": "اغرسها بعد آخر موجة صقيع في الربيع. في المناخ المتوسطي المعتدل، تتفتّح الأزهار في الربيع والصيف وتنضج الثمار في الصيف والخريف.",
+        "fr": "Plantez après les dernières gelées du printemps. En climat méditerranéen doux, la floraison a lieu au printemps et en été, et les fruits mûrissent en été et en automne."
+      }
+    },
+    "reference": {"publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/carissa-macrocarpa/"},
+    "photo": {"file": "assets/plants/carissa-macrocarpa.webp", "title": "Starr 010820-0009 Carissa macrocarpa.jpg", "author": "Forest & Kim Starr", "source": "https://commons.wikimedia.org/wiki/File:Starr_010820-0009_Carissa_macrocarpa.jpg", "license": "CC BY 3.0", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"}
+  },
+  {
     "scientificName": "Quercus suber",
     "names": {"en": "Cork oak", "ar": "بلوط الفلين", "fr": "Chêne-liège"},
     "group": "shadeWoodland",

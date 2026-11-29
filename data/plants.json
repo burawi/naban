@@ -407,6 +407,23 @@
     ]
   },
   {
+    "id": "carissa-macrocarpa",
+    "scientificName": "Carissa macrocarpa",
+    "names": { "en": "Natal plum", "ar": "كاريس كبير الثمار", "fr": "Prunier du Natal" },
+    "referenceAgeYears": 2,
+    "climate": "Mediterranean",
+    "code": "24331560",
+    "status": "provisional",
+    "basis": { "setting": "sheltered", "waterModel": "landscape", "canopyDiameterM": 0.85 },
+    "sources": [
+      { "publisher": "NC State Extension", "url": "https://plants.ces.ncsu.edu/plants/carissa-macrocarpa/" },
+      { "publisher": "UF/IFAS Extension", "url": "https://gardeningsolutions.ifas.ufl.edu/mastergardener/resources/plantid/ornamentals/natal-plum/" },
+      { "publisher": "Texas A&M AgriLife Extension", "url": "https://bexar-tx.tamu.edu/homehort/archives-of-weekly-articles-davids-plant-of-the-week/natal-plum/" },
+      { "publisher": "Arizona Department of Forestry and Fire Management", "url": "https://dffm.az.gov/sites/default/files/2024%20Updated%20Plants%20Book.pdf" },
+      { "publisher": "UC Agriculture and Natural Resources", "url": "https://ucanr.edu/site/center-landscape-urban-horticulture/estimating-tree-water-requirements" }
+    ]
+  },
+  {
     "id": "quercus-suber",
     "scientificName": "Quercus suber",
     "names": { "en": "Cork oak", "ar": "بلوط الفلين", "fr": "Chêne-liège" },
